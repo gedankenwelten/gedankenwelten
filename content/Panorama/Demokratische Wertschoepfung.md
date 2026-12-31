@@ -51,7 +51,7 @@ Den entscheidenden modernen Schritt machten im 19. Jahrhundert zwei Männer: **H
 > [!note] Korrekturnotiz, 27.12.2026
 > Hier stand, Raiffeisen habe „die ersten Genossenschaften“ gegründet und daraus seien auch die Volksbanken entstanden. Die Genossenschaft als Rechtsform begründete aber Hermann Schulze-Delitzsch 1849; auf ihn gehen die Volksbanken zurück, auf Raiffeisen die Raiffeisenbanken. Außerdem stand ohne Beleg, die Genossenschaftsbanken seien „heute noch stabiler als die meisten Privatbanken“. Jetzt steht der Befund einer Studie des Internationalen Währungsfonds dabei, mit ihrer Begründung. Dass auch Genossenschaftsbanken Hilfe aus ihrem Sicherungstopf brauchten, steht weiter unten bei Grzega.
 >
-> *Ergänzt am 31.12.2026:* Weiter unten stand, die Insolvenzquote der Genossenschaften liege unter 0,1 %, und Konzerne scheiterten hundertmal häufiger. Belegt sind die 0,1 % als ihr Anteil an allen Firmenpleiten; die Quote kennen wir nur als Angabe des Verbands. Für den Vergleich mit den Konzernen fanden wir keinen Beleg, er ist gestrichen.
+> *Ergänzt am 31.12.2026:* Weiter unten stand, die Insolvenzquote der Genossenschaften liege unter 0,1 %, und Konzerne scheiterten hundertmal häufiger. Belegt sind die 0,1 % als ihr Anteil an allen Firmenpleiten; die Quote kennen wir nur als Angabe des Verbands. Für den Vergleich mit den Konzernen fanden wir keinen Beleg, er ist gestrichen. Ebenfalls ohne Beleg stand dort, Genossenschaften seien langlebiger, krisenresistenter und regional verwurzelter als kapitalmarktorientierte Unternehmen. Jetzt steht da, was Studien dazu zeigen und was offen ist.
 
 > [!question] Weitergedacht
 > Wenn Raiffeisen dieses Modell im 19. Jahrhundert gegen Wucherei entwickelte — welche heutigen Wucherformen (Plattform-Monopole, Mietspiralen, Energiepreise) könnte das Genossenschaftsmodell analog bekämpfen?
@@ -67,7 +67,9 @@ Das Grundprinzip ist simpel und radikal zugleich:
 - **Zweck ist Mitgliederwohl**: Nicht Gewinnmaximierung, sondern Förderung der Mitglieder durch den Geschäftsbetrieb.
 - **Selten insolvent**: 2019 und 2020 waren nur 0,1 % aller Firmenpleiten in Deutschland Genossenschaften ([Karg u. a. 2021](https://www.zri-online.de/heft-15-2021/zri-2021-667-die-insolvenz-der-genossenschaft/), Zusammenfassung). [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende|Laura Zöckler]] erklärt das mit der jährlichen Pflichtprüfung durch den Genossenschaftsverband.
 
-Das sind keine weichen Werte — das sind strukturelle Stabilitätsmerkmale. Genossenschaften sind langlebiger, krisenresistenter und regional verwurzelter als kapitalmarktorientierte Unternehmen.
+Ob solche Merkmale einen Betrieb stabiler machen, haben die Vergleiche, die wir fanden, vor allem an Genossenschaften untersucht, die ihren Beschäftigten gehören. In Uruguay lag deren Risiko, sich aufzulösen, um 29 % niedriger als das herkömmlicher Firmen ([Burdín 2014](https://doi.org/10.1177/001979391406700108), Längsschnitt ohne Kleinstbetriebe, Steuerunterschiede herausgerechnet). In Frankreich schwindet der Vorsprung weitgehend, sobald man Betriebe vergleicht, die mit ähnlichen Mitteln gestartet sind ([Mirabel 2025](https://doi.org/10.1111/apce.70019), Zusammenfassung); deutlich bleibt er in Branchen, die wenig Kapital und Spezialwissen brauchen. In Italien bauten sie bei Nachfrageeinbrüchen weniger Stellen ab als andere Firmen, dafür gaben Löhne, Rentabilität und Eigenkapitalquote stärker nach ([Cristini u. a. 2022](https://doi.org/10.1080/00036846.2022.2118963), Zusammenfassung). Für Deutschland fanden wir außerhalb der Banken keinen solchen Vergleich.
+
+Dass Genossenschaften fest in ihrer Region verwurzelt sind, beschreibt eine Übersichtsarbeit; ihre Mitglieder leben oft am Ort ([Bretos & Marcuello 2016](https://doi.org/10.1111/apce.12145)). Einen Vergleich, der das gegen andere Unternehmen misst, fanden wir nicht.
 
 ---
 

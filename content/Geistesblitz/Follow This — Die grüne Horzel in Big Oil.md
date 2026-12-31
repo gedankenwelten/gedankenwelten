@@ -37,10 +37,12 @@ Quellen:
 - [BP AGM Revolt (CNBC)](https://www.cnbc.com/2026/04/23/oil-giant-bp-shareholder-revolt-agm.html)
 - [BP suffers heavy defeat (Financial Times)](https://www.ft.com/content/eeaac3fe-399c-46bc-9838-2d325d4d3eb8)
 - [Triple Climate Rebellion (Guardian)](https://www.theguardian.com/uk-news/2026/apr/23/bp-board-suffers-triple-climate-rebellion-from-shareholders)
-- [De groene horzel is terug (VEB/Effect)](https://www.veb.net/artikel/10307/de-groene-horzel-is-terug)
+- [De groene horzel is terug (VEB/Effect)](https://www.veb.net/artikel/10307/de-groene-horzel-is-terug), hinter einer Anmeldung; gelesen haben wir die [Auszüge bei Follow This](https://follow-this.org/de-groene-horzel-is-terug/)
+
+*Zitate aus dem Englischen und Niederländischen haben wir übersetzt.*
 
 > [!info] Worum geht's?
-> **Follow This** ist eine niederländische Non-Profit-Organisation (~8 Mitarbeiter), gegründet 2015 von dem ehemaligen Journalisten **Mark van Baal** in Amsterdam. Die Methode: Aktien von Ölkonzernen kaufen, um auf Hauptversammlungen Klimaresolutionen einzureichen und von innen auf Transformation zu drängen. Van Baals Frau beschreibt die Organisation als *„acht Leute und einen Hund"* — ihr Gegner ist unter anderem ExxonMobil mit 400 Milliarden USD Marktkapitalisierung.
+> **Follow This** ist eine niederländische Non-Profit-Organisation (~8 Mitarbeiter), gegründet 2015 von dem ehemaligen Journalisten **Mark van Baal** in Amsterdam. Die Methode: Aktien von Ölkonzernen kaufen, um auf Hauptversammlungen Klimaresolutionen einzureichen und von innen auf Transformation zu drängen. Van Baals Frau beschreibt die Organisation als *„nur acht Leute und ein Hund“* ([The Lever](https://www.levernews.com/the-man-whom-exxon-tried-to-drill/)) — ihr Gegner ist unter anderem ExxonMobil mit 400 Milliarden USD Marktkapitalisierung.
 
 ---
 
@@ -74,7 +76,7 @@ Für uns folgt daraus: **Divestment ist ein moralisches Signal, aber es gibt Ein
 | 2026 | BP | Aktionärsrevolte: 2 Management-Anträge abgelehnt, Chair nur 81,8 % |
 | 2026 | Shell | 19. Mai — nächstes Ziel, Resolution zugelassen |
 
-Der Trend: Von 3 % Zustimmung (2015) auf ~20 % (2024) bei den europäischen Majors. In den USA 2021 sogar Mehrheiten. Aber als die Zustimmung bei ~20 % stagnierte, bewegten sich die Konzerne nicht mehr weiter — *„Große Investoren wollen lieber nicht öffentlich Stellung nehmen. Mitstimmen ist schon ein großer Schritt."*
+Der Trend: Von 3 % Zustimmung (2016) auf ~20 % (2024) bei den europäischen Majors. In den USA 2021 sogar Mehrheiten. Aber als die Zustimmung bei ~20 % stagnierte, bewegten sich die Konzerne nicht mehr weiter. Große Investoren wollen lieber nicht öffentlich Stellung nehmen, so gibt das VEB-Interview van Baal wieder: *„Mitstimmen ist schon ein großer Schritt. Sie wollen mit Shell im Gespräch bleiben“* ([Auszug](https://follow-this.org/de-groene-horzel-is-terug/)).
 
 ---
 
@@ -82,9 +84,9 @@ Der Trend: Von 3 % Zustimmung (2015) auf ~20 % (2024) bei den europäischen Majo
 
 Im Januar 2024 passierte etwas Beispielloses: **ExxonMobil verklagte seine eigenen Aktionäre** — Follow This und Arjuna Capital — vor einem Gericht in Nordtexas. Exxon behauptete, eine nichtbindende Klimaresolution sei ein Versuch, den Konzern zu zerstören.
 
-Van Baal erfuhr davon an einem Sonntagabend kurz vor Mitternacht in Amsterdam, als ein Reuters-Reporter aus Houston anrief. *„Es hat eine Weile gedauert, danach einzuschlafen."*
+Van Baal erfuhr davon an einem Sonntagabend kurz vor Mitternacht in Amsterdam, als eine Reuters-Reporterin aus Houston anrief. *„Danach hat es eine Weile gedauert, bis ich eingeschlafen bin“* ([The Lever](https://www.levernews.com/the-man-whom-exxon-tried-to-drill/)).
 
-Am nächsten Morgen veröffentlichte Follow This ein Statement: *„ExxonMobil hat Angst vor seinen eigenen Aktionären."*
+Am nächsten Morgen veröffentlichte Follow This eine Stellungnahme van Baals: *„Es scheint, dass ExxonMobil Angst vor seinen Aktionären hat“* ([Follow This](https://follow-this.org/exxon-files-lawsuit-against-climate-resolution-by-arjuna-capital-and-follow-this/)).
 
 Die Klage hatte einen **Chilling Effect** auf den gesamten Shareholder-Aktivismus in den USA. Andere Organisationen zogen Resolutionen zurück, aus Angst vor Klagen. Exxon hatte sein Ziel teilweise erreicht — nicht durch den Prozessausgang, sondern durch die Abschreckung.
 
@@ -94,13 +96,11 @@ Die Klage hatte einen **Chilling Effect** auf den gesamten Shareholder-Aktivismu
 
 Nach der Exxon-Klage änderte Follow This die Taktik fundamental:
 
-**Vorher (2015–2023):** Explizite Klimaforderungen — *„Reduziert eure Emissionen gemäß Pariser Abkommen"*
+**Vorher (bis 2024):** Explizite Klimaforderungen. Die Konzerne sollten ihre Emissionen im Einklang mit dem Pariser Abkommen senken.
 
-**Nachher (2024–):** Geschäftsmodell-Frage — *„Wie wollt ihr profitabel bleiben, wenn die IEA sagt, dass Öl-/Gasnachfrage in den 2030ern sinkt?"*
+**Nachher (seit 2026):** Die Frage nach dem Geschäftsmodell. BP und Shell sollen offenlegen, wie sie Wert für ihre Aktionäre schaffen wollen, wenn die Nachfrage nach Öl und Gas sinkt, wie es Szenarien der Internationalen Energieagentur beschreiben ([Follow This](https://follow-this.org/new-shareholder-resolutions-at-shell-and-bp-focus-on-financial-risks-of-declining-oil-and-gas-demand-x/)).
 
-Van Baal: *„Wir mussten ihre Sprache sprechen."*
-
-McKenzie Ursch (Follow This): *„Diese Unternehmen haben ihren Investoren nicht offengelegt, wie sie unter solchen Szenarien weiterhin Wert generieren werden."*
+McKenzie Ursch (Follow This): *„Wir mussten ihre Sprache sprechen. Und diese Unternehmen haben ihren Investoren nicht offengelegt, wie sie unter solchen Szenarien weiterhin Wert schaffen werden“* ([The Lever](https://www.levernews.com/the-man-whom-exxon-tried-to-drill/)).
 
 Das ist strategisch brillant: Statt moralisch zu argumentieren (→ leicht abzutun), stellt Follow This eine **finanziell rationale Frage**, die jeder Pensionsfonds-Manager stellen *sollte*. Es geht nicht mehr um „rettet das Klima", sondern um: **Habt ihr einen Plan für die Zeit nach dem Öl?**
 
@@ -115,7 +115,7 @@ Die Chronologie zeigt, wie Follow This arbeitet:
 3. **11. März:** BP blockiert die Resolution dennoch — mit zwei juristischen Argumenten:
    - *Falsche Bezeichnung* als Special Resolution (Follow This hatte jahrelang identisch eingereicht — BP hatte es nie beanstandet)
    - *Wort „request" statt „direct"* mache die Resolution unklar
-4. **Follow This' Antwort:** *„Wenn BP nicht einmal aus dem Wort ‚request' eine Richtung ableiten kann, sollten Aktionäre sich fragen, ob dieses Board in der Lage ist, deutlich komplexere Fragen zu navigieren — etwa wie das Unternehmen Kapital über die Energiewende hinweg allokieren will."*
+4. **Follow This' Antwort:** Wenn BP dem Text wirklich keine Richtung entnehmen könne, dürften die Aktionäre das mitbedenken, wenn sie beurteilen, ob das Board deutlich komplexeren Fragen gewachsen sei, etwa wie der Konzern sein Kapital über die Energiewende hinweg verteilen will ([Follow This](https://follow-this.org/your-vote-at-the-bp-agm-will-send-a-strong-governance-signal/), sinngemäß).
 5. **13 Co-Filer** (institutionelle Investoren, >1 Bio. EUR) veröffentlichen offenen Brief
 6. **Glass Lewis + ISS** (die zwei einflussreichsten Proxy-Berater weltweit) empfehlen: Gegen den Chair stimmen
 7. **Legal & General** (Top-10-Aktionär, ~1,5 % BP-Anteil) schließt sich an
@@ -124,7 +124,7 @@ Die Chronologie zeigt, wie Follow This arbeitet:
    - Resolution zum virtuellen AGM: ebenfalls abgelehnt
    - Chair Manifold: nur 81,8 % Zustimmung (~18 % dagegen)
 
-Van Baal auf der HV: *„Die Frage ist einfach: Wie plant BP, Wert für Aktionäre zu schaffen, wenn die Nachfrage nach Öl und Gas sinkt? BP würde lieber seine Aktionäre vor den Kopf stoßen als sie zu beantworten."*
+Van Baal am Tag der HV: *„Die Frage ist einfach: Wie will BP Wert für seine Aktionäre schaffen, wenn die Nachfrage nach Öl und Gas sinkt? BP stößt lieber seine Aktionäre vor den Kopf, als sie zu beantworten“* ([Follow This](https://follow-this.org/bp-shareholders-revolt-after-company-blocks-investor-resolution-on-oil-demand-risks/)).
 
 > [!note] Eigene Einschätzung
 > Was hier passiert ist, ist bemerkenswert: BP hat *gewonnen* in dem Sinne, dass die Resolution nicht auf der Tagesordnung stand. Aber BP hat *verloren*, weil Follow This die Blockade selbst zum Thema machte — und damit eine größere Revolte auslöste als die Resolution selbst je hätte sein können. Das ist **asymmetrische Kommunikation**: Die Unterdrückung der Frage wurde zur lauteren Botschaft als die Frage selbst.
@@ -135,11 +135,11 @@ Van Baal auf der HV: *„Die Frage ist einfach: Wie plant BP, Wert für Aktionä
 
 Van Baal zieht einen aufschlussreichen Vergleich: Die Ölkonzerne verhalten sich wie **Kodak** — sie sehen die Disruption kommen und verdoppeln trotzdem den Einsatz auf das alte Geschäftsmodell.
 
-Aber mit einem entscheidenden Unterschied: *„Einen solchen Niedergang können wir uns nicht leisten. Dann gehen sie pleite in einer Welt, die drei bis vier Grad wärmer ist."*
+Aber mit einem entscheidenden Unterschied: *„Einen solchen Niedergang können wir uns nicht leisten. Dann gehen sie pleite in einer Welt, die drei bis vier Grad wärmer ist“* ([Auszug aus dem VEB-Interview](https://follow-this.org/de-groene-horzel-is-terug/), ebenso die beiden folgenden Zitate).
 
-Über Erdgas als Brückentechnologie: *„Erdgas ist die Light-Zigarette der Ölindustrie."*
+Über Erdgas als Brückentechnologie: *„Erdgas ist die Light-Zigarette der Ölindustrie.“*
 
-Über Shells Investitionen in Erneuerbare (~10 %): *„Dann kannst du nicht sagen, dass du in der Transition bist."*
+Shell steckt laut dem Interview nur rund 10 % seiner Investitionen in Nachhaltiges. Dazu van Baal: *„Dann kannst du nicht sagen, dass du im Übergang bist.“*
 
 ---
 
@@ -244,3 +244,5 @@ Der Spiegelfall aus der Nahrungsindustrie: Bei van Tulleken nutzen aktivistische
 
 > [!note] Korrekturnotiz, 31.12.2026
 > Hier stand ein längeres Zitat Mark van Baals gegen Divestment, für das wir keine Fundstelle fanden. Jetzt steht dort sein Satz aus dem VEB-Interview, und die Folgerung daraus ist als unsere kenntlich.
+>
+> *Ergänzt am selben Tag:* Das gestrichene Zitat ist doch belegt, es steht in den [Auszügen aus dem VEB-Interview](https://follow-this.org/de-groene-horzel-is-terug/): *„Wenn du deine Anteile verkaufst, gehen sie in die Hände noch weniger verantwortungsvoller Anleger über, die gar nichts wollen. Nur wenn du Eigentümer bleibst, kannst du Veränderung erzwingen.“* Die übrigen Zitate haben jetzt ihre Quelle. „Wir mussten ihre Sprache sprechen“ stand hier als Satz van Baals, gesagt hat ihn McKenzie Ursch. Einige Sätze in Anführungszeichen waren Zusammenfassungen und stehen jetzt ohne. Die neue Frage an die Konzerne stellt Follow This erst seit 2026, nicht seit 2024, und die 3 % Zustimmung bei Shell stammen von 2016.
