@@ -360,7 +360,7 @@ Verbundene Notes: [[Follow This — Die grüne Horzel in Big Oil]] · [[Kai Sch�
 > Die 80–90 Mrd. € Subventionen standen hier als feste Zahl; sie sind Claudia Kemferts Schätzung, die letzte amtliche Zahl liegt bei gut 65 Mrd. € für 2018. „Jeder 26. Job“ war falsch: Die Bertelsmann-Studie zählt ausgeschriebene Stellen, nicht Arbeitsplätze. Nachgetragen ist, was aus den Plänen für Dachanlagen und Netzengpässe im Dezember geworden ist.
 
 > [!note] Korrigiert am 31.12.2026
-> Die 0,1 % bei den Genossenschaften standen hier als Insolvenzquote; belegt sind sie als Anteil an allen Firmenpleiten. Ein längeres Zitat Mark van Baals gegen Divestment konnten wir an keiner Quelle wiederfinden. Jetzt steht dort sein Satz aus dem VEB-Interview.
+> Die 0,1 % bei den Genossenschaften standen hier als Insolvenzquote; belegt sind sie als Anteil an allen Firmenpleiten. Ein längeres Zitat Mark van Baals gegen Divestment hatten wir zunächst für unbelegt gehalten und durch seinen kürzeren Satz aus dem VEB-Interview ersetzt. Inzwischen haben wir es gefunden, es steht in den [Auszügen bei Follow This](https://follow-this.org/de-groene-horzel-is-terug/).
 
 ---
 
