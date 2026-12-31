@@ -80,8 +80,8 @@
   },
   {
    "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-   "leser": 16,
-   "aufrufe": 17
+   "leser": 17,
+   "aufrufe": 18
   },
   {
    "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -294,12 +294,12 @@
    "aufrufe": 5
   },
   {
-   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+   "pfad": "/Zeitgeist/Philipp-Blom-Die-strauchelnde-Welt",
    "leser": 4,
-   "aufrufe": 4
+   "aufrufe": 5
   },
   {
-   "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
+   "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
    "leser": 4,
    "aufrufe": 4
   }
@@ -424,6 +424,11 @@
      "aufrufe": 4
     },
     {
+     "pfad": "/Zeitgeist/Philipp-Blom-Die-strauchelnde-Welt",
+     "leser": 3,
+     "aufrufe": 4
+    },
+    {
      "pfad": "/Denker/Adorno-und-Becker-Erziehung-zur-Muendigkeit",
      "leser": 3,
      "aufrufe": 3
@@ -460,11 +465,6 @@
     },
     {
      "pfad": "/Kultur/Hans-Maggi-Sokotra",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Philipp-Blom-Die-strauchelnde-Welt",
      "leser": 3,
      "aufrufe": 3
     },
@@ -539,6 +539,11 @@
      "aufrufe": 2
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
      "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
      "leser": 2,
      "aufrufe": 2
@@ -602,11 +607,6 @@
      "pfad": "/Zeitgeist/Nico-Semsrott-Bruessel-sehen-und-sterben",
      "leser": 1,
      "aufrufe": 2
-    },
-    {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
-     "leser": 1,
-     "aufrufe": 1
     }
    ]
   },
@@ -690,8 +690,8 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 16,
-     "aufrufe": 17
+     "leser": 17,
+     "aufrufe": 18
     },
     {
      "pfad": "/Denker/Shi-Heng-Yi-Aufloesung-der-Identitaet",
@@ -904,12 +904,12 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "pfad": "/Zeitgeist/Philipp-Blom-Die-strauchelnde-Welt",
      "leser": 4,
-     "aufrufe": 4
+     "aufrufe": 5
     },
     {
-     "pfad": "/Denker/Liya-Yu-Neuropolitik-und-die-Grenzen-der-Moral",
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
      "leser": 4,
      "aufrufe": 4
     }
@@ -1014,14 +1014,14 @@
      "aufrufe": 37
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 31,
+     "aufrufe": 37
+    },
+    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 31,
      "aufrufe": 34
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 30,
-     "aufrufe": 36
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
@@ -1319,14 +1319,14 @@
      "aufrufe": 37
     },
     {
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
+     "leser": 31,
+     "aufrufe": 37
+    },
+    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 31,
      "aufrufe": 34
-    },
-    {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 30,
-     "aufrufe": 36
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
@@ -1600,8 +1600,8 @@
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",
