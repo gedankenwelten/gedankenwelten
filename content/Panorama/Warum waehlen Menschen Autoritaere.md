@@ -77,7 +77,7 @@ Ein Milieu kommt in der Debatte selten vor, die Inhaber kleiner Firmen. In viele
 
 Verteidigen gerade die Benachteiligten eine Ordnung, die ihnen schadet? Ein Team um John Jost fand 2003 in US-Umfragen Hinweise darauf ([Jost u. a. 2003](https://doi.org/10.1002/ejsp.127), Umfragedaten). Als Regel hat sich das nicht gehalten: In drei großen Datensätzen zeigte sich im Schnitt nichts oder das Gegenteil ([Brandt 2013](https://doi.org/10.1037/a0031751)). Der jüngste Streit geht um dieselben 28 Länder, zweimal gerechnet, mit entgegengesetztem Ergebnis ([Buchel u. a. 2021](https://doi.org/10.1111/pops.12707); [Owuamalam u. a. 2025](https://doi.org/10.1002/ejsp.3173)). Gelesen haben wir die Zusammenfassungen. Über die Wahl autoritärer Parteien sagen diese Studien nichts, nur über den Glauben, das System sei gerecht (→ [[Denker/Antonio Gramsci — Warum wir zustimmen#Verteidigen die unten die Ordnung, die ihnen schadet?|Nachbesprechung Gramsci]]).
 
-Macht das Unübersichtliche autoritär? Wer schnell Klarheit braucht, neigt im Schnitt eher zu Vorurteilen und autoritären Haltungen ([Roets & Van Hiel 2011](https://doi.org/10.1177/0963721411424894), Übersicht). Die Richtung ist aber offen: In Belgien ging das Gefühl, die Gesellschaft sei bedroht, späterem Autoritarismus voraus und umgekehrt, Sorgen im eigenen Leben sagten nichts voraus ([Onraet u. a. 2014](https://doi.org/10.1177/0146167214524256), drei Befragungswellen, Kurzfassung gelesen). Gemessen sind damit Haltungen, keine Wahlentscheidungen. Eine Klassenfahrt nach Marokko änderte gerade die Jugendlichen, die sonst schnell Klarheit brauchen; davon erzählt die [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Macht Unklares autoritär?|Nachbesprechung zu Thomas Bauer]].
+Macht das Unübersichtliche autoritär? Wer schnell Klarheit braucht, neigt im Schnitt eher zu Vorurteilen und autoritären Haltungen ([Roets & Van Hiel 2011](https://doi.org/10.1177/0963721411424894), Übersicht). Die Richtung ist aber offen: In den Niederlanden ging das Gefühl, die Gesellschaft sei bedroht, späterem Autoritarismus voraus und umgekehrt, persönliche Ängstlichkeit führte nicht zu mehr Autoritarismus ([Onraet u. a. 2014](https://doi.org/10.1177/0146167214524256), drei Befragungswellen). Gemessen sind damit Haltungen, keine Wahlentscheidungen. Eine Klassenfahrt nach Marokko änderte gerade die Jugendlichen, die sonst schnell Klarheit brauchen; davon erzählt die [[Geistesblitz/Thomas Bauer — Auf der Suche nach Eindeutigkeit#Macht Unklares autoritär?|Nachbesprechung zu Thomas Bauer]].
 
 **Die Stimmen**
 
@@ -607,3 +607,6 @@ Die Pogrome, mit denen Voigtländer und Voth rechnen, von nahem. Der Historiker 
 
 > [!note] Korrekturnotiz, 28.12.2026
 > Das Wort „Hoffnungspartei“ stand hier zweimal bei Marina Kormbaki. Es kommt von Thomas de Maizière, und zitiert hat es Hans Jessen.
+
+> [!note] Korrekturnotiz, 31.12.2026
+> Die Befragung zu Bedrohung und Autoritarismus fand in den Niederlanden statt, nicht in Belgien. Ohne Folge für die Haltung blieb die persönliche Ängstlichkeit; „Sorgen im eigenen Leben“, wie es hier hieß, war zu weit.

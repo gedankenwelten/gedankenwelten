@@ -114,7 +114,7 @@ Ihre Erklärung ist nicht Resignation der Menschen, sondern Verdrängung durch a
 
 [▶ 40:29](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2429) — Doch Pöttinger zerlegt die 30×30-Idee sofort: In Tansania wurden indigene Gemeinschaften gewaltsam von ihrem Land vertrieben, um Naturschutzgebiete zu schaffen — inklusive Schusswaffeneinsatz. Studien zeigen, dass Ökosysteme, die von indigenen Völkern bewirtschaftet werden, biodiverser und nachhaltiger sind als menschenleere „Schutz"zonen. Und die geschützten Gebiete werden teilweise für Trophäenjagd europäischer Touristen freigegeben.
 
-[▶ 45:47](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2747) — Hartlieb nennt das Hochseeabkommen als positives Gegenbeispiel: Erstmals wurde die Hohe See — jenseits der 200-Seemeilen-Zone — unter internationalen Schutz gestellt. Nicht mehr rechtsfreier Raum. Ein Hoffnungsfunke, den Pöttinger sofort mit der Frage nach der Durchsetzbarkeit kontert.
+[▶ 45:47](https://www.youtube.com/watch?v=Rqhnn6AZ5AA&t=2747) — Hartlieb nennt das Hochseeabkommen als positives Gegenbeispiel: Die Hohe See, alles jenseits der 200 Seemeilen, sei jetzt unter Schutz gestellt, „unter Anführungszeichen“, aber auf jeden Fall kein rechtsfreier Raum mehr. Wie der Schutz aussieht, werde erst ausgehandelt. Ein Hoffnungsfunke, den Pöttinger sofort mit der Frage nach der Durchsetzbarkeit kontert.
 
 > [!note] Eigene Einschätzung
 > Die 30×30-Debatte zeigt das Dilemma des institutionellen Naturschutzes: Die Idee ist ökologisch sinnvoll, ihre Umsetzung reproduziert koloniale Muster. Wenn „Schutz" bedeutet, dass indigene Gemeinschaften vertrieben werden, damit europäische Touristen dort jagen können, ist das eine Fortsetzung der Ausbeutung unter grünem Vorzeichen. Hartliebs Hochseeabkommen ist das bessere Modell — multilateral, konsensbasiert, ohne Vertreibung. Aber Pöttingers Skepsis zur Durchsetzbarkeit ist berechtigt: Wer patrouilliert die Ozeane?
@@ -168,6 +168,9 @@ Für den Forensiker Benecke ist das der ultimative Skandal: Es ist, als würde m
 
 > [!note] Korrigiert am 24.12.2026
 > Beneckes Satz zur Hoffnung stand hier verkürzt, ohne „die kannst du haben oder nicht“ und ohne Auslassungszeichen. Das klang, als rate er von ihr ab. Er stellt sie jedem frei. Das Zitat ist am Ton vervollständigt, unsere Sätze drumherum sind angepasst.
+
+> [!note] Korrigiert am 31.12.2026
+> Beim Hochseeabkommen fehlte Hartliebs Vorbehalt. Unter Schutz gestellt sei die Hohe See „unter Anführungszeichen“, sagt sie, die Umsetzung werde noch verhandelt.
 
 ---
 

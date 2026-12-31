@@ -434,7 +434,7 @@ Dieselbe Figur gegen den Abgesang: Die Norm ist klar, die Durchsetzung schwach. 
 
 ### → [[WDR Europaforum — Out of order Voelkerrecht]]
 
-Das Panel nimmt Safferlings Spannung vorweg. Kalecks „Die Welt war nie in Ordnung“ entspricht Carneys Analyse, der Safferling zustimmt; Ambos’ „nicht so tot, wie man fürchtet“ entspricht dem Schluss, mit dem er Carney widerspricht. Ambos’ EU-Sitz-Vorschlag deckt sich fast wörtlich mit Safferlings, und das Berliner Schweigen zum Irankrieg beschreibt Safferling von innen: Leute im Auswärtigen Amt seien „sehr peinlich berührt“.
+Das Panel nimmt Safferlings Spannung vorweg. Kalecks „Die Welt war nicht in Ordnung“ entspricht Carneys Analyse, der Safferling zustimmt; Ambos’ „nicht so tot, wie man fürchtet“ entspricht dem Schluss, mit dem er Carney widerspricht. Ambos’ EU-Sitz-Vorschlag deckt sich fast wörtlich mit Safferlings, und das Berliner Schweigen zum Irankrieg beschreibt Safferling von innen: Leute im Auswärtigen Amt seien „sehr peinlich berührt“.
 
 ### → [[Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit]]
 
@@ -526,3 +526,6 @@ Safferling hofft auf die Staaten, die am Recht festhalten, wenn seine Gründer s
 
 > [!note] Korrekturnotiz, 28.12.2026
 > Den Satz zur Studie von Daniel Krcmaric haben wir berichtigt. Gemessen hat er nur, dass belastete Machthaber seltener ins Exil gehen. Dass internationale Gerichte Gräuel abschrecken und Kriege verlängern, ist seine Folgerung; bei uns stand es wie ein Messergebnis.
+
+> [!note] Korrekturnotiz, 31.12.2026
+> Wolfgang Kaleck sagt „Die Welt war nicht in Ordnung“. Bei uns stand im Zitat „nie“.

@@ -79,7 +79,7 @@ Das System besteht aus drei Bauteilen:
 
 Zwei Namen stehen hinter Objection.ai, und sie sind kein Zufall.
 
-**Peter Thiel** — Hauptinvestor und Wiederholungstäter. Er ist derselbe Mann, der Gawker über Hulk Hogans Klage vernichtete. Die Verbindung zu D'Souza ist direkt. Thiels Investition signalisiert: Dies ist kein Experiment, das nach sechs Monaten verschwindet. Es ist eine multimillionenschwere Seed-Runde.
+**Peter Thiel** — Hauptinvestor und Wiederholungstäter. Er ist derselbe Mann, der Gawker über Hulk Hogans Klage vernichtete. Die Verbindung zu D'Souza ist direkt. Aus der Seed-Runde in Millionenhöhe schließt Morpheus, das sei kein Experiment, das einfach wieder verschwindet ([▶ 11:26](https://www.youtube.com/watch?v=Pre7Smb0cSc&t=686)). Nach sechs Wochen war das Tribunal doch offline.
 
 **Balaji Srinivasan** — ideologisch die wichtigere Figur. Ehemaliger CTO von Coinbase, zentrale Stimme im rechtslibertären Tech-Milieu. Sein 2022er Buch *The Network State* hat in dieser Szene Kultstatus. Die vereinfachte Kernthese: Der Nationalstaat ist ein Auslaufmodell und wird durch private, software-gesteuerte Gemeinschaften ersetzt — mit eigenem Geld, eigenen Regeln und **eigener Wahrheit**.
 

@@ -232,7 +232,7 @@ Die Ausdehnung der Technik habe ihr eigenes Gesetz, so wie sich mit dem Beginn d
 
 Gemessen wird heute nicht mehr der autoritäre Charakter, sondern eine Haltung, der rechtsgerichtete Autoritarismus. Er bündelt drei Züge: Autoritäten gehorchen, Regelbrecher bestrafen, am Hergebrachten festhalten ([Osborne u. a. 2023](https://doi.org/10.1038/s44159-023-00161-4), Übersichtsarbeit). Die ersten beiden sind Fromms Radfahrer in der Sprache der Fragebögen.
 
-Dass die Umstände mit dieser Haltung zusammenhängen, ist gut belegt. Über 91 Länder hinweg geht objektive Bedrohung, gemessen etwa an Arbeitslosigkeit und Mordraten, mit mehr Autoritarismus einher ([Onraet, Van Hiel & Cornelis 2013](https://doi.org/10.1111/pops.12014), Ländervergleich). Im Längsschnitt läuft es in beide Richtungen: Wer die Gesellschaft bedroht sah, dachte später autoritärer, und wer autoritär dachte, sah später mehr Bedrohung. Persönliche Ängstlichkeit, etwa Todes- oder Prüfungsangst, sagte nichts voraus ([Onraet, Dhont & Van Hiel 2014](https://doi.org/10.1177/0146167214524256), drei Erhebungswellen, anfangs 800 Befragte in den Niederlanden). Das stützt Fromms Bedingungen, als eine von zwei Richtungen. Im Modell der Übersicht ist es vor allem die Welt als gefährlicher Ort, die autoritär macht. Zur Langeweile, die Fromm so wichtig war, findet sich dort kein eigener Befund.
+Dass die Umstände mit dieser Haltung zusammenhängen, ist gut belegt. Über 91 Länder hinweg geht objektive Bedrohung, gemessen etwa an Arbeitslosigkeit und Mordraten, mit stärkeren rechten Haltungen einher, in gesellschaftlichen wie in wirtschaftlichen Fragen ([Onraet, Van Hiel & Cornelis 2013](https://doi.org/10.1111/pops.12014), Ländervergleich). Im Längsschnitt läuft es in beide Richtungen: Wer die Gesellschaft bedroht sah, dachte später autoritärer, und wer autoritär dachte, sah später mehr Bedrohung. Persönliche Ängstlichkeit, etwa Todes- oder Prüfungsangst, führte dagegen nicht zu autoritäreren Haltungen ([Onraet, Dhont & Van Hiel 2014](https://doi.org/10.1177/0146167214524256), drei Erhebungswellen, anfangs 800 Befragte in den Niederlanden). Das stützt Fromms Bedingungen, als eine von zwei Richtungen. Im Modell der Übersicht ist es vor allem die Welt als gefährlicher Ort, die autoritär macht. Zur Langeweile, die Fromm so wichtig war, findet sich dort kein eigener Befund.
 
 Die zweite Auskunft trennt, was Fromm zusammendachte. Für ihn sind Herrschen- und Sich-unterwerfen-Wollen zwei Seiten einer Struktur. Die Forschung findet zwei Haltungen, die zusammenhängen, aber aus verschiedenen Quellen gespeist werden. Den Autoritarismus nährt das Bild einer gefährlichen Welt und der Wunsch nach Sicherheit und Ordnung; die *soziale Dominanzorientierung* nährt das Bild einer Welt als Wettkampf, in der es um Macht und darum geht, über anderen zu stehen, und sie wächst dort, wo Ungleichheit erlebt wird (Osborne u. a. 2023). Fromms Masochist und Fromms Sadist sind dort zwei Menschen, die oft derselbe sind, aber nicht immer.
 
@@ -350,6 +350,10 @@ Speit erinnert an Fromms frühe Umfrage mit Hilde Weiß: Arbeiter und Angestellt
 
 Friedmans Autorität gilt nur, solange sie sich korrigieren lässt; verwandt mit Fromms rationaler Autorität, die den Abstand zum anderen abbauen will (unsere Brücke).
 
+### → [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
+
+Unter dem Druck des Wettbewerbs nehme das technisch Mögliche den Charakter des Notwendigen an, schreibt Papst Leo XIV. Ende 2026. Fromm sah darin ein Gesetz, der Papst eine Lage, die Politik noch ändern kann.
+
 ---
 
 ## Weiterdenken
@@ -361,4 +365,4 @@ Friedmans Autorität gilt nur, solange sie sich korrigieren lässt; verwandt mit
 > - Das traurige Gesicht der Mutter ist für Fromm stärker als der Stock des Vaters. *Spricht das gegen eine sanfte Erziehung — oder nur dafür, die Enttäuschung auszusprechen, statt sie still wirken zu lassen?*
 
 > [!note] Korrigiert am 31.12.2026
-> In der Nachbesprechung hieß es, im Längsschnitt komme die Bedrohung zuerst und der Autoritarismus danach. Die Studie fand beide Richtungen.
+> In der Nachbesprechung hieß es, im Längsschnitt komme die Bedrohung zuerst und der Autoritarismus danach. Die Studie fand beide Richtungen. Und der Vergleich über 91 Länder misst rechte Haltungen, nicht eigens Autoritarismus, wie es hier hieß.

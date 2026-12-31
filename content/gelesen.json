@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 424,
-   "aufrufe": 477
+   "leser": 425,
+   "aufrufe": 478
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 213,
-   "aufrufe": 256
+   "leser": 212,
+   "aufrufe": 255
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 60,
-   "aufrufe": 69
+   "leser": 61,
+   "aufrufe": 70
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 215,
-     "aufrufe": 242
+     "leser": 216,
+     "aufrufe": 243
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -340,8 +340,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 17,
-     "aufrufe": 18
+     "leser": 18,
+     "aufrufe": 19
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -509,11 +509,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Bennet-Brämer",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Giulia-Enders",
      "leser": 2,
      "aufrufe": 2
@@ -584,11 +579,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/Geistesblitz/Judith-Mangelsdorf-Flourishing-und-Mattering",
-     "leser": 1,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/Geistesblitz/Mark-Benecke-und-Ines-Azrael-KI-Agenten-2,-Ab-wann-Bewusstsein",
      "leser": 1,
      "aufrufe": 2
@@ -607,6 +597,16 @@
      "pfad": "/Zeitgeist/Markus-Gabriel-Ethische-Intelligenz-(scobel)",
      "leser": 1,
      "aufrufe": 2
+    },
+    {
+     "pfad": "/Zeitgeist/Nico-Semsrott-Bruessel-sehen-und-sterben",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Aladin-El-Mafaalani-Kinder-als-diskriminierte-Minderheit-(taz-lab-2025)",
+     "leser": 1,
+     "aufrufe": 1
     }
    ]
   },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 424,
-     "aufrufe": 477
+     "leser": 425,
+     "aufrufe": 478
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 213,
-     "aufrufe": 256
+     "leser": 212,
+     "aufrufe": 255
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 60,
-     "aufrufe": 69
+     "leser": 61,
+     "aufrufe": 70
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -920,13 +920,13 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1105,
-     "aufrufe": 1325
+     "leser": 1106,
+     "aufrufe": 1326
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 557,
-     "aufrufe": 622
+     "leser": 558,
+     "aufrufe": 623
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1225,13 +1225,13 @@
    "pfade": [
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 1105,
-     "aufrufe": 1325
+     "leser": 1106,
+     "aufrufe": 1326
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 557,
-     "aufrufe": 622
+     "leser": 558,
+     "aufrufe": 623
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1595,8 +1595,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 13,
-     "aufrufe": 13
+     "leser": 14,
+     "aufrufe": 14
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",

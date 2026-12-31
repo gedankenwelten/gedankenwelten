@@ -262,7 +262,7 @@ Die Spur verfolgt den Krieg, dessen Folgekosten Biersky hier an der Zapfsäule a
 
 ### → [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI]]
 
-Thiels Emigration ist das logische Endstadium dessen, was Klarsprech anatomiert: ein Akteur, der Staaten als Substrate benutzt und verlässt, sobald sie seinen Interessen nicht mehr dienen. Exit als politische Praxis, nicht als Niederlage.
+Klarsprech erzählt, wie Thiel zu seinem Einfluss auf Politik, Sicherheit und Justiz kam. Daneben liest sich die Villa in Buenos Aires wie ein Ausweg, den er sich offenhält, so unsere Lesart. Er selbst schweigt dazu, und das KI-Tribunal, um das es dort zuletzt geht, ist seit Ende Mai offline.
 
 ### → [[Zeitgeist/Grenzgaenger Studios — Wie Peter Thiel den Westen umbauen will]]
 

@@ -131,14 +131,14 @@ Der Biologe Harendra Bargali (Corbett Foundation) hat eine einfache Lösung: **S
 
 > *„Zum Glück haben wir bisher von keinem der Orte, wo die Laternen stehen, gehört, dass jemand von wilden Tigern oder Leoparden angegriffen wurde."*
 
-Nebenwirkung: Wo Menschen keine Angst mehr haben müssen, sinkt auch der Jagddruck auf Wildtiere. Solarlaternen als Beitrag zu Tierschutz und menschlicher Sicherheit gleichzeitig.
+Nebenwirkung: Wo Menschen keine Angst mehr vor Wildtieren haben müssen, sagt der Film, können sie friedlich neben ihnen leben und sie sogar schützen. Solarlaternen als Beitrag zu Tierschutz und menschlicher Sicherheit gleichzeitig.
 
 ---
 
 ## Faktencheck
 
 > [!success] Bestätigt — Tigerpopulation verdoppelt
-> Seit Beginn des nationalen Tigerschutzprogramms 2006 ist die indische Tigerpopulation tatsächlich von ca. 1.411 auf über 3.000 gestiegen (Zensus 2023). Quelle: National Tiger Conservation Authority of India.
+> Die Zahl der Tiger in Indien ist von geschätzt 1.411 im Jahr 2006 auf 3.682 im Jahr 2022 gestiegen (Spanne 3.167 bis 3.925). 2006 wurde zum ersten Mal mit der heutigen Methode gezählt; das Schutzprogramm Project Tiger gibt es schon seit 1973. Quelle: National Tiger Conservation Authority, [Zählungen](https://ntca.gov.in/monitoring/) und [Project Tiger](https://ntca.gov.in/about-us/) · [indische Regierung](https://pib.gov.in/PressReleasePage.aspx?PRID=2076921)
 
 > [!success] Bestätigt — Biogas-Sack-Technologie für Afrika
 > Solarbetriebene und einfache Biogasanlagen für Subsahara-Afrika sind eine etablierte Kategorie (z.B. SimGas, CAMARTEC). Das Prinzip des Plastik-Bag-Digesters ist dokumentiert und in der Praxis erprobt.
@@ -212,3 +212,6 @@ Die August-Ausgabe schreibt den Faden fort: US-Solarboom trotz Förder-Aus und n
 ### → [[GoodNews/Good News - Was von 2026 bleibt#Der Kater sitzt im Gehege|Good News — Was von 2026 bleibt]]
 
 Kasachstan fängt an, wo Indien schon weiter ist. Im Juli 2026 kam dort eine Tigerin frei, im Oktober ein Kater; er lief aus dem Reservat und sitzt wieder im Gehege. Auch dort sorgen sich die Dörfer, dort um ihr Vieh.
+
+> [!note] Korrigiert am 31.12.2026
+> Das indische Tigerschutzprogramm begann 1973, nicht 2006; 2006 war die erste Zählung mit der heutigen Methode. Dass durch die Laternen der Jagddruck sinke, sagt der Film nicht, wir haben den Satz ersetzt.

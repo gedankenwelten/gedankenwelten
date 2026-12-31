@@ -217,7 +217,7 @@ Die eigentliche Leistung des Videos liegt in seinen Trennungen: Dunkelflaute geg
 - [UK-Regierung 2016: SMR Cost Reduction Study (TEA Projects 5–7)](https://assets.publishing.service.gov.uk/media/5a8244b8ed915d74e6236aef/TEA_Projects_5-7_-_SMR_Cost_Reduction_Study.pdf) — die Schätzung von etwa 17 Reaktoren
 - [Idaho National Laboratory 2026](https://inldigitallibrary.inl.gov/content/uploads/50/2026/04/Sort_107010.pdf) — Lernraten für SMR
 - [World Nuclear News: Budget für Kanadas erstes SMR-Projekt](https://www.world-nuclear-news.org/articles/what-is-the-budget-for-canadas-first-smr-project) — Darlington
-- [Lazard LCOE+ Juni 2025](https://www.lazard.com/media/uounhon4/lazards-lcoeplus-june-2025.pdf) — Stromgestehungskosten im Vergleich
+- [Lazard LCOE+ Juni 2025](https://www.lazard.com/media/5tlbhyla/lazards-lcoeplus-june-2025-_vf.pdf) — Stromgestehungskosten im Vergleich
 - [Fraunhofer ISE: Stromgestehungskosten erneuerbarer Energien](https://www.ise.fraunhofer.de/de/veroeffentlichungen/studien/studie-stromgestehungskosten-erneuerbare-energien.html)
 - [IAEA PRIS](https://pris-stats.iaea.org/) — weltweite Reaktorstatistik
 - [BASE: Partitionierung und Transmutation](https://www.base.bund.de/de/nukleare-sicherheit/kerntechnik/partitionierung-transmutation/partitionierung-transmutation.html)

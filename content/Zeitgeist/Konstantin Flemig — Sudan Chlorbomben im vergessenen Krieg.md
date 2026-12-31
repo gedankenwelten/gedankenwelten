@@ -251,7 +251,7 @@ Seit Juni prüft die Spur eine These, die Flemig in einem Satz ausspricht: Wo di
 
 ### → [[WDR Europaforum — Out of order Voelkerrecht]]
 
-Flemig fürchtet, dass wir „von Syrien über den Sudan“ in eine Welt driften, in der Giftgas zu den normalen Kriegswaffen gehört. Sham Jaff lässt die Linie früher beginnen: Sie erinnert daran, dass der Chemiewaffeneinsatz im Irak folgenlos blieb, weil geopolitische Interessen schwerer wogen. Für sie ist der vergessene Krieg der Normalfall von 85 Prozent der Menschheit. So bekommt Flemigs Befund eine Vorgeschichte und eine unbequeme Frage: Zerfällt das Chemiewaffenverbot gerade, oder stand es an den Rändern der Aufmerksamkeit nie so fest, wie es von Europa aus aussah?
+Flemig fürchtet, dass wir „von Syrien über den Sudan“ in eine Welt driften, in der Giftgas zu den normalen Kriegswaffen gehört. Sham Jaff lässt die Linie früher beginnen: Sie erinnert daran, dass der Chemiewaffeneinsatz im Irak „gar keine Konsequenzen“ hatte, und zählt ihn zu den Momenten, in denen das Völkerrecht die Kurden übersehen habe ([▶ 23:23](https://www.youtube.com/watch?v=7nKJtaD5_x4&t=1403)). 85 Prozent der Menschheit, sagt sie, lebten ohnehin damit, dass Recht gebrochen wird und niemand etwas tut ([▶ 13:49](https://www.youtube.com/watch?v=7nKJtaD5_x4&t=829)). So bekommt Flemigs Befund eine Vorgeschichte und eine unbequeme Frage: Zerfällt das Chemiewaffenverbot gerade, oder stand es an den Rändern der Aufmerksamkeit nie so fest, wie es von Europa aus aussah?
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 
@@ -279,3 +279,6 @@ Dort geht es um Zeltstangen, die vor Gaza liegen bleiben, weil sie auch militär
 > - Die Armee setzt Gas gegen eine Miliz ein, die Völkermord begeht. *Verändert das irgendetwas an der Bewertung — und wenn nicht, warum spüren wir trotzdem den Sog dieser Frage?*
 > - Hilfsorganisationen stehen vor der Wahl zwischen Cholera und Chlorbombe. *Wie viel Kontrolle verträgt humanitäre Hilfe, bevor sie aufhört, neutral zu sein — und wer entscheidet das, die Geber oder die Durstigen?*
 > - Aufmerksamkeit ist endlich; niemand kann allen Kriegen zugleich zusehen. *Wenn also immer irgendein Krieg vergessen wird — nach welchem Maß geschieht diese Auswahl, und ist es eines, das wir gewählt hätten?*
+
+> [!note] Korrigiert am 31.12.2026
+> In den Verbindungen stand, für Sham Jaff sei der vergessene Krieg der Normalfall von 85 Prozent der Menschheit. Das war unsere Zuspitzung. Sie spricht davon, dass Recht gebrochen wird und niemand etwas tut.
