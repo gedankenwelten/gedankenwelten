@@ -116,7 +116,7 @@ Hinzu kommt das Demokratieverständnis von Familienministerin Prien: *„Vielfal
 
 Semsrott stellt drei konkrete FragDenStaat-Kampagnen als Modelle vor:
 
-**Gewerbesteueroasen in Deutschland** — FragDenStaat entdeckte und visualisierte Dutzende Orte, an denen Konzerne ihren steuerlichen Sitz in Scheinbüros anmelden, um niedrige Gewerbesteuer zu zahlen. Tochterfirmen der Deutschen Bank mit 10 Milliarden Euro Eigenkapital saßen im Gerätehaus der freiwilligen Feuerwehr in Lützen (Sachsen-Anhalt). Eine Recherche aus Handelsregister, Datenbanken und Besuchen vor Ort, die 40.000 bis 50.000 Euro kostete. Der Schaden durch alle Oasen zusammen wird auf rund eine Milliarde Euro im Jahr geschätzt. Die erste Razzia erfolgte wenige Monate nach Veröffentlichung.
+**Gewerbesteueroasen in Deutschland** — FragDenStaat entdeckte und visualisierte Dutzende Orte, an denen Firmen ihren Sitz anmelden und die Gewerbesteuer niedrig ist. In Lützen (Sachsen-Anhalt) sind drei Tochterfirmen der Deutschen Bank mit zusammen mehr als 10 Milliarden Euro Eigenkapital gemeldet, unter anderem im Gerätehaus der Freiwilligen Feuerwehr. Die Gemeinde bestätigt „Tätigkeiten vor Ort“, und die Bank teilt mit, die Geschäftsleitung der Gesellschaften erfolge in Lützen ([FragDenStaat](https://fragdenstaat.de/artikel/exklusiv/2025/11/das-steueroasen-verzeichnis/)). Eine Recherche aus Handelsregister, Datenbanken und Besuchen vor Ort, die 40.000 bis 50.000 Euro kostete. Der Schaden durch alle Oasen zusammen wird auf rund eine Milliarde Euro im Jahr geschätzt. Wenige Monate nach der Veröffentlichung gab es eine Razzia, nicht in Lützen, sondern bei einem Dienstleister in Monheim am Rhein, der mehr als hundert Firmen Scheinsitze ermöglicht haben soll ([tagesschau](https://www.tagesschau.de/investigativ/wdr/briefkastenfirmen-steueroasen-deutschland-100.html)).
 
 *„Ja, da kann man 5 Jahre ‚Demokratie leben‘ mit finanzieren. Das Geld ist nicht weg, es ist nur anders verteilt.“* [▶ 18:39](https://www.youtube.com/watch?v=7waHkzEHcuw&t=1119)
 
@@ -347,3 +347,6 @@ Semsrott wurde nach einer AfD-Anfrage aus der Stadtbibliothek Magdeburg ausgelad
 
 > [!note] Korrigiert am 30.12.2026
 > Die Zahl von 9.000 Inhaftierten im Jahr stand hier als bestätigt; sie ist eine Schätzung, eine Studie kommt auf rund 6.700 bis gut 12.000. Und über die Chats zur Berliner Fördergeldaffäre berichtete der *Tagesspiegel* schon am 3. März, FragDenStaat stellte sie im April im Wortlaut ins Netz.
+
+> [!note] Korrigiert am 31.12.2026
+> Die Tochterfirmen der Deutschen Bank in Lützen standen hier direkt neben „Scheinbüros“ und einer Razzia, ohne die Antwort der Bank und der Gemeinde. Beide sagen, dass dort gearbeitet wird, und die Razzia galt einem Dienstleister in Monheim.

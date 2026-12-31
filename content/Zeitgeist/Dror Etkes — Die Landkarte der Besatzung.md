@@ -97,7 +97,7 @@ Quelle: [Siedlungsbau-Experte Dror Etkes über die israelische Gesellschaft — 
 
 [▶ 37:26](https://www.youtube.com/watch?v=TEUL6L0N24Y&t=2246) — Auf den Einwand, dass der UN-Sicherheitsrat, Europa, die USA, die Bundesregierung, die meisten deutschen Parteien und die palästinensische Führung von zwei Staaten sprechen: Leben die in einer anderen Realität? — „Ja, die leben in einer anderen Realität. Es ist vorbei. Es ist vorbei. Es ist vorbei."
 
-[▶ 37:26](https://www.youtube.com/watch?v=TEUL6L0N24Y&t=2246) — Seine Zusatzfrage zur Vollstreckung ist die praktischste Widerlegung des Gutachtens, die man hören kann: Wenn die Armee die Siedler räumen müsste — „*Und wer ist die Armee?*" Wahrscheinlich viele Siedler. Jahrgang 2004, also nach der Besatzung geboren.
+[▶ 37:58](https://www.youtube.com/watch?v=TEUL6L0N24Y&t=2278) — Dann geht es darum, wer das Gutachten vollziehen sollte. Tilo sagt, wenn er den Gerichtshof richtig verstanden habe, müsste die israelische Armee zu den Siedlern gehen. Etkes fragt zurück: „*Und wer ist IDF?*“ Wahrscheinlich viele Siedler dabei, sagt Tilo. Und auch die anderen, fährt Etkes fort: Wann sind sie geboren? 2004, 2005, Jahrzehnte nach dem Beginn der Besatzung. Seine Frage widerlegt das Gutachten nicht. Sie zeigt, an wem der Vollzug hängen würde.
 
 ### Die Grüne Linie, die nie auf einer Karte war
 
@@ -231,3 +231,6 @@ Das Panorama liest alle sieben Gespräche dieser Reise nebeneinander — und zei
 > - „Kennen Sie irgendeinen Menschen, der einfach seine Privilegien aufgibt?" Wenn die ehrliche Antwort Nein lautet und Veränderung nur über schlechtere Alternativen kommt — heißt das, auf Einsicht zu hoffen sei naiv und Druck die einzige moralische Option? Und wer trägt die Kosten des Drucks?
 > - Er verdankt sein Sehen ausgerechnet drei Jahren, in denen er nachts Menschen aus ihren Häusern holte. Kann man jemandem seine Erkenntnis danken, ohne den Weg dahin gutzuheißen — und was folgt daraus für alle, die nie in eine solche Lage kommen?
 > - „Irgendwann kriegst du zu essen, was du gekocht hast." Wenn das stimmt: Was kochen wir gerade, und woran würden wir es rechtzeitig merken?
+
+> [!note] Korrigiert am 31.12.2026
+> Den Wortwechsel darüber, wer die Siedlungen räumen müsste, hatten wir ganz Etkes zugeschrieben und seine Frage ungenau zitiert. Am Ton und am Bild geprüft: Die Armee bringt Tilo Jung ins Gespräch, Etkes fragt zurück. Als „Widerlegung“ des Gutachtens taugt die Frage nicht, das war unsere Zuspitzung.

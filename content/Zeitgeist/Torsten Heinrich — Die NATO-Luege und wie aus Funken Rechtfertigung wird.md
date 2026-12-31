@@ -246,7 +246,7 @@ Münkler liefert das Weltbild, das Heinrich nur benennt: Eurasismus als gelehrte
 
 ### → [[WDR Europaforum — Out of order Voelkerrecht]]
 
-Der härteste Einwand gegen den Dimensions-Maßstab, aus der Gegenrichtung. Wo Heinrich Kosovo einräumt und den Rechtsbruch dann nach Größenordnung sortiert, halten Kaleck, Ambos und Jaff dagegen: Für 85 Prozent der Menschheit war die Ordnung nie in Ordnung, und das Sortieren nach Dimension ist selbst schon westliche Praxis. Heinrichs Skala braucht jemanden, der sie hält — diese Note fragt, wer das je war.
+Der härteste Einwand gegen den Dimensions-Maßstab, aus der Gegenrichtung. Wo Heinrich Kosovo einräumt und den Rechtsbruch dann nach Größenordnung sortiert, hält Kaleck dagegen, die Welt sei auch seit 1945 nicht in Ordnung gewesen, und Jaff, 85 Prozent der Menschheit lebten ohnehin damit, dass Recht gebrochen wird und niemand etwas tut. Das Sortieren nach Dimension wäre dann selbst schon westliche Praxis, so unsere Folgerung. Heinrichs Skala braucht jemanden, der sie hält — diese Note fragt, wer das je war.
 
 ### → [[ARTE — Hybrider Angriff Putins Krieg gegen Europas Osten]]
 

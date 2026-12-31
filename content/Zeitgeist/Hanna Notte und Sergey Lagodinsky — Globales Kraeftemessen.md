@@ -316,7 +316,7 @@ Der stärkste Gegenpol, und er überrascht. Auch Prashad verwirft die „Multipo
 
 ### → [[WDR Europaforum — Out of order Voelkerrecht]]
 
-Lagodinskys „Sündenfall Irakkrieg“, ausgeführt: Kaleck beschreibt das instrumentelle Verhältnis des Westens zum Völkerrecht seit Guantánamo, Sham Jaff sagt, für 85 Prozent der Menschheit sei die Welt nie in Ordnung gewesen. Das ist der Boden, auf dem der Satz der afrikanischen Außenministerin wächst. Ambos hält dagegen, das Völkerrecht schütze gerade die Schwächeren — ein Interesse, kein Idealismus, und damit nah an Lagodinskys „hirngeleitet“.
+Lagodinskys „Sündenfall Irakkrieg“, ausgeführt: Kaleck beschreibt das instrumentelle Verhältnis des Westens zum Völkerrecht seit Guantánamo, Sham Jaff sagt, 85 Prozent der Menschheit lebten ohnehin damit, dass Recht gebrochen wird und niemand etwas tut. Das ist der Boden, auf dem der Satz der afrikanischen Außenministerin wächst. Ambos hält dagegen, das Völkerrecht schütze gerade die Schwächeren — ein Interesse, kein Idealismus, und damit nah an Lagodinskys „hirngeleitet“.
 
 ### → [[Herfried Münkler — Europas Platz in der neuen Weltordnung]]
 

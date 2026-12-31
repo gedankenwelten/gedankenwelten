@@ -222,7 +222,7 @@ Die Bevölkerungen sind kühler als ihre Regierungen. In 38 afrikanischen Lände
 
 **Die Stimmen**
 
-- **[[WDR Europaforum — Out of order Voelkerrecht#Jaff Die Welt war für 85 % der Menschheit nie in Ordnung|Sham Jaff]]:** Die Ordnung nach 1945 lief neben weiterbestehenden Kolonialkriegen her; für die 85 Prozent außerhalb des Westens ist die „neue Weltunordnung“ die alte.
+- **[[WDR Europaforum — Out of order Voelkerrecht#Jaff 85 % der Menschheit kennen Rechtsbruch ohne Folgen|Sham Jaff]]:** Die Ordnung nach 1945 lief neben weiterbestehenden Kolonialkriegen her; die 85 Prozent außerhalb des Westens leben ohnehin damit, dass Recht gebrochen wird und niemand etwas tut.
 - **[[Elmar Thevessen - Die neue Weltunordnung#Die Chance der Mittelmächte|Elmar Theveßen]]:** Der direkte Gegenpol — die regelbasierte Nachkriegsordnung sei „das erfolgreichste Experiment der Menschheitsgeschichte“, zu renovieren statt zu zerstören, mit den Mittelmächten von Südafrika bis Indien als Verbündeten.
 - **[[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen#David gegen Goliath|Hanna Notte]]:** Russland verfängt mit Doppelmoral-Vorwürfen, konservativen Werten und geerbter Dankbarkeit, inszeniert als David gegen den westlichen Goliath; die Ukrainer sollen selbst erzählen, westliche Diplomaten nicht belehren.
 - **[[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen#Multipolar ist nicht multilateral|Sergey Lagodinsky]]:** Der Irakkrieg war der „Sündenfall“ — und trotzdem heißt Multipolarität nur „mehr Herrscher“: Wer die Herrschaft eines Pols kritisiert, fordert damit noch keine Regeln.

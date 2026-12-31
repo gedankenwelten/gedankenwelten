@@ -253,7 +253,7 @@ Goldmanns Frage hat dort einen eigenen Abschnitt bekommen: Worauf ruht dieses Re
 
 ### → [[WDR Europaforum — Out of order Voelkerrecht#Ambos Völkerrecht ist Eigeninteresse, kein Idealismus|WDR Europaforum — Out of order?]]
 
-Kai Ambos kommt vom selben Punkt und braucht dafür keine Ökonomie: Das Gewaltverbot schützt die Schwächeren, also auch Deutschland. Sham Jaff würde Goldmanns Anfang verschieben, für 85 Prozent der Menschheit sei die Welt schon vorher nicht in Ordnung gewesen. Und Wolfgang Kaleck verlangt dort wie Goldmann, dass Europa auch in der Weltwirtschaft Vorrechte abgibt.
+Kai Ambos kommt vom selben Punkt und braucht dafür keine Ökonomie: Das Gewaltverbot schützt die Schwächeren, also auch Deutschland. Sham Jaff würde Goldmanns Anfang verschieben: 85 Prozent der Menschheit, sagt sie, lebten ohnehin damit, dass Recht gebrochen wird und niemand etwas tut. Und Wolfgang Kaleck verlangt dort wie Goldmann, dass Europa auch in der Weltwirtschaft Vorrechte abgibt.
 
 ### → [[Arnaud Orain — Kapitalismus der Endlichkeit]]
 

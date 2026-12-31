@@ -117,7 +117,7 @@ Das Argument „Ich habe nur Befehle befolgt" ist kein Argument. Wer gehorcht, e
 
 **Die Trennungslinie** zwischen denen, die urteilen, und denen, die sich kein Urteil bilden, verläuft quer zu allen sozialen Unterschieden — quer durch Bildung, Klasse, Kultur.
 
-Arendt verlangt dabei keinen Heroismus: *„Man kann von keinem Familienvater verlangen, dass er sich zum Helden macht und seine Familie gefährdet."* Was sie verlangt, ist das Minimum: die Fähigkeit, zwischen gut und böse zu unterscheiden — die, nach ihr, auch der Bauer im hintersten ostpreußischen Dorf besitzt.
+Arendt verlangt dabei keinen Heroismus. Im Gespräch nach der Lesung gibt Antonia Grunenberg, die Gründerin des Hannah-Arendt-Zentrums in Oldenburg, den Gedanken so wieder: Man könne von keinem Familienvater verlangen, dass er sich zum Helden macht. Voraussetzen könne man aber die Fähigkeit, zwischen Gut und Böse zu unterscheiden, die auch der Bauer im hinterletzten ostpreußischen Dorf habe, und sie befähige dazu, nicht mitzumachen ([▶ 61:35](https://www.youtube.com/watch?v=uNPOVaeawJ0&t=3695)).
 
 > [!note] Eigene Einschätzung
 > Die Umformulierung von „Warum hast du gehorcht?" zu „Warum hast du Unterstützung geleistet?" ist linguistisch präzise und politisch explosiv. Sie macht das Passive aktiv. Gehorsam klingt nach Ohnmacht — Unterstützung nach Entscheidung. Das verändert die moralische Frage vollständig. Und es gilt nicht nur für Diktaturen: Jeder, der heute ein System stützt, das Schaden anrichtet — durch Schweigen, durch Wegsehen, durch Weitermachen — unterstützt es. Arendt gibt dem keine Entschuldigung.
@@ -342,3 +342,6 @@ Krastevs Hoffnungs-Begriff (via Havel) trifft Arendts *Denken ohne Geländer*: b
 ### → [[Byung-Chul Han — Das Glueck kommt durch die Haende|Byung-Chul Han — Das Glück kommt durch die Hände]]
 
 Han beruft sich in seiner Infokratie-Diagnose direkt auf Arendt: Wahrheit als „Boden, auf dem wir stehen, und Himmel, der sich über uns erstreckt" — gegen die Bodenlosigkeit der Information, die kein Verweilen und kein Versprechen mehr kennt. Auch beim Handeln ruft er sie auf: Wer nur noch wischt und konsumiert, verlasse die Freiheit, von der sie spricht.
+
+> [!note] Korrigiert am 31.12.2026
+> Der Satz über den Familienvater, der kein Held sein muss, stand hier als wörtliches Zitat Arendts. Im Video gibt Antonia Grunenberg den Gedanken mit eigenen Worten wieder.

@@ -66,7 +66,7 @@ Später erinnert er daran, dass selbst das Gewaltverbot kein Produkt von Pazifis
 
 Und er wehrt sich gegen die Rede vom sterbenden Völkerrecht überhaupt: Die Medien meinten nur einen kleinen Ausschnitt, das Friedensvölkerrecht. Völkerrecht sei jede Regel jenseits des Nationalen — der Grenzverkehr nach Polen, das Seerecht, die Datenschutz-Grundverordnung, die entstehenden KI-Regeln. *„Das Völkerrecht ist ein riesiges Gebiet und es ist absolut kicking and alive"* ([▶ 9:23](https://www.youtube.com/watch?v=7nKJtaD5_x4&t=563)). Selbst im Iran-Konflikt berufe sich ausgerechnet die US-Regierung aufs Seerecht, wenn es um die Straße von Hormus geht.
 
-### Jaff: Die Welt war für 85 % der Menschheit nie in Ordnung
+### Jaff: 85 % der Menschheit kennen Rechtsbruch ohne Folgen
 
 [▶ 4:48](https://www.youtube.com/watch?v=7nKJtaD5_x4&t=288) — Sham Jaff verschiebt die Perspektive grundsätzlicher. Die offizielle Erzählung — nach 1945 etabliert sich eine Ordnung universellen Schutzes — verschweigt, dass zur selben Zeit die Kolonialreiche weiterexistierten und Kolonialkriege weitergeführt wurden; europäische Staaten profitierten massiv von Gewalt außerhalb Europas. Von außen betrachtet begleitet das Völkerrecht darum seit jeher eine Legitimitätsfrage: Gelten die Regeln für alle?
 
@@ -226,7 +226,7 @@ Jaffs 85 Prozent bekommen bei Prashad ihre institutionelle Definition: Der Globa
 
 ### → [[Torsten Heinrich — Die NATO-Luege und wie aus Funken Rechtfertigung wird]]
 
-Der Gegentest zu Heinrichs Maßstab. Er räumt Kosovo als Rechtsbruch ein und sortiert dann nach Größenordnung — Apfel gegen Marktstand. Kaleck, Ambos und Jaff halten dagegen, dass genau dieses Sortieren westliche Praxis ist und die Ordnung für den Großteil der Menschheit nie in Ordnung war. Wer beide liest, sieht: Der Maßstab taugt nur, solange jemand ihn glaubwürdig hält.
+Der Gegentest zu Heinrichs Maßstab. Er räumt Kosovo als Rechtsbruch ein und sortiert dann nach Größenordnung — Apfel gegen Marktstand. Kaleck hält dagegen, die Welt sei auch seit 1945 nicht in Ordnung gewesen, und Jaff, 85 Prozent der Menschheit lebten ohnehin damit, dass Recht gebrochen wird und niemand etwas tut. Das Sortieren wäre dann selbst westliche Praxis, so unsere Folgerung. Wer beide liest, sieht: Der Maßstab taugt nur, solange jemand ihn glaubwürdig hält.
 
 ### → [[Zeitgeist/Staiy — News Strafgerichtshof, Verius-Milliarde und Kanzlerschweigen (19.08.2026)|Staiy — News Strafgerichtshof, Verius-Milliarde und Kanzlerschweigen (19.08.2026)]]
 
@@ -238,7 +238,7 @@ Jaffs Satz über die 85 Prozent, die Rechtsbrüche anprangern, während niemand 
 
 ### → [[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen|Hanna Notte und Sergey Lagodinsky — Globales Kräftemessen]]
 
-Sergey Lagodinsky, selbst Völkerrechtler, nennt den Irakkrieg den „Sündenfall“, mit dem das Zerbröseln der Regeln lange vor Trump und Putin begann. Hanna Notte zeigt, wie Russland diesen Riss im Globalen Süden nutzt, wo die Weltordnung für die meisten nie in Ordnung war.
+Sergey Lagodinsky, selbst Völkerrechtler, nennt den Irakkrieg den „Sündenfall“, mit dem das Zerbröseln der Regeln lange vor Trump und Putin begann. Hanna Notte zeigt, wie Russland diesen Riss im Globalen Süden nutzt, wo, wie Jaff sagt, immer wieder bezweifelt wird, ob die Regeln für alle gelten.
 
 ### → [[Christoph Safferling — Nuernberg und die Ohnmacht des Voelkerrechts]]
 
@@ -260,7 +260,10 @@ Was Kaleck in wenigen Sätzen über Guantánamo sagt, erzählt Ofteringer ausfü
 
 > [!question] Was Sokrates vielleicht gefragt hätte
 > - Ambos verteidigt das Völkerrecht aus Eigeninteresse, Kaleck aus Gerechtigkeit, Jaff prüft es an der Erfahrung der Schwächsten. *Welche der drei Begründungen trägt noch, wenn die anderen beiden fallen?*
-> - Wenn Jaff recht hat und 85 % der Menschheit die Regelverstöße des Westens immer schon sahen — war die „regelbasierte Ordnung" dann je eine Ordnung, oder nur eine besonders gut erzählte Hegemonie? Und folgt daraus Zynismus — oder gerade die Pflicht, sie endlich universell zu machen?
+> - Wenn Jaff recht hat und 85 % der Menschheit ohnehin damit leben, dass Recht gebrochen wird und niemand etwas tut — war die „regelbasierte Ordnung" dann je eine Ordnung, oder nur eine besonders gut erzählte Hegemonie? Und folgt daraus Zynismus — oder gerade die Pflicht, sie endlich universell zu machen?
 > - Kaleck nennt Merz' „Die Mittel des Völkerrechts waren erschöpft" eine Notlüge und zählt ungenutzte Mittel auf. *Woran erkennt man den Unterschied zwischen einem Werkzeug, das versagt hat, und einem Werkzeug, das nie ernsthaft benutzt wurde?*
 > - Ein europäischer Sitz im Sicherheitsrat statt zwei nationaler — der Vorschlag liegt seit Jahren vor und kostet genau die, die ihn umsetzen müssten. Gibt es historische Beispiele, in denen Mächte freiwillig Privilegien abgaben, bevor sie dazu gezwungen wurden?
 > - Kaleck findet Hoffnung in Buenos Aires und Südafrika, Jaff in Ruandas Gacaca-Gerichten — [[Zeitgeist/Schwarz und Obermaier — Vom Smartphone ins Gericht|Schwarz und Obermaier]] in Smartphone-Beweisen. *Was heißt es über den Zustand der Institutionen, wenn die Hoffnung des Völkerrechts fast ausschließlich außerhalb von ihnen wohnt?*
+
+> [!note] Korrigiert am 31.12.2026
+> Eine Überschrift schrieb Sham Jaff den Satz zu, die Welt sei für 85 Prozent der Menschheit nie in Ordnung gewesen. Dass sie nicht in Ordnung war, sagt Wolfgang Kaleck, und ohne die Zahl. Jaff sagt, 85 Prozent der Menschheit lebten ohnehin damit, dass Recht gebrochen wird und niemand etwas tut.
