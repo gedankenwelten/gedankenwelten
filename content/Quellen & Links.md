@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## Joseph Weizenbaum — Der Elefant auf dem Hügel
+
+| | |
+|---|---|
+| **Vortrag** | [Gesellschaftsverändernde Einflüsse der maschinellen „Intelligenz“](https://www.youtube.com/watch?v=yDvVx_VzxfA) (Evangelische Akademie Bad Boll, Mai 1990, 57 Min., nur Ton) · [Vorlesung in Magdeburg, 2007](https://www.youtube.com/watch?v=Ssks6y7Xskw) |
+| **Forschung** | [Vafa u. a. 2024](https://doi.org/10.48550/arxiv.2406.01382) · [Jones & Bergen 2026](https://doi.org/10.1073/pnas.2524472123) · [Mitchell & Krakauer 2023](https://doi.org/10.1073/pnas.2215907120) · [Brooks 1990](https://doi.org/10.1016/s0921-8890(05)80025-9) |
+| **Notiz** | [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel]] |
+| **Vita** | [[DenkerVita/Joseph Weizenbaum]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Weizenbaum_BadBoll_1990_yDvVx_VzxfA_Transkript.txt` · `Gedankenwelten/Transkripte/Weizenbaum_Magdeburg_2007_Ssks6y7Xskw_Transkript.txt` |
+
 ## Gert Scobel — Der Papst, die KI und die Urteilskraft
 
 | | |

@@ -587,6 +587,10 @@ Der Markt zu Mühlhoffs Gedankenexperiment: Für die Duke University schrieb Joa
 
 In einer Fernsehrunde vom Januar 2026 prüft Mühlhoff mit Aram Ziai und Lena Ulbricht den Kolonialvergleich: Europa sei keine Kolonie, und ohne Armee und Landnahme scheitere die direkte Analogie „so ein bisschen“.
 
+### → [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel#Aspirin|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+
+Was Mühlhoff Technosolutionismus nennt, erzählt Weizenbaum 1990 als Arztbesuch: Das Aspirin hilft tatsächlich, niemand fragt nach der Ursache, und inzwischen wird die Krankheit schlimmer.
+
 ---
 
 ## Weiterdenken

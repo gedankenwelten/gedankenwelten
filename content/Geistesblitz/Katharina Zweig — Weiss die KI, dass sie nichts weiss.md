@@ -296,6 +296,10 @@ Wie aus *Reasoning* im Benchmark *Thinking* in der Werbung wurde, ist ein Lehrst
 
 Der Informatiker Sven Körner gibt bei Daniel Jung zu, er habe seit 2006 nicht geglaubt, dass sich Syntax statistisch erzeugen lässt; GPT-2 habe ihn widerlegt, perfekte Kommas, inhaltlich oft Blödsinn. Ob daraus Intelligenz wird, lässt er offen, wo Zweig nein sagt. Den Blödsinn sieht bei ihm „nur jemand, der sich auskennt“.
 
+### → [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel#Drei Proben genügen uns|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+
+ELIZAs Erfinder selbst, 1990 in Bad Boll. Warum wir der Maschine zu viel zutrauen, erklärt er an einem Taschenrechner: Nach drei richtigen Summen können wir nicht mehr glauben, dass er nur diese drei kann.
+
 ---
 
 ## Weiterdenken

@@ -407,6 +407,10 @@ Der Soziologe Butollo sieht dieselbe Bewegung und nennt einen anderen Grund. Bei
 
 Der Psychologe Gerd Gigerenzer zieht eine ähnliche Grenze wie Beck, auch er mit dem Heiraten als Beispiel. Beim Roulette kann man rechnen, bei der Frage, wen man heiraten soll, kennt man nicht einmal alles, was geschehen könnte. Er hat dafür zwei Wörter, Risiko und Ungewissheit, und empfiehlt für das zweite einfache Faustregeln.
 
+### → [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel#Das Auto kommt|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+
+Den Traum vom Bewusstsein in der Cloud kannte Weizenbaum schon 1990 aus seinem eigenen Institut. Sein Einwand ist ein anderer als Becks: Selbst wer das ganze Gehirn abschriebe, hätte die Welt vergessen, in der ein Mensch das meiste aufbewahrt.
+
 ---
 
 ## Weiterdenken

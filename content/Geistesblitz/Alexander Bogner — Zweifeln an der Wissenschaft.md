@@ -329,6 +329,10 @@ Auch der Arabist Thomas Bauer beschreibt Menschen, die in sich hineinhorchen und
 
 Bogners Bericht empfiehlt, zu begründen statt zu verkünden. Nassehi beschreibt, warum das selten geschieht: Eine Entscheidung wirkt sicherer, solange niemand nach ihren Voraussetzungen fragt. Der Vergleich ist unserer.
 
+### → [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel#Die Kathedrale am Charles River|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+
+Für Bogner hält die organisierte Skepsis die Wissenschaft beweglich. Weizenbaum, selbst Professor am MIT, sah in seinem Fach 1990 eher eine Kirche mit Glaubenssätzen. Der Vergleich ist unserer.
+
 ---
 
 ## Weiterdenken

@@ -267,6 +267,10 @@ Im April 2026 stritt derselbe Papst mit dem US-Präsidenten über Krieg und Gewa
 
 Im Abschnitt über Verantwortung steht, was die Forschung zum Urteilen unter Zeitdruck weiß: Er gehört zu den Dingen, die blindes Vertrauen in die Maschine verstärken.
 
+### → [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel#Die Kathedrale am Charles River|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+
+Weizenbaum drehte das Verhältnis 1990 um: Die Wissenschaft sei selbst eine Kirche geworden, mit Kardinälen und Dogma, und wer an seiner Universität religiös spreche, werde ausgelacht.
+
 ---
 
 ## Weiterdenken

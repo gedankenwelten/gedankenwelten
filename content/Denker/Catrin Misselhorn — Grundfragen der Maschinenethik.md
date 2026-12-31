@@ -390,6 +390,10 @@ Agenten bei OpenAI dichteten und malten beim Warten auf ihre Werkzeuge, ohne das
 
 Safranski wusste, was eine Pfeife ist, und trug sie trotzdem mit Chopin zu Grabe. Das passt zu Misselhorns Illusion, die bleibt, auch wenn man es besser weiß, so unsere Lesart.
 
+### → [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel#Mehr, als wir sagen können|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+
+Misselhorn sagt, der Maschine fehle die Bedeutung, Weizenbaum sagt, ihr fehle die Welt. Kein Modell könne den ganzen Menschen enthalten, weil jedes Modell davon lebt, fast alles wegzulassen.
+
 ---
 
 ## Weiterdenken

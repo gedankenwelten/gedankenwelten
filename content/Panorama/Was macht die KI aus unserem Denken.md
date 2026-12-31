@@ -300,6 +300,7 @@ Und kann eine Maschine lehren, was sie nicht erlebt hat? Als Anleiterin zur Medi
 
 **Die Stimmen**
 
+- **[[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel#Mehr, als wir sagen können|Joseph Weizenbaum (1990)]]:** Der Erfinder von ELIZA sagt, Computer verstünden *„in diesem Sinn … überhaupt nichts“*, und den ganzen Menschen könne kein Modell enthalten: Jedes Modell lässt fast alles weg. Das Zweite gilt weiter, das Erste ist seit den Sprachmodellen umstritten.
 - **[[Michael Hampe — Warum Debatten ueber KI und Willen truegen#Die Maschine liest Psychologiebücher|Michael Hampe]]:** Die KI liest Psychologiebücher; ihr „ich denke“ ist unser eigenes Vokabular, zurückgespielt, und wer darin Bewusstsein findet, hat *„mehrfach selbstversteckte Ostereier wiedergefunden“*.
 - **[[Constanze Kurz — Stochastischer Papagei, Chatkontrolle und Palantir#Der stochastische Papagei — was generative KI wirklich kann|Constanze Kurz]]:** Das Schlagwort vom stochastischen Papagei sei *„aus einer technischen Perspektive … sehr wahr“*, und trotzdem hätten die Modelle Fähigkeiten, *„die echt praktisch sind“*. Nützen und Verstehen sind für sie zweierlei.
 - **[[Catrin Misselhorn — Grundfragen der Maschinenethik#Warum Maschinen rechnen, aber nicht denken|Catrin Misselhorn]]:** Intelligenz ist graduell, und Sprachmodelle haben davon reichlich; Denken und Bewusstsein fehlen ihnen trotzdem, weil Syntax keine Semantik ist.

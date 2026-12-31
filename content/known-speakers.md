@@ -2630,3 +2630,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Rigoberto Jiménez
 **Status:** ✓ Vollanalyse → [[DenkerVita/Rigoberto Jimenez]]
+
+## Joseph Weizenbaum
+**Status:** ✓ Vollanalyse → [[DenkerVita/Joseph Weizenbaum]]

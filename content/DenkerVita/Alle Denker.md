@@ -1570,6 +1570,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Susanne Weigelin-Schwiedrzik|Susanne Weigelin-Schwiedrzik]]** — Sinologin und Japanologin (Uni Wien, 2011–2015 Vizerektorin); chinesische Geschichtsschreibung, Kulturrevolution, Hungersnot-Diskurs; außenpolitische Realistin: „Balance of Power“ statt Moral, Europa als versteckter Akteur im Dreieck China–USA–Russland; *China und die Neuordnung der Welt* (2023)
 
+**[[DenkerVita/Joseph Weizenbaum|Joseph Weizenbaum]]** — Informatiker am MIT (1923–2008), in Berlin geboren, 1936 geflohen; baute mit ELIZA einen der ersten Chatbots und fragte danach, was wir Computern nie überlassen sollten
+
 **[[DenkerVita/Wendy Brown|Wendy Brown]]** — Politische Theoretikerin und Kritikerin des Neoliberalismus (bis 2026 UPS Foundation Professor, heute emeritiert, Institute for Advanced Study in Princeton); Foucault-Gelehrte; Analyse: Neoliberalismus als Regierungsrationalität, nicht nur Wirtschaftspolitik; Demokratie-Aushöhlung von innen; Kernwerk *Undoing the Demos* (2015, Spitz Prize 2017); *In the Ruins of Neoliberalism* (2019); aktive akademische Widerstandspraxis gegen UC-Privatisierung
 
 **[[DenkerVita/Melissa Williams|Melissa Williams]]** — Politikwissenschaftlerin (University of Toronto), Gründungsdirektorin des Centre for Ethics; *Voice, Trust, and Memory* (1998): Wer lange ausgeschlossen war, muss selbst vertreten sein; Bürgerschaft als geteiltes Schicksal

@@ -46,6 +46,30 @@ Die Gedankenwelten (luc)
 
 > → *76 weitere in* [[Zeitgeist]]
 
+### Denker
+
+> **31.12.** — [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+>
+> Ein Vater berechnet, wie schnell ein Elefant den Hügel hinunterrutscht, und er behält recht. Joseph Weizenbaum fragt, was in der Rechnung fehlt.
+
+> **30.12.** — [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
+>
+> Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass.
+
+> **30.12.** — [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
+>
+> Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
+
+> **30.12.** — [[Denker/Ngugi wa Thiongo — Decolonizing the American University|Ngũgĩ wa Thiong'o — Decolonizing the American University]]
+>
+> Sprache vollendet, was das Schwert beginnt: Ngũgĩ wa Thiong'o über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört.
+
+> **30.12.** — [[Denker/Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
+>
+> „Richtig befriedigt sehen die auch nicht aus“, sagt Carolin Emcke. Eva von Redecker sieht trotzdem einen Gewinn: Wer keine Zukunft hat, will seinen Anteil an der Zerstörung.
+
+> → *41 weitere in* [[Denker]]
+
 ### Geistesblitz
 
 > **31.12.** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
@@ -99,30 +123,6 @@ Die Gedankenwelten (luc)
 > **31.12.** — [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
 >
 > Ein Tiger ist frei und wieder eingefangen, ein Vertrag gilt und schützt noch kein Meer, ein Wasserhahn hängt an der Wand. Was die guten Nachrichten eines Jahres am letzten Tag wert sind.
-
-### Denker
-
-> **30.12.** — [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
->
-> Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass.
-
-> **30.12.** — [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
->
-> Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
-
-> **30.12.** — [[Denker/Ngugi wa Thiongo — Decolonizing the American University|Ngũgĩ wa Thiong'o — Decolonizing the American University]]
->
-> Sprache vollendet, was das Schwert beginnt: Ngũgĩ wa Thiong'o über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört.
-
-> **30.12.** — [[Denker/Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
->
-> „Richtig befriedigt sehen die auch nicht aus“, sagt Carolin Emcke. Eva von Redecker sieht trotzdem einen Gewinn: Wer keine Zukunft hat, will seinen Anteil an der Zerstörung.
-
-> **30.12.** — [[Denker/Andreas Vosskuhle und Michel Friedman — Wuerde|Andreas Voßkuhle und Michel Friedman — Würde]]
->
-> Keinen Tag habe er erlebt, an dem seine Würde nicht angetastet wurde, sagt Michel Friedman dem früheren Präsidenten des Verfassungsgerichts. Was ist ein Versprechen wert, das nicht gehalten wird?
-
-> → *40 weitere in* [[Denker]]
 
 ### Kultur
 
