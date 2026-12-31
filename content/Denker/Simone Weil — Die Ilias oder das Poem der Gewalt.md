@@ -396,6 +396,10 @@ Susan Sontag rühmt Weils Aufsatz und widerspricht ihm: Wer keinen anderen Weg s
 
 Ein Pilot sieht auf dem Bildschirm einen Menschen, der sich ergibt. Ob er ihn verschonen muss, ist unter Juristen umstritten. Der kleine Abstand zwischen Impuls und Tat, von dem hier die Rede ist, hätte dort Platz, so unsere Brücke.
 
+### → [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
+
+Papst Leo XIV. nennt in seiner KI-Enzyklika den „Zeitrahmen des moralischen Urteils“ als Kriterium für den Krieg. Nach unserer Lesart ist das der kleine Abstand, in dem sich Gewalt hemmen lässt, in der Sprache eines Lehrschreibens.
+
 ---
 
 ## Weiterdenken

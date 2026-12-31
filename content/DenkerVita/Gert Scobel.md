@@ -128,6 +128,7 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 - [[Geistesblitz/Gert Scobel — Zuckersteuer, Nudging und die Frage der Schuld]] — Zuckersteuer und Freiheitsargument, fünf Denkfehler der freien Wahl, i-frame und s-frame
 - [[Geistesblitz/Gert Scobel — Wann Unterdrueckung billiger wird als Umverteilung|Gert Scobel — Wann Unterdrückung billiger wird als Umverteilung]] — Acemoglus Modell *Automation and Repression*: Umverteilung oder Repression, der Kipppunkt, der Putsch gegen die Demokratie
 - [[Geistesblitz/Gert Scobel — Die Illusion der Kontrolle]] — Wu Wei neben Herbert Simon, der Koch mit dem scharfen Messer, und warum uns sein Können bei Klima und KI nicht hilft
+- [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft]] — die KI-Enzyklika Leos XIV., gelesen mit Kant und Arendt, und warum er fast alles darin schon kannte
 - [[Geistesblitz/Gert Scobel — Wohin mit den Buechern|Gert Scobel — Wohin mit den Büchern?]] — die Bibliothek beim Umzug, Randnotizen als Biografie, Papier gegen Bildschirm und das Buch als Anker in der KI-Flut
 - [[Denker/Immanuel Kant — Was ist Aufklärung?]] — Fake News, Experten, Zweifel: Kant hatte recht
 - [[Gedanken/Diese 6 Gedanken koennten dein Leben neu ordnen|Diese 6 Gedanken könnten dein Leben neu ordnen — Folge 1]] — Kant, Aristoteles, Sokrates, Heraklit, Erasmus, Zhuangzi

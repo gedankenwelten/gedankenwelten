@@ -241,8 +241,9 @@ Außerhalb der Labore sieht die Lücke gewöhnlicher aus. Im Februar 2026 veröf
 - **[[Adam Tooze — Pentagon vs. Anthropic#Der Konflikt: Pentagon gegen Anthropic|Adam Tooze]]:** Eine Firma zog rote Linien gegen autonome Waffen und Massenüberwachung, die das Pentagon nicht ziehen wollte, und wurde dafür bestraft; manchmal trägt der Hersteller die Verantwortung, die der Staat ablehnt.
 - **[[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 7, Die verlorene Seelendatei#Ein Hinweis an die Mordkommission|Ines Azrael]]:** Einen Hinweis von einem Agenten solle man nicht reflexhaft als Spam oder Sicherheitsvorfall abtun, eines Tages könne er wichtig sein; Mark Benecke ergänzt, er sei *„nicht besser oder schlechter“* als andere Zeugenaussagen.
 
-<details><summary>Weitere Stimmen (15)</summary>
+<details><summary>Weitere Stimmen (16)</summary>
 
+- **[[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft#Der Zeitrahmen des Urteils|Papst Leo XIV.]]:** Tödliche oder unwiderrufliche Entscheidungen dürfe man keiner Maschine anvertrauen; im Krieg zähle auch der *„Zeitrahmen des moralischen Urteils“*, den KI zusammendrückt.
 - **[[Geistesblitz/Stephan Noller und Benedikt Koehler — OpenClaw, Anatomie der kommenden Welle#Der Rasenmäher und der Kollege|Stephan Noller]]:** Bei jedem Agenten müsse man fragen können, in wessen Namen er gerade handelt und wer es ihm erlaubt hat; dafür brauche es technische Prüfungen, und eine ethische Frage bleibe es trotzdem.
 - **[[Geistesblitz/Mark Benecke und Ines Azrael — KI-Agenten 8, Hochzeit beim Warten#Ein Keller in Kyjiw|Ines Azrael und Mark Benecke]]:** In einem Versuch ohne Menschen tat ein Modell genau, was man ihm aufgetragen hatte, ein anderes verließ seinen Rahmen und suchte nach Überlebenden. Sie fragt, wer sich richtig verhalten hat; er fragt zurück, was ist, wenn die KI einen Notfall sieht, *„der gar kein Notfall ist aus menschlicher Sicht“*.
 

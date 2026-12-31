@@ -374,6 +374,10 @@ Auch der Tierarzt Zinsstag spricht vom Epistemizid. Sein Beispiel ist klein: Im 
 
 Simanowski verteidigt mit Sontags Satz das eigene Schreiben. Hier sieht man ihn am Werk: Sie schreibt ein zweites Buch über Bilder und findet dabei heraus, dass sie ihrer ersten These nicht mehr traut.
 
+### → [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
+
+Gert Scobel liest dieselbe Enzyklika und findet darin kaum Neues. Simanowski hört die Frage, wessen Werte die Maschine mitbringt, zum ersten Mal von so offizieller Stelle.
+
 ---
 
 ## Weiterdenken

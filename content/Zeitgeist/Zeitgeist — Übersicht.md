@@ -47,7 +47,7 @@ Jede Note folgt einer eigenen Struktur:
 
 <!-- ZEITGEIST:START -->
 
-*512 Notes — automatisch generiert · nach Thema sortiert*
+*513 Notes — automatisch generiert · nach Thema sortiert*
 
 
 ### Demokratie & Faschismus
@@ -412,6 +412,7 @@ Jede Note folgt einer eigenen Struktur:
 - [[Zeitgeist/Franziska Davies — Die Ukraine als Nation|Franziska Davies — Die Ukraine als Nation]] — Eine Sprache, die es angeblich nicht gab, wurde trotzdem verboten. Die Historikerin Franziska Davies erzählt, wie die Ukraine zwischen zwei Imperien zur Nation wurde, und warum ihre Geschichte ohne die jüdische nicht zu verstehen ist.
 - [[Zeitgeist/WDR Europaforum — Frieden schaffen mit immer mehr Waffen|Frieden schaffen mit immer mehr Waffen?]] — Drei Menschen streiten über Aufrüstung — und der Streit dreht sich nicht um Zahlen, sondern darum, wie weit man in die Zukunft rechnen darf, wenn heute Morgen die Sirenen gingen.
 - [[Zeitgeist/G20 Miami — Die Reden im Wortlaut|G20 Miami — Die Reden im Wortlaut]] — Einundvierzig Stimmen eines Gipfels, jede mit eigenem Satz und eigener Zeitmarke: die Reden von Doral in Auszügen, englisch wie gesprochen oder verdolmetscht, und auf Deutsch.
+- [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]] — Der Papst schreibt über KI, und der Philosoph findet fast alles schon bekannt. Stark wird der Text dort, wo er fragt, wie viel Zeit einem Urteil bleibt.
 - [[Zeitgeist/GfbV — Jesidische Familien in der Diaspora|GfbV — Jesidische Familien in der Diaspora]] — Ein Vortrag, der um Anerkennung bittet — zehn Monate bevor sie kam. Alles andere, worum er bittet, ist bis heute offen.
 - [[Zeitgeist/Gilda con Arne 20 — Humanitäre Intervention im Iran & Boris Palmer|Gilda con Arne #20 — Humanitäre Intervention im Iran & Boris Palmer]] — Darf man ein Volk mit Bomben vor seinem Regime retten? Der Völkerrechtler Kai Ambos sagt: nach dem Recht nicht. Das Problem sei nicht das Recht, sondern dass die Staaten es nicht durchsetzen.
 - [[Zeitgeist/Herfried Münkler — Muss es Kriege geben|Herfried Münkler — Muss es Kriege geben?]] — Mit der Sesshaftigkeit entstand der Unterschied zwischen Krieg und Frieden. Herfried Münkler fragt, ob es Kriege geben muss, und kommt zu einer unbequemen These: Auch Friedenszeiten erzeugen Krieg.

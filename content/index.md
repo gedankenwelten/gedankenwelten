@@ -32,6 +32,10 @@ Die Gedankenwelten (luc)
 >
 > Wie aus dem Jubel der Jahrtausendwende in einer Generation die Zeit der Monster wurde: Philipp Blom über Entwürdigung, gesichtslose Gegner, den falschen Liberalismus und die Unterschrift, mit der Diktaturen beginnen.
 
+> **31.12.** — [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
+>
+> Der Papst schreibt über KI, und der Philosoph findet fast alles schon bekannt. Stark wird der Text dort, wo er fragt, wie viel Zeit einem Urteil bleibt.
+
 > **31.12.** — [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI|Klarsprech — Peter Thiel und ObjectionAI]]
 >
 > Im Frühjahr 2026 sollte ein KI-Tribunal über Journalisten richten, mitfinanziert von Peter Thiel. Nach sechs Wochen war es offline. Klarsprech ahnte schon, dass es nicht der letzte Versuch sein würde.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
 
-> **30.12.** — [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
->
-> Ein Völkerrechtler soll sagen, was im Krieg erlaubt ist. Fast jede Antwort hängt an einem kleinen Wort: solange, hinreichend, praktisch möglich.
-
-> → *75 weitere in* [[Zeitgeist]]
+> → *76 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

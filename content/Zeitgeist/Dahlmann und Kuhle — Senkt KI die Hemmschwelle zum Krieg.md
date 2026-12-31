@@ -264,6 +264,10 @@ Im April 2026 kündigt Kyrylo Budanow, Leiter des ukrainischen Präsidialamts, S
 
 Kuhle erzählt von Kundus und dem Minister, der gehen musste. Dort steht, was aus dem Strafverfahren wurde: eingestellt, und das Bundesverfassungsgericht ließ es dabei. Daneben die Schule von Minab, bei der auch ein KI-System eine Rolle gespielt haben könnte.
 
+### → [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
+
+Zum Weltfriedenstag 2027 fordert Papst Leo XIV. ein Verbot tödlicher autonomer Waffen: Je weniger Zeit zwischen Erkennen und Reagieren bleibt, desto nötiger die bewusste Entscheidung eines Menschen. Dort steht auch, wie die Genfer Verhandlungen im November 2026 ausgingen.
+
 ---
 
 ## Weiterdenken

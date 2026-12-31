@@ -6,6 +6,15 @@ tags:
   - links
 ---
 
+## Gert Scobel — Der Papst, die KI und die Urteilskraft
+
+| | |
+|---|---|
+| **Video** | [Der Papst gegen die KI: Warum „Magnifica Humanitas“ die Tech-Welt nervös macht](https://www.youtube.com/watch?v=4XEzyIJ_6E8) (scobel, 09.07.2026, 23 Min.) |
+| **Primärtexte** | [Enzyklika *Magnifica humanitas*](https://www.vatican.va/content/leo-xiv/de/encyclicals/documents/20260515-magnifica-humanitas.html) · [Botschaft zum 60. Weltfriedenstag](https://www.vatican.va/content/leo-xiv/de/messages/peace/documents/20261208-messaggio-pace.html) · [Rede von Christopher Olah](https://www.anthropic.com/news/chris-olah-pope-leo-encyclical) |
+| **Notiz** | [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Scobel_Papst_gegen_KI_4XEzyIJ_6E8_Transkript.txt` |
+
 ## Arne Semsrott — Wer darf dem Staat in die Akten sehen? (40C3)
 
 | | |
