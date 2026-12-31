@@ -107,7 +107,7 @@ Wir ordnen Morin der undogmatischen Linken zu, mit einer Wendung, die sein Leben
 **Morin als Bezugspunkt**
 - [[Adam Tooze und Maja Goepel — Die Polykrise]] — Tooze hält Morin einen Nachruf und führt den Begriff Polykrise auf ihn zurück
 - [[Adam Tooze — Krise und demokratische Gelegenheit]] — der Faktencheck verortet den Ursprung des Polykrise-Begriffs bei Morin und Kern (1993)
-- [[Philipp Blom — Die strauchelnde Welt]] — Blom borgt sich am Ende Morins Haltung: weder Optimist noch Pessimist, entschlossen
+- [[Philipp Blom — Die strauchelnde Welt]] — Blom schreibt ihm am Ende eine Haltung zu: weder Optimist noch Pessimist, entschlossen
 - [[Panorama/Fortschritt|Fortschritt]] — Morins komplexes Denken als Alternative zum linearen Fortschrittsmodell
 - [[Maja Goepel — Mut zur Zukunft]] — Göpels „tyrannische Zahlen“ neben Morins Kritik an der Welt des Bruttoinlandsprodukts
 - [[Walther Ziegler — Adorno in 60 Minuten]] — Adornos Kulturindustrie gegen Morins Verteidigung der Massenkultur

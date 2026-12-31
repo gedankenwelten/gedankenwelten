@@ -417,7 +417,7 @@ Hochschild hat in Pikeville gesehen, wie Verlust zu Scham wird und wie Trump die
 
 ### → [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]]
 
-Die frappierendste Parallele zur Zeit vor 1914 ist für Blom die Männlichkeit: damals Bodybuilding, Schnurrbärte und Säbel, heute Manosphere und Incels. Viele meldeten sich 1914 freiwillig, um sich ihre Männlichkeit zu beweisen, bis an der Front dieselbe Granate alle zerriss. Seine „atavistische Sehnsucht“ nach der Frau am Herd und dem Mann mit Muskeln fasst Navidis Testosteron-Abkürzung und die Tradwives in einen Satz, und sein Nachsatz, diese schöne alte Zeit habe es nie gegeben, passt zu ihrer Rechnung, nach der sich den Einverdienerhaushalt heute kaum jemand leisten kann.
+Frappierend findet Blom an der Zeit vor 1914 die Parallele bei der Männlichkeit: damals Bodybuilding, Schnurrbärte und Säbel, heute Manosphere und Incels. Viele meldeten sich 1914 freiwillig, um sich ihre Männlichkeit zu beweisen, bis an der Front dieselbe Granate alle zerriss. Seine „atavistische Sehnsucht“ nach der Frau am Herd und dem Mann mit Muskeln fasst Navidis Testosteron-Abkürzung und die Tradwives in einen Satz, und sein Nachsatz, diese schöne alte Zeit habe es nie gegeben, passt zu ihrer Rechnung, nach der sich den Einverdienerhaushalt heute kaum jemand leisten kann.
 
 ### → [[Zeitgeist/taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms|taz Bundestalk — Wie viel Macht bleibt Trump nach den Midterms]]
 

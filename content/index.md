@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Ein Uhrenverkäufer in Berlin fragt einen Amerikaner, warum so viele seiner Landsleute tun, als geschehe das alles nicht. Paul Lance trägt die Frage nach Hause und gibt sie scharf weiter.
 
+> **31.12.** — [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]]
+>
+> Wie aus dem Jubel der Jahrtausendwende in einer Generation die Zeit der Monster wurde: Philipp Blom über Entwürdigung, gesichtslose Gegner, den falschen Liberalismus und die Unterschrift, mit der Diktaturen beginnen.
+
 > **30.12.** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
 >
 > Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Drei Uhr nachts fallen Bomben auf den Hafen von Havanna, am Vormittag steht man wieder nach Brot an. Was Menschen auf Kuba erzählen, was sie nur in Bildern sagen und wen wir nicht hören.
 
-> **30.12.** — [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
->
-> Einen Tag nach den Bomben auf Havanna sprechen 29 Staaten im Sicherheitsrat. Zwölf nennen die USA und den Rechtsbruch beim Namen, zehn keines von beiden. Ein Protokoll der lauten und der leisen Sätze.
-
-> → *73 weitere in* [[Zeitgeist]]
+> → *74 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

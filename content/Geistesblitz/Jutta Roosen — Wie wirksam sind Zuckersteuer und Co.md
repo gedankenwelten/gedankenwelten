@@ -275,7 +275,7 @@ Truger beschreibt die Lenkungssteuer als ein Instrument, das bei Erfolg seine ei
 
 ### → [[Zeitgeist/Philipp Blom — Die strauchelnde Welt#Gewöhnen sich Menschen an das Verordnete|Philipp Blom — Die strauchelnde Welt]]
 
-Blom glaubt, Menschen gewöhnen sich an das Verordnete, und seine Nachbesprechung nennt die Bedingungen: schnell sichtbarer Nutzen, keine Last, die an einer einzelnen Gruppe hängt, und Geld, das sichtbar zurückfließt. An Roosens Fällen lässt sich das prüfen. Dänemarks Fettsteuer fiel nach Monaten, die britische Softdrink-Abgabe hält — und die deutsche, deren Ertrag im allgemeinen Haushalt verschwindet, verfehlt ausgerechnet die Bedingung des sichtbaren Rückflusses.
+Blom glaubt, Menschen gewöhnen sich an das Verordnete, und unsere Nachbesprechung dort nennt Bedingungen: schnell sichtbarer Nutzen, keine Last, die an einer einzelnen Gruppe hängt, und Geld, das sichtbar zurückfließt. An Roosens Fällen lässt sich das prüfen. Dänemarks Fettsteuer fiel nach gut einem Jahr, die britische Softdrink-Abgabe hält — und die deutsche, deren Ertrag im allgemeinen Haushalt verschwindet, verfehlt ausgerechnet die Bedingung des sichtbaren Rückflusses.
 
 ### → [[Zeitgeist/Heinz Bude — Gesellschaft der Angst]]
 

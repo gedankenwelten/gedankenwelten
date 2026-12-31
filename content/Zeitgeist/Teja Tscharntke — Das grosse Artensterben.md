@@ -429,7 +429,7 @@ Die schärfste Gegenstimme im Bestand. Tscharntke beginnt bei Borlaug und einem 
 
 ### → [[Philipp Blom — Die strauchelnde Welt]]
 
-Tscharntkes Hoffnung am Ende ist das Rauchverbot, Jessen legt die Gurtpflicht dazu. Blom fragt in seiner Nachbesprechung, ob sich Menschen an das Verordnete gewöhnen, und die Forschung dort antwortet: Gewöhnung braucht Konsequenz, wie beim Gurt, der erst mit dem Bußgeld selbstverständlich wurde. Dieselbe Auswertung sagt, wann der Backlash kommt: wenn die Last an einer Gruppe hängt und der Nutzen sich verteilt. Genau so liegt es bei Hecke, Brache und kleinem Feld, und die Bauernproteste von 2024 sind der Fall dazu.
+Tscharntkes Hoffnung am Ende ist das Rauchverbot, Jessen legt die Gurtpflicht dazu. Unsere Nachbesprechung zu Blom fragt, ob sich Menschen an das Verordnete gewöhnen, und die Forschung dort antwortet: Gewöhnung braucht Konsequenz. So war es auch beim Gurt, der erst mit dem Bußgeld selbstverständlich wurde. Dieselbe Auswertung sagt, wann der Backlash kommt: wenn die Last an einer Gruppe hängt und der Nutzen sich verteilt. Genau so liegt es bei Hecke, Brache und kleinem Feld, und die Bauernproteste von 2024 sind der Fall dazu.
 
 ### → [[Steffen Mau — Triggerpunkte Konsens und Konflikt|Steffen Mau — Triggerpunkte: Konsens und Konflikt]]
 

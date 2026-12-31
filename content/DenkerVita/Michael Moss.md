@@ -97,7 +97,7 @@ Haidt beschreibt, wie Plattformen die Kindheit umbauen; Moss hat dieselbe Bewegu
 Beide finden in der Konsumwelt keine Schurken, nur Produkte, die dem Hersteller besser dienen als dem Käufer, und Aktionäre, die genau das verlangen.
 
 ### → [[DenkerVita/Philipp Blom|Philipp Blom]]
-Bloms Beobachtung, dass Menschen sich an Verordnetes wie das Rauchverbot gewöhnen und es dann verteidigen, stützt Moss' späte Wende zur Zuckersteuer.
+Bloms Beobachtung, dass Menschen sich an Verordnetes wie das Rauchverbot gewöhnen und es dann nicht mehr anders wollen, passt zur Zuckersteuer, zu der Moss seine Meinung geändert hat. Die Verbindung ist unsere.
 
 ### → [[DenkerVita/Jutta Roosen|Jutta Roosen]]
 Die Konsumökonomin vermisst, was ein Staat gegen die Kronjuwelen der Industrie ausrichten kann — und gibt Moss' Wende zur Zuckersteuer die Zahlen.

@@ -358,7 +358,7 @@ Der Fall, an dem Münklers „Drittes zwischen Krieg und Frieden" praktisch wird
 
 ### → [[Philipp Blom — Die strauchelnde Welt]]
 
-Blom stellt dieselbe Frage („Sitzen wir am Tisch oder sind wir am Menü?“) und gibt die Gegenantwort: eine direkt gewählte, föderale europäische Regierung statt einer Führungsgruppe der Großen. Wie Münkler sieht er Europas Chance als Hüter von Institutionen und Verträgen, begründet sie aber mit fünfhundert Jahren Massaker.
+Blom stellt dieselbe Frage („Sitzen wir am Tisch oder sind wir am Menü?“) und gibt die Gegenantwort: eine direkt gewählte, föderale europäische Regierung statt einer Führungsgruppe der Großen. Europas Chance sieht er in starken Institutionen und eingehaltenen Verträgen, und er begründet sie mit fünfhundert Jahren Massaker.
 
 ### → [[Hanna Notte und Sergey Lagodinsky — Globales Kraeftemessen|Hanna Notte und Sergey Lagodinsky — Globales Kräftemessen]]
 

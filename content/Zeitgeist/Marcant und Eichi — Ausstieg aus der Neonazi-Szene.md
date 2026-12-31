@@ -299,7 +299,7 @@ Quent wurde als Jugendlicher in Thüringen von Neonazis verprügelt; in denselbe
 
 ### → [[Zeitgeist/Philipp Blom — Die strauchelnde Welt]]
 
-Bloms Nachbesprechung „Hilft die syrische Familie im Ort?“ belegt die Kontakthypothese mit Daten, mit einer ernüchternden Fußnote für den ländlichen Osten. Eichi ist der Einzelfall dazu: Seine Mannschaft hat ihn verändert, und dieselbe Mannschaft hört bei einem Dorfturnier „Geh mal zurück in dein Land“.
+Unsere Nachbesprechung zu Blom, „Hilft die syrische Familie im Ort?“, prüft die Kontakthypothese an Daten, mit einer ernüchternden Fußnote für den ländlichen Osten. Eichi ist der Einzelfall dazu: Seine Mannschaft hat ihn verändert, und dieselbe Mannschaft hört bei einem Dorfturnier „Geh mal zurück in dein Land“.
 
 ### → [[Geistesblitz/ARTE 42 — Koennen wir uns aendern]]
 

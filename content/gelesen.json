@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 423,
-   "aufrufe": 476
+   "leser": 424,
+   "aufrufe": 477
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
@@ -89,6 +89,11 @@
    "aufrufe": 15
   },
   {
+   "pfad": "/DenkerVita/Hans-Jessen",
+   "leser": 12,
+   "aufrufe": 14
+  },
+  {
    "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
    "leser": 12,
    "aufrufe": 13
@@ -97,11 +102,6 @@
    "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
    "leser": 12,
    "aufrufe": 12
-  },
-  {
-   "pfad": "/DenkerVita/Hans-Jessen",
-   "leser": 11,
-   "aufrufe": 13
   },
   {
    "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 33,
-     "aufrufe": 39
+     "leser": 32,
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -330,8 +330,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 26,
-     "aufrufe": 31
+     "leser": 25,
+     "aufrufe": 30
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -369,17 +369,17 @@
      "aufrufe": 7
     },
     {
+     "pfad": "/DenkerVita/Hans-Jessen",
+     "leser": 6,
+     "aufrufe": 7
+    },
+    {
      "pfad": "/Geistesblitz/Albert-Moukheiber-Mein-Hirn-und-ich",
      "leser": 6,
      "aufrufe": 7
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 5,
-     "aufrufe": 6
-    },
-    {
-     "pfad": "/DenkerVita/Hans-Jessen",
      "leser": 5,
      "aufrufe": 6
     },
@@ -404,11 +404,6 @@
      "aufrufe": 5
     },
     {
-     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
-     "leser": 5,
-     "aufrufe": 5
-    },
-    {
      "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 4,
      "aufrufe": 5
@@ -420,6 +415,11 @@
     },
     {
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
+     "leser": 4,
+     "aufrufe": 4
+    },
+    {
+     "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 4,
      "aufrufe": 4
     },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 423,
-     "aufrufe": 476
+     "leser": 424,
+     "aufrufe": 477
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -699,6 +699,11 @@
      "aufrufe": 15
     },
     {
+     "pfad": "/DenkerVita/Hans-Jessen",
+     "leser": 12,
+     "aufrufe": 14
+    },
+    {
      "pfad": "/Zeitgeist/Wilhelm-Heitmeyer-Die-Durchrohung-der-Gesellschaft",
      "leser": 12,
      "aufrufe": 13
@@ -707,11 +712,6 @@
      "pfad": "/Zeitgeist/Marcant-und-Eichi-Ausstieg-aus-der-Neonazi-Szene",
      "leser": 12,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Hans-Jessen",
-     "leser": 11,
-     "aufrufe": 13
     },
     {
      "pfad": "/Denker/Simone-Weil-Aufmerksamkeit,-die-seltenste-Grosszuegigkeit",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 556,
-     "aufrufe": 621
+     "leser": 557,
+     "aufrufe": 622
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1189,6 +1189,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Hans-Jessen",
+     "leser": 12,
+     "aufrufe": 14
+    },
+    {
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 12,
      "aufrufe": 13
@@ -1212,11 +1217,6 @@
      "pfad": "/Zeitgeist/Koschi-Politik-Hochmut-vor-dem-Fall:-Iran-trifft-Trump",
      "leser": 12,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Eva-von-Redecker",
-     "leser": 11,
-     "aufrufe": 14
     }
    ]
   },
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 556,
-     "aufrufe": 621
+     "leser": 557,
+     "aufrufe": 622
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1494,6 +1494,11 @@
      "aufrufe": 14
     },
     {
+     "pfad": "/DenkerVita/Hans-Jessen",
+     "leser": 12,
+     "aufrufe": 14
+    },
+    {
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
      "leser": 12,
      "aufrufe": 13
@@ -1517,11 +1522,6 @@
      "pfad": "/Zeitgeist/Koschi-Politik-Hochmut-vor-dem-Fall:-Iran-trifft-Trump",
      "leser": 12,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Eva-von-Redecker",
-     "leser": 11,
-     "aufrufe": 14
     }
    ]
   },
@@ -1530,8 +1530,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 352,
-     "aufrufe": 352
+     "leser": 353,
+     "aufrufe": 353
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -1604,12 +1604,12 @@
      "aufrufe": 13
     },
     {
-     "pfad": "/DenkerVita/Marie-Kristin-Boese",
-     "leser": 10,
-     "aufrufe": 10
+     "pfad": "/DenkerVita/Hans-Jessen",
+     "leser": 11,
+     "aufrufe": 11
     },
     {
-     "pfad": "/DenkerVita/Hans-Jessen",
+     "pfad": "/DenkerVita/Marie-Kristin-Boese",
      "leser": 10,
      "aufrufe": 10
     },

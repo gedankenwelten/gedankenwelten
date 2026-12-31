@@ -234,7 +234,7 @@ Ricœur nannte es sein Los, „immer zwischen zwei Einflüssen platziert" zu sei
 
 ### → [[Philipp Blom — Die strauchelnde Welt]]
 
-Philipp Blom beendet sein Gespräch über die strauchelnde Welt mit Morins Satz „Ich bin weder Optimist noch Pessimist. Ich bin entschlossen.“ Auch sonst denkt er in Morins Art: Lueger als Antisemit und großer Bürgermeister zugleich, die Wut der Abgehängten als berechtigt und doch fehlgeleitet.
+Philipp Blom beendet sein Gespräch über die strauchelnde Welt mit einem Satz, den er Morin zuschreibt: „Ich bin weder Optimist noch Pessimist. Ich bin entschlossen.“ Auch sonst denkt er für uns in Morins Art: Lueger als Antisemit und wichtiger Bürgermeister zugleich, die Wut der Abgehängten als berechtigt und doch fehlgeleitet.
 
 ### → [[Geistesblitz/Peter Schoenswetter — Wie in den Alpen neue Arten entstehen|Peter Schönswetter — Wie in den Alpen neue Arten entstehen]]
 

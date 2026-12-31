@@ -263,7 +263,7 @@ Das Stolz-Paradox ist dort die internationale Brücke zwischen Ökonomie und Kr�
 
 ### → [[Philipp Blom — Die strauchelnde Welt]]
 
-Blom nennt dasselbe Entwürdigung: eine Arbeiterklasse, die mit Gewerkschaft und Druckmittel ihre Würde verlor und „nur noch Konsument“ ist. Er ergänzt, warum die Wut ihr Ziel verfehlt: Die Verursacher der Deindustrialisierung haben kein Gesicht, die syrische Familie im Ort hat eins.
+Blom nennt dasselbe Entwürdigung: eine Arbeiterklasse, die mit Gewerkschaft und Druckmittel ihre Würde verlor, ihre Leute seien „jetzt nur noch Konsumenten“. Er ergänzt, warum die Wut ihr Ziel verfehlt: Die Verursacher der Deindustrialisierung haben kein Gesicht, und leichter macht man sich ein Feindbild von jemandem, der sichtbar anders ist.
 
 ### → [[Stephan Marks und Aladin El-Mafaalani — Unter der Wut die Scham|Stephan Marks und Aladin El-Mafaalani — Unter der Wut die Scham?]]
 

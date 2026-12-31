@@ -272,7 +272,7 @@ In Moss' Industrie gibt es keine Schurken, bei Yoran auch nicht. Techniker löse
 
 ### → [[Zeitgeist/Philipp Blom — Die strauchelnde Welt#Gewöhnen sich Menschen an das Verordnete|Philipp Blom — Die strauchelnde Welt]]
 
-Moss hielt die Zuckersteuer lange für eine Last der Armen und ist umgeschwenkt; Geoff Bible von Philip Morris riet den Konzernen sogar, Regeln selbst vorzuschlagen. Bloms Nachbesprechung liefert die Daten zu dieser Wende: Nach dem Rauchverbot stieg die Zustimmung sogar unter Rauchern, und die Studien, die ein Wirtesterben meldeten, waren von der Tabakindustrie bezahlt. Der Wandel, den Moss sich von den Firmen erhofft, könnte also auch von außen kommen und erst danach gewollt werden.
+Moss hielt die Zuckersteuer lange für eine Last der Armen und ist umgeschwenkt; Geoff Bible von Philip Morris riet den Konzernen sogar, Regeln selbst vorzuschlagen. Unsere Nachbesprechung zu Blom zeigt Ähnliches beim Rauchen: Nach dem Rauchverbot stieg die Zustimmung sogar unter Rauchern, und die Studien, die ein Wirtesterben meldeten, waren von der Tabakindustrie unterstützt. Der Wandel, den Moss sich von den Firmen erhofft, könnte also auch von außen kommen und erst danach gewollt werden.
 
 ### → [[Geistesblitz/Jutta Roosen — Wie wirksam sind Zuckersteuer und Co]]
 

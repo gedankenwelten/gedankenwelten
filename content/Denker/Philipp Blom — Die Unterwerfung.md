@@ -490,7 +490,7 @@ Bei Blom verblasst das „Nie wieder“ mit den Menschen, die den Schrecken erle
 
 ### → [[Philipp Blom — Die strauchelnde Welt]]
 
-Drei Jahre später sitzt Blom beim STANDARD und ist sich sicherer: Soziale Medien, die auf Verweildauer und Profit getrimmt sind, und Demokratie gehen nicht zusammen, 100 Millionen sind genug pro Kopf, und Diktaturen beginnen mit Leuten, die einen Job machen. Aus den Kulissen der Demokratie wird dort ein Programm für Europa.
+Drei Jahre später sitzt Blom beim STANDARD und ist sich sicherer: Soziale Medien, die auf Verweildauer und Profit getrimmt sind, und Demokratie gehen nicht zusammen, 100 Millionen sind wahrscheinlich genug pro Kopf, und Diktaturen beginnen mit Leuten, die einen Job machen. Aus den Kulissen der Demokratie wird dort ein Programm für Europa.
 
 ### → [[DenkerVita/Philipp Blom|Philipp Blom — DenkerVita]]
 

@@ -364,7 +364,7 @@ Der „materielle Kitt“ aus Sozialpolitik und Raub steht dort in der Frage „
 
 ### → [[Philipp Blom — Die strauchelnde Welt]]
 
-Blom erzählt den Wiener Antisemitismus um Lueger als Ressentiment des Schusters gegen die Schuhfabrik, deren Prokurist oft Jude war. Neben Alys Neid der Aufsteiger steht damit eine zweite Erklärung aus derselben statistischen Lage: die Angst der Absteiger.
+Blom erzählt den Wiener Antisemitismus um Lueger als Ressentiment des Schusters gegen die Schuhfabrik, deren Prokurist oft Jude war. Neben Alys Neid der Aufsteiger steht damit eine zweite Erklärung aus einer ähnlichen statistischen Lage: die Angst der Absteiger.
 
 ### → [[Joern Leonhard — Wie man Kriege beendet|Jörn Leonhard — Wie man Kriege beendet]]
 
