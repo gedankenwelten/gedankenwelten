@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **31.12.** — [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]]
+>
+> Ein Uhrenverkäufer in Berlin fragt einen Amerikaner, warum so viele seiner Landsleute tun, als geschehe das alles nicht. Paul Lance trägt die Frage nach Hause und gibt sie scharf weiter.
+
+> **30.12.** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+>
+> Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
+
+> **30.12.** — [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
+>
+> Ein Völkerrechtler soll sagen, was im Krieg erlaubt ist. Fast jede Antwort hängt an einem kleinen Wort: solange, hinreichend, praktisch möglich.
+
+> **30.12.** — [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba — Die Nacht und der Tag danach]]
+>
+> Drei Uhr nachts fallen Bomben auf den Hafen von Havanna, am Vormittag steht man wieder nach Brot an. Was Menschen auf Kuba erzählen, was sie nur in Bildern sagen und wen wir nicht hören.
+
+> **30.12.** — [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
+>
+> Einen Tag nach den Bomben auf Havanna sprechen 29 Staaten im Sicherheitsrat. Zwölf nennen die USA und den Rechtsbruch beim Namen, zehn keines von beiden. Ein Protokoll der lauten und der leisen Sätze.
+
+> → *73 weitere in* [[Zeitgeist]]
+
 ### Geistesblitz
 
 > **31.12.** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
@@ -75,30 +99,6 @@ Die Gedankenwelten (luc)
 > **31.12.** — [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
 >
 > Ein Tiger ist frei und wieder eingefangen, ein Vertrag gilt und schützt noch kein Meer, ein Wasserhahn hängt an der Wand. Was die guten Nachrichten eines Jahres am letzten Tag wert sind.
-
-### Zeitgeist
-
-> **30.12.** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
->
-> Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
-
-> **30.12.** — [[Zeitgeist/Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist|Wolff Heintschel von Heinegg — Was im Krieg erlaubt ist]]
->
-> Ein Völkerrechtler soll sagen, was im Krieg erlaubt ist. Fast jede Antwort hängt an einem kleinen Wort: solange, hinreichend, praktisch möglich.
-
-> **30.12.** — [[Zeitgeist/Stimmen aus Kuba — Die Nacht und der Tag danach|Stimmen aus Kuba — Die Nacht und der Tag danach]]
->
-> Drei Uhr nachts fallen Bomben auf den Hafen von Havanna, am Vormittag steht man wieder nach Brot an. Was Menschen auf Kuba erzählen, was sie nur in Bildern sagen und wen wir nicht hören.
-
-> **30.12.** — [[Zeitgeist/Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt|Kuba im UN-Sicherheitsrat — Wer es beim Namen nennt]]
->
-> Einen Tag nach den Bomben auf Havanna sprechen 29 Staaten im Sicherheitsrat. Zwölf nennen die USA und den Rechtsbruch beim Namen, zehn keines von beiden. Ein Protokoll der lauten und der leisen Sätze.
-
-> **29.12.** — [[Zeitgeist/rp26 — Wer arm ist, soll traurig schauen|re:publica 26 — Wer arm ist, soll traurig schauen]]
->
-> Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
-
-> → *72 weitere in* [[Zeitgeist]]
 
 ### Denker
 

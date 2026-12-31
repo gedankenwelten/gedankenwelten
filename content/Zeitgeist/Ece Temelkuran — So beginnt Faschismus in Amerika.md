@@ -343,7 +343,7 @@ Agnotologie als Blaupause für politische Informationsmanipulation: Temelkurans 
 
 ### → [[Paul Lance — Amerikaner fragt Deutsche ueber Trump]]
 
-Lance illustriert Temelkurans Apathie-These auf Straßenebene: die Berliner Selbstverständlichkeit beim Aussprechen von „Faschismus" ist das, was Temelkuran mit kollektiver Mustererkennung meint
+Auch der Amerikaner Lance sagt Faschismus und drängt zur Eile. Er sieht die Gefahr in der Gleichgültigkeit, Temelkuran in der Erschöpfung derer, die lange widersprochen haben. Ihr Satz, viele verwechselten Wut mit Handeln, lässt sich auch auf sein Video legen, so unsere Lesart.
 
 ### → [[Helen Keller — Voelkerrecht zahnloser Tiger]]
 

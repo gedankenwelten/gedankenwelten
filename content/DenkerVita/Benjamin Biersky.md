@@ -106,7 +106,7 @@ Wo wir ihn nachgeprüft haben, lag er in der Richtung oft richtig und im Tempo o
 - [[DenkerVita/Marcant|Marcant]] — Beide offen links, mit verschiedenen Werkzeugen. Marcant geht mit dem Mikrofon auf die Demos und redet mit den Jugendlichen; Biersky will sich mit Hans Peter an der Bushaltestelle nicht mehr streiten und zielt auf die Netzwerke darüber. Im Oktober 2026 verteidigte er Marcant gegen dessen linke Kritiker.
 - [[DenkerVita/Manuel Koschi Politik|Manuel Koschi Politik]] — Beide erklären Trumps Amerika einem deutschen Publikum, Koschi als Augenzeuge in den USA, Biersky aus dem Oberbergischen. Bierskys Pyramide nimmt Fuentes' Abkehr, die Koschi beschreibt, als Beispiel für das Wegbrechen der Influencer.
 - [[DenkerVita/Maurice Hoefgen|Maurice Höfgen]] — Wo Biersky Oligarchie als Systemlogik liest (Gewinne privat, Risiken beim Staat), liefert Höfgen das Handwerkszeug über Geld und Staatsfinanzen, mit dem man solche Vermutungen prüfen kann.
-- [[DenkerVita/Paul Lance|Paul Lance]] — Lance fragt auf der Straße, wie die Welt auf Trumps zweite Amtszeit blickt; Biersky sucht dazu die Struktur.
+- [[DenkerVita/Paul Lance|Paul Lance]] — Lance erzählt von einer Reise, wie Europa auf Trumps Amerika blickt, und gibt der Gleichgültigkeit der vielen die Schuld; Biersky sucht die Struktur und findet sie oben, bei wenigen Reichen.
 
 ---
 

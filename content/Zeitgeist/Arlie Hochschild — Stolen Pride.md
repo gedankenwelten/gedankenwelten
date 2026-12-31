@@ -285,6 +285,11 @@ Für den Historiker Sebastian Conrad ist die Rede von Westen und Zivilisation �
 
 In Oberhausen hieß der Stolz „wir“: *„Wir sind die, die anpacken können.“* Schneider erzählt, wie dieses Wir ausfranste, und legt damit eine Frage neben das Stolz-Paradox: Was geschieht mit einem Stolz, der einer Gruppe gehörte, wenn es die Gruppe nicht mehr gibt?
 
+### → [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]]
+
+Der frühere Republikaner Lance hält Trumps Wähler für Leute, denen andere egal sind, und sagt ihnen das ins Gesicht. Hochschild hörte sieben Jahre lang zu und fand Scham. Zwei Wege, mit denen zu reden, die man nicht mehr versteht.
+
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

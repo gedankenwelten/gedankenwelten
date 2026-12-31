@@ -245,7 +245,7 @@ In seinen eigenen Worten:
 - [[Zeitgeist/Koschi Politik — Trump gegen Papst Leo|Koschi Politik — Trump gegen Papst Leo]] — der Streit mit dem Papst und das KI-Bild von sich als Jesus
 - [[Zeitgeist/Kulturzeit — Warum sich die Tech-Elite mit Trump verbuendet|Kulturzeit — Warum sich die Tech-Elite mit Trump verbündet]] — von Ayn Rand über René Girard zu Curtis Yarvin
 - [[Zeitgeist/Ece Temelkuran — So beginnt Faschismus in Amerika|Ece Temelkuran — So beginnt Faschismus in Amerika]] — eine Türkin erkennt die Muster, die sie zu Hause erlebt hat
-- [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]] — der Blick von außen, auf der Straße eingesammelt
+- [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]] — ein früherer Republikaner erzählt, wie Berlin auf Trump blickt
 - [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|Spur: USA und ICE]] — der Vollzug eskaliert, während die Kameras weiterziehen
 - [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Spur: Iran — hat der Krieg das Regime gestärkt?]] — der Krieg seit dem 28.02.2026 und seine Folgen
 - [[Spuren/Epstein-und-der-Schutz-von-Eliten|Spur: Epstein und der Schutz von Eliten]] — maximale Empörung, dann Stille, obwohl nichts aufgeklärt ist

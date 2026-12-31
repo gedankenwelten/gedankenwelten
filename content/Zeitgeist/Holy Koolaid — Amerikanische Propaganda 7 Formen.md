@@ -241,7 +241,7 @@ Brückenbegriff: **Amerikanischer Exzeptionalismus als Sonderfall westlicher Uni
 
 ### → [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump]]
 
-Brückenbegriff: **Mustererkennung für Autokratie von innen vs. außen**. Paul Lance dokumentiert, warum Deutsche Faschismus-Muster sofort erkennen, während viele Amerikaner sie nicht sehen; Holy Koolaid liefert die Erklärung: die institutionelle Programmierung (Pledge of Allegiance, Exzeptionalismus, US-Geschichtsunterricht) macht genau diese Außenperspektive strukturell schwieriger zu entwickeln.
+Zwei Amerikaner sehen auf ihr eigenes Land, der eine von innen, der andere auf einer Reise durch Europa. Ein Verkäufer in Berlin fragt Lance, warum so viele Amerikaner tun, als geschehe das alles nicht. Westbrooks Formen, das Treuegelöbnis, der Schulunterricht, der Exzeptionalismus, könnten einen Teil der Antwort geben. Die Brücke ist unsere.
 
 ### → [[Denker/Rainer Mühlhoff — Künstliche Intelligenz und der neue Faschismus]]
 
