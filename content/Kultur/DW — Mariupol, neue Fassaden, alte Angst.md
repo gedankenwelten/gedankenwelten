@@ -229,6 +229,10 @@ Im März 2022 laufen in einer Wohnung bei Bern die Bilder aus Mariupol über den
 
 Der Korrespondent wollte nie mit der Schutzweste vor der Rauchsäule stehen. Ihn interessierte das erste Dorf hinter der Front, und wie die Menschen dort leben. So ein Film ist das hier. Über Mariupol spricht er nicht, wir haben nur an ihn gedacht.
 
+### → [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
+
+Auch in Mostar wurde nach dem Krieg gebaut, aber andersherum. Dort sollte jeder Stein der alten Brücke liegen wie zuvor, damit man sich erinnert. Ob das die Stadt wieder zusammengebracht hat, ist bis heute offen.
+
 ---
 
 ## Weiterdenken

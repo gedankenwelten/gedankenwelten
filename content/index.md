@@ -94,6 +94,30 @@ Die Gedankenwelten (luc)
 
 > → *29 weitere in* [[Geistesblitz]]
 
+### Kultur
+
+> **31.12.** — [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
+>
+> Eine Architektin hilft, die Brücke ihrer Kindheit Stein für Stein wieder aufzubauen. Der Bogen steht wieder, die Stadt braucht länger.
+
+> **30.12.** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
+>
+> Zwei Wochen mit dem Fahrrad durch eine Region, die man hier meist nur aus den Nachrichten kennt. Sie beschenkt ihre Gäste, bis das Ablehnen unmöglich wird.
+
+> **30.12.** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
+>
+> Vier Schwestern in der Sierra Maestra, kein Mann im Haus und eine Tür, die offen steht. Gefilmt von einem, der aus denselben Bergen kommt.
+
+> **25.12.** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+>
+> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
+
+> **25.12.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
+>
+> Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
+
+> → *1 weitere in* [[Kultur]]
+
 ### Panorama
 
 > **31.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
@@ -123,28 +147,6 @@ Die Gedankenwelten (luc)
 > **31.12.** — [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
 >
 > Ein Tiger ist frei und wieder eingefangen, ein Vertrag gilt und schützt noch kein Meer, ein Wasserhahn hängt an der Wand. Was die guten Nachrichten eines Jahres am letzten Tag wert sind.
-
-### Kultur
-
-> **30.12.** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
->
-> Zwei Wochen mit dem Fahrrad durch eine Region, die man hier meist nur aus den Nachrichten kennt. Sie beschenkt ihre Gäste, bis das Ablehnen unmöglich wird.
-
-> **30.12.** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
->
-> Vier Schwestern in der Sierra Maestra, kein Mann im Haus und eine Tür, die offen steht. Gefilmt von einem, der aus denselben Bergen kommt.
-
-> **25.12.** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
->
-> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
-
-> **25.12.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
->
-> Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
-
-> **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
->
-> Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
 
 ### Spuren
 

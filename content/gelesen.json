@@ -10,8 +10,8 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 231,
-   "aufrufe": 248
+   "leser": 230,
+   "aufrufe": 247
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -25,8 +25,8 @@
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-   "leser": 61,
-   "aufrufe": 70
+   "leser": 60,
+   "aufrufe": 69
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 215,
-     "aufrufe": 242
+     "leser": 214,
+     "aufrufe": 241
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -320,8 +320,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 32,
-     "aufrufe": 38
+     "leser": 33,
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -454,11 +454,6 @@
      "aufrufe": 3
     },
     {
-     "pfad": "/DenkerVita/Walther-Ziegler",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
      "pfad": "/Geistesblitz/Maren-Urner-Radikal-hoffnungsvoll",
      "leser": 3,
      "aufrufe": 3
@@ -530,6 +525,11 @@
     },
     {
      "pfad": "/DenkerVita/Udo-Marquardt",
+     "leser": 2,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/DenkerVita/Walther-Ziegler",
      "leser": 2,
      "aufrufe": 2
     },
@@ -620,8 +620,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 231,
-     "aufrufe": 248
+     "leser": 230,
+     "aufrufe": 247
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -635,8 +635,8 @@
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
-     "leser": 61,
-     "aufrufe": 70
+     "leser": 60,
+     "aufrufe": 69
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -940,8 +940,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 213,
-     "aufrufe": 258
+     "leser": 214,
+     "aufrufe": 259
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1245,8 +1245,8 @@
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 213,
-     "aufrufe": 258
+     "leser": 214,
+     "aufrufe": 259
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1535,8 +1535,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 193,
-     "aufrufe": 193
+     "leser": 192,
+     "aufrufe": 192
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -1594,14 +1594,14 @@
      "aufrufe": 17
     },
     {
-     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 14,
      "aufrufe": 14
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 14,
-     "aufrufe": 14
+     "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
+     "leser": 13,
+     "aufrufe": 13
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",

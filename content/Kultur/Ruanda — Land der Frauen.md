@@ -250,6 +250,10 @@ Richter erzählt, wie das Frauenwahlrecht ohne Barrikaden kam. Ihre Nachbesprech
 
 Woran die Milizen erkannten, wen sie töten sollten: Die Gruppe stand im Ausweis. Stanton erzählt, wie er Jahre vorher bat, den Eintrag zu streichen.
 
+### → [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
+
+Noch ein Ort, an dem man nach dem Töten weiter nebeneinander lebt. In Mostar bauten sie zuerst eine Brücke wieder auf. Vom Verzeihen spricht dort kaum jemand, vom Vertrauen, das so schwer wächst, schon.
+
 ---
 
 ## Weiterdenken

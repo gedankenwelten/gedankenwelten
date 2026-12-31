@@ -2633,3 +2633,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Joseph Weizenbaum
 **Status:** ✓ Vollanalyse → [[DenkerVita/Joseph Weizenbaum]]
+
+## Maja Roso Popovac
+**Status:** ✓ Vollanalyse → [[DenkerVita/Maja Roso Popovac]]

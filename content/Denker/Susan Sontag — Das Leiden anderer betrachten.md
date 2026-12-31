@@ -328,6 +328,10 @@ Sontag stört an Salgados Bildern, dass die Ohnmächtigen keinen Namen haben. El
 
 Im April 1945 mussten tausend Weimarer durch das befreite Buchenwald gehen, und Margaret Bourke-White fotografierte ihre Reaktionen: Erschrecken, Wegsehen, Scham, Abwehr. Drei Monate später stieß die zwölfjährige Sontag in Santa Monica auf Bilder aus zwei anderen Lagern und kam nicht mehr davon los. Hinsehen allein, so lesen wir beides zusammen, entscheidet noch nichts.
 
+### → [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
+
+1993 legte die Schriftstellerin Slavenka Drakulić zwei Bilder nebeneinander, eine zerstörte Brücke und eine getötete Frau, und fragte sich, warum die Brücke ihr mehr wehtat. Von Sontag ist dort nicht die Rede, die Verbindung ziehen wir.
+
 ---
 
 ## Weiterdenken

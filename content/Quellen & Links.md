@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Die Brücke von Mostar
+
+| | |
+|---|---|
+| **Film** | [Rebuilding Mostar Bridge](https://www.youtube.com/watch?v=MrhEtlbK1qM) (*Bridge of Mostar*, Peter Bardehle und Nadja Frenz, Vidicom 2004, 52 Min.) |
+| **Gericht** | [Berufungsurteil Prlić u. a., Zusammenfassung](https://www.icty.org/x/cases/prlic/acjug/en/171129-judgement-summary.pdf) · [Urteil 2013, Zusammenfassung](https://www.icty.org/x/cases/prlic/tjug/en/130529_summary_en.pdf) |
+| **Forschung** | [Alexander & Christia 2011](https://doi.org/10.1126/science.1202599) · [Forde 2016](https://doi.org/10.1177/0010836716652430) · [Žuljević & Carabelli 2023](https://doi.org/10.1080/01426397.2023.2239717) · [Popovac 2006](https://ojs.cvut.cz/ojs/index.php/ap/article/view/824) |
+| **Notiz** | [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar]] |
+| **Vita** | [[DenkerVita/Maja Roso Popovac]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Bardehle_Mostar_MrhEtlbK1qM_Transkript.txt` |
+
 ## Joseph Weizenbaum — Der Elefant auf dem Hügel
 
 | | |
