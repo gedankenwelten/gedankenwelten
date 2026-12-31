@@ -84,6 +84,8 @@ Er zählt auf. Die Einwanderungsbehörde ICE sucht mit Hilfe der Software Mensch
 > [!note] Eigene Einschätzung
 > Ob Daten von DOGE bei Palantir liegen, ist nicht belegt. Belegt ist etwas anderes, und das reicht für Unruhe. Die Regierung hat vor Gericht eingeräumt, dass DOGE-Leute Daten der Sozialversicherung über einen nicht genehmigten fremden Server teilten und dass sie nicht mehr feststellen kann, welche es waren. Niemand muss Palantir etwas unterstellen, um zu sehen, worauf es ankommt: Was einmal zusammengeführt ist, holt kein Urteil mehr zurück.
 
+Am Rand erwähnt Resti noch, wohin das Geld auch fließt: in schwimmende Siedlungen und private Städte, für ihn der Traum vom Ort ohne Gesetze und Steuern [▶ 17:39](https://www.youtube.com/watch?v=eDkfm_4e9EQ&t=1059). Die Spenden für das Leben auf dem Meer versiegten allerdings schon vor Jahren ([Guardian, 2020](https://www.theguardian.com/environment/2020/jun/24/seasteading-a-vanity-project-for-the-rich-or-the-future-of-humanity)).
+
 ### Karp und die 22 Punkte
 
 [▶ 10:28](https://www.youtube.com/watch?v=eDkfm_4e9EQ&t=628) — Chef von Palantir ist Alex Karp, mit dem Thiel studiert hat. Resti spielt einen Ausschnitt ein, in dem Karp sagt: *„I don't think in win-lose. I think in domination.“* Im April 2026 stellte Palantir 22 Thesen auf X, eine Kurzfassung des Buchs *The Technological Republic*, das Karp mit Nicholas Zamiska schrieb. Resti liest daraus vor: Demokratien bräuchten harte Macht, und die beruhe künftig auf Software. Der Dienst am Staat solle Pflicht für alle sein. Manche Kulturen hätten Großes hervorgebracht, andere seien rückschrittlich geblieben. Einem „leeren und hohlen Pluralismus“ müsse man widerstehen.
@@ -105,8 +107,6 @@ Er zählt auf. Die Einwanderungsbehörde ICE sucht mit Hilfe der Software Mensch
 Es beginnt bei der Kaution, im Schnitt 10.000 Dollar, sagt Reka. Wer sie zahlen kann, bereitet sich zu Hause auf den Prozess vor, wer nicht, sitzt. Es geht weiter mit den Anwälten. Und wer nicht gewinnen kann, der kauft sich Zeit, mit Anträgen, Gutachten und Streit über Zuständigkeiten, bis jede Frist ausgereizt ist. Zwei Beispiele nennt Reka. Jeffrey Epstein bekam 2008 nach einem Handel mit der Staatsanwaltschaft 18 Monate unter sehr milden Bedingungen und war nach 13 wieder frei. „Da hätte, glaube ich, ein bisschen was verhindert werden können“ [▶ 20:06](https://www.youtube.com/watch?v=eDkfm_4e9EQ&t=1206). Und Donald Trump zog mehrere Verfahren hin, bis er wieder Präsident war, darunter das um die Wahl in Georgia und das um geschönte Vermögensangaben. „Das Verzögern“ sei übrigens „komplett legal“ gewesen, sagt Reka.
 
 Thiel kommt in diesem Kapitel fast nicht vor. Die Justizfrage habe sich in den USA „schon ohne den Einfluss von Thiel zu seinen Gunsten beantwortet“, heißt es am Ende [▶ 22:01](https://www.youtube.com/watch?v=eDkfm_4e9EQ&t=1321). Er muss hier gar nichts kontrollieren. Es genügt, dass er es sich leisten kann.
-
-Am Rand erwähnt Resti noch, wohin das Geld auch fließt: in schwimmende Siedlungen und private Städte, für ihn der Traum vom Ort ohne Gesetze und Steuern [▶ 17:39](https://www.youtube.com/watch?v=eDkfm_4e9EQ&t=1059). Die Spenden für das Leben auf dem Meer versiegten allerdings schon vor Jahren ([Guardian, 2020](https://www.theguardian.com/environment/2020/jun/24/seasteading-a-vanity-project-for-the-rich-or-the-future-of-humanity)).
 
 ---
 
@@ -135,7 +135,7 @@ Den Journalismusprofessor Klaus Meier zitiert er aus dem Deutschlandfunk: Letztl
 Auf einem fremden Server liegt noch eine [Kopie der Fallseite](https://objection.frnd.studio/adjudicated); wer ihn betreibt, wissen wir nicht. Und da wird es interessant. Das Tribunal hatte in seiner engen Frage recht: Rogan nahm die Tabletten für Menschen, vom Arzt verschrieben, und selbst der Chefmediziner von CNN gab zu, dass „horse dewormer“ unpassend war. Nur ist das nicht die Frage, auf die es ankam. Rogan hatte vor einem Millionenpublikum von einem Mittel erzählt, für dessen Nutzen gegen Covid es keinen Beleg gibt ([Popp u. a. 2022](https://doi.org/10.1002/14651858.CD015017.pub3), Cochrane-Übersicht). Davon steht im Spruch der Maschine kein Wort.
 
 > [!note] Eigene Einschätzung
-> Mehr als die Technik entscheidet hier der Zuschnitt. Jeder Einspruch galt einer einzigen Tatsachenbehauptung, und wer zahlte, suchte sie aus. In jedem langen Bericht findet sich ein Halbsatz, der schief ist. Wer ihn anklagt, gewinnt mit Recht, und übrig bleibt der Eindruck, der ganze Bericht sei falsch. Dafür braucht es keine lügende KI, eine ehrliche genügt.
+> Mehr als die Technik entscheidet hier der Zuschnitt. Jeder Einspruch galt einer einzigen Tatsachenbehauptung, und wer zahlte, suchte sie aus. (Den Fall Rogan hatte die Plattform selbst angelegt.) In jedem langen Bericht findet sich ein Halbsatz, der schief ist. Wer ihn anklagt, gewinnt mit Recht, und übrig bleibt der Eindruck, der ganze Bericht sei falsch. Dafür braucht es keine lügende KI, eine ehrliche genügt.
 
 > [!question] Weitergedacht
 > Auch ein guter Faktencheck greift einzelne Sätze heraus, unserer weiter unten eingeschlossen. *Was unterscheidet ihn von einem, der bestellt und bezahlt ist?*
@@ -148,7 +148,7 @@ Im Video kommt die Gegenseite kaum vor. Sie hat ein ernstes Argument. Wer in der
 
 Sogar der Verlierer von damals urteilt heute milder. Nick Denton, der Gawker gegründet hatte, sagte 2025, Thiel habe ihm „a huge favor“ getan, einen großen Gefallen, weil er das Haus ohnehin habe schließen müssen ([Vanity Fair](https://www.vanityfair.com/news/story/nick-denton-interview-thiel-musk)).
 
-Das Problem, das D'Souza beschreibt, gibt es also. Seine Lösung half den Falschen. *The Intercept* bemerkte dazu etwas Hübsches: Objection wertete anonyme Quellen ab, führte in einem Fall aber den eigenen Ermittler als „anonymous investigator“ ([The Intercept](https://theintercept.com/2026/06/29/objection-ai-judges-journalism-dsouza/)). Sonst könne ihn ein Reicher bestechen, erklärte D'Souza, der Name komme am Ende. Dass Namen Menschen in Gefahr bringen, sagen auch Journalisten über ihre Quellen.
+Das Problem, das D'Souza beschreibt, gibt es also. Seine Lösung hätte vor allem denen geholfen, die sie bezahlen können. *The Intercept* bemerkte dazu etwas Hübsches: Objection wertete anonyme Quellen ab, führte in einem Fall aber den eigenen Ermittler als „anonymous investigator“ ([The Intercept](https://theintercept.com/2026/06/29/objection-ai-judges-journalism-dsouza/)). Sonst könne ihn ein Reicher bestechen, erklärte D'Souza, der Name komme am Ende. Dass Namen Menschen in Gefahr bringen, sagen auch Journalisten über ihre Quellen.
 
 ---
 
