@@ -166,7 +166,7 @@ Quents entscheidender Befund: **Hoffnung kommt vom Machen.** In seiner Befragung
 Die Energiegenossenschaft ist die Rechtsform gewordene Philosophie des Sein-Modus:
 - **100 €, eine Stimme** (so in Zöcklers Heidelberger Genossenschaft) — nicht eine Aktie = eine Stimme
 - **Förderung der Mitglieder** als Satzungszweck — nicht Gewinnmaximierung
-- **0,1 % aller Firmenpleiten** 2019 und 2020 waren Genossenschaften ([Karg & Forster 2021](https://www.zri-online.de/heft-15-2021/zri-2021-667-die-insolvenz-der-genossenschaft/), Zusammenfassung) — sie gelten als die insolvenzsicherste Rechtsform, auch weil ein Verband sie regelmäßig prüft
+- **0,1 % aller Firmenpleiten** 2019 und 2020 waren Genossenschaften ([Karg u. a. 2021](https://www.zri-online.de/heft-15-2021/zri-2021-667-die-insolvenz-der-genossenschaft/), Zusammenfassung) — sie gelten als die insolvenzsicherste Rechtsform, auch weil ein Verband sie regelmäßig prüft
 - **47 % der Erneuerbaren-Leistung** in Bürgerhand (2012), weit gefasst und nicht nur in Genossenschaften; eng gefasst sind es 34 % ([trend:research & Leuphana 2013](https://www.buendnis-buergerenergie.de/fileadmin/user_upload/downloads/Studien/Studie_Definition_und_Marktanalyse_von_Buergerenergie_in_Deutschland_BBEn.pdf))
 
 Das Fundament: *Menschen entscheiden über ihre eigene Energieversorgung. Das Kapital dient — es herrscht nicht.*

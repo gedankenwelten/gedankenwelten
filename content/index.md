@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Wer von Armut erzählt, soll sich traurig auf eine Schaukel setzen. Ein Panel über Klassismus fragt, was Menschen preisgeben müssen, damit man ihnen glaubt.
 
-> → *87 weitere in* [[Zeitgeist]]
+> → *72 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Keinen Tag habe er erlebt, an dem seine Würde nicht angetastet wurde, sagt Michel Friedman dem früheren Präsidenten des Verfassungsgerichts. Was ist ein Versprechen wert, das nicht gehalten wird?
 
-> → *43 weitere in* [[Denker]]
+> → *40 weitere in* [[Denker]]
 
 ### Geistesblitz
 
@@ -92,7 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Nimm die Stoiker beim Wort, und du darfst kein Urteil mehr fällen. Wie Arkesilaos vor 2.300 Jahren aus der strengsten Lehre vom Wissen die Skepsis machte und trotzdem zu leben verstand.
 
-> → *32 weitere in* [[Geistesblitz]]
+> → *27 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
@@ -115,8 +115,6 @@ Die Gedankenwelten (luc)
 > **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
 >
 > Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
-
-> → *5 weitere in* [[Kultur]]
 
 ### Panorama
 
@@ -157,10 +155,6 @@ Die Gedankenwelten (luc)
 > **25.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
 >
 > Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
-
-> **23.12.** — [[Spuren/Was-bleibt-von-Project-2025|Was bleibt von Project 2025?]]
->
-> Seit zwei Jahren wird ein Plan abgearbeitet, jetzt reden Kongress und Gerichte wieder mit. Eine Beobachtung ohne These: was versucht wurde, was zurückgedreht ist, was noch steht.
 
 > **28.12.** — [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]]
 >

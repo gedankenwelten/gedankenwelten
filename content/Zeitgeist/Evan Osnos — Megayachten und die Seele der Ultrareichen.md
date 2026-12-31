@@ -93,7 +93,7 @@ Das Ergebnis: 1990 gab es 66 amerikanische Milliardäre, heute sind es über 700
 
 ### Bunker als Archäologie der Gegenwart
 
-[▶ 60:29](https://www.youtube.com/watch?v=7MRbQ_DwIwo&t=3629) — Zuckerberg hat laut *Wired* unter seinem Hawaii-Compound einen 1.500 Quadratmeter großen Bunker für "Katastrophenschutz" gebaut. Steve Huffman (Reddit-Gründer) hält Waffen, Gold, Munition und hat eine Laser-Augenoperation gemacht, um im Notfall keine Brille zu brauchen.
+[▶ 60:29](https://www.youtube.com/watch?v=7MRbQ_DwIwo&t=3629) — Zuckerberg lässt laut *Wired* unter seinem Hawaii-Compound einen rund 465 Quadratmeter großen Bunker bauen, für "Katastrophenschutz", wie Osnos sagt. Steve Huffman (Reddit-Gründer) hält Waffen, Gold, Munition und hat eine Laser-Augenoperation gemacht, um im Notfall keine Brille zu brauchen.
 
 [▶ 62:02](https://www.youtube.com/watch?v=7MRbQ_DwIwo&t=3722) — Osnos verbrachte eine Nacht in einem Atombunker in Kansas — einem alten Raketensilo, umgebaut zu Luxuswohnungen, 18 Stockwerke unter der Erde. Die Fenster sind LED-Bildschirme, die jede Landschaft der Welt zeigen. Als er fragte, warum sie überleben wollen, war die Antwort der Betreiber:
 
@@ -152,9 +152,9 @@ Osnos: Geschichte zeigt, dass Privilegien fast nie freiwillig aufgegeben werden.
 > Zuckerberg ist rot-grün farbenblind. Facebook's dominante blaue Farbgebung ist damit erklärbar. Osnos erwähnt dies in diversen Interviews konsistent.
 > Quelle: [The New Yorker — Mark Zuckerberg's Vision of Facebook](https://www.newyorker.com/magazine/2018/09/17/can-mark-zuckerberg-fix-facebook-before-it-breaks-democracy) · [Business Insider](https://www.businessinsider.com/why-is-facebook-blue-zuckerberg-color-blind-2010-8)
 
-> [!success] Bestätigt — Zuckerberg Hawaii-Bunker (~5.000 sq ft)
-> Laut einem *Wired*-Bericht von 2023 baut Zuckerberg auf Hawaii ein unterirdisches Notfallsystem unter seinem 1.400-Hektar-Anwesen.
-> Quelle: [Wired — Mark Zuckerberg Is Building a Doomsday Bunker in Hawaii](https://www.wired.com/story/mark-zuckerberg-hawaii-compound-bunker/)
+> [!success] Bestätigt — Zuckerberg Hawaii-Bunker (5.000 sq ft, rund 465 m²)
+> Laut einem *Wired*-Bericht von 2023 baut Zuckerberg auf Hawaii ein unterirdisches Notfallsystem unter seinem rund 570 Hektar großen Anwesen.
+> Quelle: [Wired — Inside Mark Zuckerberg’s Top-Secret Hawaii Compound](https://www.wired.com/story/mark-zuckerberg-inside-hawaii-compound/)
 
 > [!success] Bestätigt — Billionaires in USA: 66 (1990) → 700+ heute
 > Die Zahl ist grundsätzlich korrekt. 1990: ~66 US-Milliardäre laut Forbes; 2025: ~813 laut Forbes (Stand 2025, Osnos sprach bei Erscheinen von 700, was dem Zeitpunkt des Buchs entspricht).

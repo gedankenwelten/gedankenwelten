@@ -292,7 +292,7 @@ Göpel nennt die Gemeinwohl-Ökonomie als einen Versuch, anders zu bilanzieren, 
 
 ### → [[Panorama/Demokratische Wertschoepfung#Was eine Genossenschaft wirklich ist|Demokratische Wertschöpfung]]
 
-Das Panorama lobt an der Genossenschaft, dass jedes Mitglied eine Stimme hat. Grzega lobt, dass sein Anteil keinen Kurs hat. Beide halten sie für besonders sicher. Das Panorama nennt dafür eine Insolvenzquote von unter 0,1 Prozent. Eine Bank, die vorher Hilfe aus dem gemeinsamen Topf bekam, taucht darin allerdings nicht auf.
+Das Panorama lobt an der Genossenschaft, dass jedes Mitglied eine Stimme hat. Grzega lobt, dass sein Anteil keinen Kurs hat. Beide halten sie für besonders sicher. Das Panorama nennt dafür den Anteil der Genossenschaften an allen Firmenpleiten, 0,1 Prozent. Eine Bank, die vorher Hilfe aus dem gemeinsamen Topf bekam, taucht darin allerdings nicht auf.
 
 ### → [[Zeitgeist/Anand Giridharadas — Der neue Feudalismus#Lords, Ladys und der Kaffee am Morgen|Anand Giridharadas — Der neue Feudalismus]]
 

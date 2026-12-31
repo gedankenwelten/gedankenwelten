@@ -345,7 +345,7 @@ Rosa's Mediopassiv (*„es hat mich berührt"*) = Fromms Sein-Modus. Man kann Re
 - [[Walther Ziegler — Smith in 60 Minuten]] — Smiths rationales Eigeninteresse als Ursprung des pathologischen Haben-Modus
 - [[Gerald Huether — Lebendigkeit und das Ende der Hierarchien]] — Der Neurobiologe Gerald Hüther nennt die Falle *Verwicklung*: alte Lösungen wie Macht, Geld oder Kontrolle, aus denen man nicht mehr herausfindet. Das liegt nah bei Fromms *Haben*, so unsere Lesart. Beide geben der Wirtschaft einen großen Teil der Schuld, und beide setzen etwas dagegen, Fromm das Sein, Hüther die *Lebendigkeit*.
 - [[Kai Schöneberg — Ölkrise lohnt sich für BP (taz)]] — BPs fossile Gewinnmaximierung als Haben-Modus in Reinform — Follow This als Versuch, Sein einzufordern.
-- [[Follow This — Die grüne Horzel in Big Oil]] — Van Baals Divestment-Kritik als Fromm in Reinform: Wer verkauft, gibt Handlungsmacht ab. Bleiben und kämpfen ist Sein-Modus.
+- [[Follow This — Die grüne Horzel in Big Oil]] — Van Baals Satz, wer Veränderung wolle, müsse Eigentümer sein, lesen wir als Fromm in Reinform: Wer verkauft, gibt Handlungsmacht ab. Bleiben und kämpfen ist Sein-Modus.
 - [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] — Energiegenossenschaft als gelebter Sein-Modus: Förderung der Mitglieder statt Gewinnmaximierung.
 - [[Adriaan van Wagensveld — Weniger Drama Vipassana ins Handeln]] — Buddhistischer Parallelbefund zu Fromms Seins-Modus: Loslassen von Anhaftungen als aktive Lebenshaltung in der Welt
 - [[Markus Gabriel — Ethischer Kapitalismus]] — Gabriel diagnostiziert dieselbe Verdinglichung wie Fromm, fragt aber, wie der Sein-Modus ökonomisch rational werden kann — Fromm hielt das innerhalb des Kapitalismus für unmöglich

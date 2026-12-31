@@ -53,9 +53,9 @@ Das Prinzip ist radikal einfach und nutzt die Logik des Systems:
 3. **Institutionelle Investoren mobilisieren** — Pensionsfonds und Vermögensverwalter (Legal & General, LGIM, LAPFF) stimmen mit
 4. **Öffentlichen Druck erzeugen** — Medienberichterstattung verstärkt den Governance-Druck
 
-Van Baal zum Thema Divestment: *„Wenn du deine Anteile verkaufst, gehen sie in die Hände noch weniger verantwortungsvoller Investoren über, die gar nichts wollen. Nur wenn du Eigentümer bleibst, kannst du Veränderung erzwingen."*
+Van Baals Grundsatz: *„Wenn du Veränderung willst, musst du Eigentümer sein“* ([VEB](https://www.veb.net/artikel/10307/de-groene-horzel-is-terug), aus dem Niederländischen von uns).
 
-Das ist die entscheidende Einsicht: **Divestment ist ein moralisches Signal, aber es gibt Einfluss ab.** Wer verkauft, kann nicht mehr abstimmen. Follow This dreht die Logik um — statt rauszugehen, geht man rein.
+Für uns folgt daraus: **Divestment ist ein moralisches Signal, aber es gibt Einfluss ab.** Wer verkauft, kann nicht mehr abstimmen. Follow This dreht die Logik um — statt rauszugehen, geht man rein.
 
 ---
 
@@ -198,9 +198,9 @@ Follow This drängt einen Konzern von außen, als Aktionär. MONITOR schaut in d
 
 ### → [[Zeitgeist/Stremlau und Goepel — Investieren NEU DENKEN]]
 
-Stremlau und Follow This verfolgen denselben Grundgedanken — Kapital ist niemals neutral — aber mit entgegengesetzten Hebeln: Follow This erzwingt Verantwortung von innen durch Aktionärsrechte, Stremlau arbeitet von außen, über Regeln und die Beratung der Ministerien (die EU-Taxonomie hält sie für zu kompliziert). Van Baals „Divestment gibt Einfluss ab“ trifft sich mit Stremlaus frühem Befund, dass Aktionäre als Eigentümer Macht haben, nicht nur einmal im Jahr auf der Hauptversammlung.
+Stremlau und Follow This verfolgen denselben Grundgedanken — Kapital ist niemals neutral — aber mit entgegengesetzten Hebeln: Follow This erzwingt Verantwortung von innen durch Aktionärsrechte, Stremlau arbeitet von außen, über Regeln und die Beratung der Ministerien (die EU-Taxonomie hält sie für zu kompliziert). Van Baals Satz, wer Veränderung wolle, müsse Eigentümer sein, trifft sich mit Stremlaus frühem Befund, dass Aktionäre als Eigentümer Macht haben, nicht nur einmal im Jahr auf der Hauptversammlung.
 
-Van Baals Divestment-Kritik ist Fromm in Reinform: Wer sich zurückzieht (verkauft), gibt Handlungsmacht ab. Wer bleibt und kämpft, lebt den Sein-Modus — Verantwortung statt Komfort.
+Als Einwand gegen Divestment gelesen, ist van Baals Satz für uns Fromm in Reinform: Wer sich zurückzieht (verkauft), gibt Handlungsmacht ab. Wer bleibt und kämpft, lebt den Sein-Modus — Verantwortung statt Komfort.
 
 ### → [[Rainer Mausfeld — Warum schweigen die Lämmer]]
 
@@ -241,3 +241,6 @@ Derselbe Hebel von der anderen Seite: Follow This zwingt über die Aktionärssei
 ### → [[Geistesblitz/Chris van Tulleken — Ultra-verarbeitete Lebensmittel]]
 
 Der Spiegelfall aus der Nahrungsindustrie: Bei van Tulleken nutzen aktivistische Investoren den Hebel der Hauptversammlung, um Konzernchefs abzusetzen, die Lebensmittel gesünder machen wollten, etwa Emmanuel Faber bei Danone.
+
+> [!note] Korrekturnotiz, 31.12.2026
+> Hier stand ein längeres Zitat Mark van Baals gegen Divestment, für das wir keine Fundstelle fanden. Jetzt steht dort sein Satz aus dem VEB-Interview, und die Folgerung daraus ist als unsere kenntlich.

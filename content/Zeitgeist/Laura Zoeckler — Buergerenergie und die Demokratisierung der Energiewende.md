@@ -48,7 +48,7 @@ Die Zahlen sind eindrucksvoll:
 - **100 € Eintritt** — ein Mitgliedsanteil, dann vollwertiges Mitglied
 - **Eine Person = eine Stimme** — egal ob 100 € oder 10.000 € investiert
 - **Generalversammlung** entscheidet über Gewinnverwendung, wählt Aufsichtsrat
-- **Insolvenzquote: 0,1 %** — die sicherste Gesellschaftsform überhaupt (Zwangsprüfung durch Genossenschaftsverband)
+- **Selten insolvent** — Zöckler nennt eine Insolvenzquote von „0,1 % oder sowas“ und führt sie auf die jährliche Pflichtprüfung durch den Genossenschaftsverband zurück *(belegt ist, dass 0,1 % aller Firmenpleiten Genossenschaften waren, und das ist etwas anderes → [[#Faktencheck|Faktencheck]])*
 
 Das ist strukturell das Gegenteil von Konzernen wie BP oder Shell, wo Stimmrechte proportional zum Kapital verteilt sind. Bei einer Genossenschaft zählt der Mensch, nicht das Geld.
 
@@ -129,8 +129,8 @@ Die HEG setzt auf **Quartiersversorgung**: Solar + Speicher + E-Ladesäulen als 
 > [!success] Bestätigt — Bürgerenergie-Anteil
 > Der Anteil der Bürgerenergie an den Erneuerbaren in Deutschland lag 2012 bei ~46 %, 2021 bei ~40,4 %. Quelle: [Agentur für Erneuerbare Energien — Eigentümerstruktur](https://www.unendlich-viel-energie.de/themen/akzeptanz-und-beteiligung/buergerenergie/buergerenergie-bleibt-zentral-fuer-die-energiewende)
 
-> [!success] Bestätigt — Insolvenzquote Genossenschaften
-> Die Insolvenzquote eingetragener Genossenschaften liegt bei 0,1 % — die niedrigste aller Rechtsformen in Deutschland. Quelle: [DGRV — Deutscher Genossenschafts- und Raiffeisenverband](https://www.dgrv.de/news/genossenschaften-sind-die-insolvenzsicherste-rechtsform/)
+> [!warning] Nicht eindeutig belegt — Insolvenzquote der Genossenschaften
+> Dass Genossenschaften selten insolvent werden, stimmt. Die Quote selbst kennen wir nur als Angabe des Verbands: Eckhard Ott, Vorstandsvorsitzender des Deutschen Genossenschafts- und Raiffeisenverbands, sprach 2012 von „unter 0,1 Prozent“ ([Deutsche Handwerks Zeitung](https://www.deutsche-handwerks-zeitung.de/keine-angst-vor-wettbewerbern-im-eigenen-haus-146454/)). Daneben fanden wir eine andere Zahl: 2019 und 2020 waren 0,1 % aller Unternehmensinsolvenzen in Deutschland Genossenschaften ([Karg u. a. 2021](https://www.zri-online.de/heft-15-2021/zri-2021-667-die-insolvenz-der-genossenschaft/), Zusammenfassung). Das ist ihr Anteil an den Pleiten. Wie viele von allen Genossenschaften pleitegehen, sagt es nicht.
 
 > [!success] Bestätigt — Bürgerwerke Größe
 > Die Bürgerwerke bündeln über 150 Energiegenossenschaften (Stand Dezember 2026). Quelle: [buergerwerke.de](https://www.buergerwerke.de/ueber-uns)
@@ -235,3 +235,6 @@ Der Energieökonom liefert die Forschungsgrundlage zu Zöcklers Praxis: Co-Benef
 ### → [[GoodNews/ARTE Re — Wenn Arbeiter Chefs werden|ARTE Re — Wenn Arbeiter Chefs werden]]
 
 Dasselbe Prinzip in der Industrie: 56 Beschäftigte übernehmen eine Spinnerei, und ein regionaler Verband mit Solidarfonds übernimmt die Rolle, die hier die Bürgerwerke spielen. Auch Zöcklers Grenzen kehren wieder, das Amt neben dem Beruf und das fehlende Kapital für den großen Fall.
+
+> [!note] Korrekturnotiz, 31.12.2026
+> Unser Faktencheck hatte eine Insolvenzquote der Genossenschaften von 0,1 % als bestätigt geführt. Belegt ist, dass 0,1 % aller Firmenpleiten 2019 und 2020 Genossenschaften waren. Die Quote bleibt Zöcklers Aussage und die des Verbands.

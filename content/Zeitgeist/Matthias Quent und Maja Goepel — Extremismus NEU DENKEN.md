@@ -156,7 +156,7 @@ Die Daten zeigen: Diejenigen, die am besten mit Krisen umgehen, die am stärkste
 
 > *„Ohnmacht zu verstehen heißt zu akzeptieren, dass wir alle ohnmächtig sind — und nicht in faschistische Allmachtsfantasien überzugehen, sondern zu schauen: Wie kann ich trotzdem einen Unterschied machen?"*
 
-Das ist die Gegenposition zu Mausfelds düsterem Schluss (*„Erst nach großen Blutspuren"*): Nicht die Katastrophe bringt die Wende, sondern das beharrliche Handeln. Graswurzelprozesse. Immer wieder.
+Das ist die Gegenposition zu Mausfelds düsterem Satz, dass der „ideologische Käfig“ in der Geschichte *„fast immer nur nach großen Blutspuren“* brüchig geworden sei ([[Rainer Mausfeld — Warum schweigen die Lämmer|Mausfeld]]): Nicht die Katastrophe bringt die Wende, sondern das beharrliche Handeln. Graswurzelprozesse. Immer wieder.
 
 ---
 

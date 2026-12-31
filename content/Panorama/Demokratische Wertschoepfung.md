@@ -34,7 +34,7 @@ Der öffentliche Diskurs kennt zwei Wirtschaftsformen: Markt und Staat. Entweder
 
 Genossenschaft bedeutet: **1 Person = 1 Stimme. Orientierung am Mitgliederwohl, nicht am Shareholder Value. Wertschöpfung bleibt dort, wo sie entsteht.**
 
-Das ist keine romantische Utopie. Es ist ein Unternehmensmodell mit Rechtsform, Eigenkapital und Insolvenzquoten, die jeden Aktienkonzern beschämen würden.
+Das ist keine romantische Utopie. Es ist ein Unternehmensmodell mit Rechtsform und Eigenkapital, das selten in die Insolvenz führt.
 
 ---
 
@@ -50,6 +50,8 @@ Den entscheidenden modernen Schritt machten im 19. Jahrhundert zwei Männer: **H
 
 > [!note] Korrekturnotiz, 27.12.2026
 > Hier stand, Raiffeisen habe „die ersten Genossenschaften“ gegründet und daraus seien auch die Volksbanken entstanden. Die Genossenschaft als Rechtsform begründete aber Hermann Schulze-Delitzsch 1849; auf ihn gehen die Volksbanken zurück, auf Raiffeisen die Raiffeisenbanken. Außerdem stand ohne Beleg, die Genossenschaftsbanken seien „heute noch stabiler als die meisten Privatbanken“. Jetzt steht der Befund einer Studie des Internationalen Währungsfonds dabei, mit ihrer Begründung. Dass auch Genossenschaftsbanken Hilfe aus ihrem Sicherungstopf brauchten, steht weiter unten bei Grzega.
+>
+> *Ergänzt am 31.12.2026:* Weiter unten stand, die Insolvenzquote der Genossenschaften liege unter 0,1 %, und Konzerne scheiterten hundertmal häufiger. Belegt sind die 0,1 % als ihr Anteil an allen Firmenpleiten; die Quote kennen wir nur als Angabe des Verbands. Für den Vergleich mit den Konzernen fanden wir keinen Beleg, er ist gestrichen.
 
 > [!question] Weitergedacht
 > Wenn Raiffeisen dieses Modell im 19. Jahrhundert gegen Wucherei entwickelte — welche heutigen Wucherformen (Plattform-Monopole, Mietspiralen, Energiepreise) könnte das Genossenschaftsmodell analog bekämpfen?
@@ -63,7 +65,7 @@ Das Grundprinzip ist simpel und radikal zugleich:
 - **Mitgliedschaft statt Aktionärstatus**: Wer beitritt, ist Miteigentümer — nicht Investor auf Renditesuche.
 - **1 Person = 1 Stimme**: Egal ob man 100 € oder 100.000 € eingebracht hat. Kapital gibt keine zusätzlichen Stimmrechte.
 - **Zweck ist Mitgliederwohl**: Nicht Gewinnmaximierung, sondern Förderung der Mitglieder durch den Geschäftsbetrieb.
-- **Insolvenzsicherheit**: Die Insolvenzquote von Genossenschaften liegt unter 0,1 % — [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] belegt das für Energiegenossenschaften: 0,1 %. Konzerne scheitern 100x häufiger.
+- **Selten insolvent**: 2019 und 2020 waren nur 0,1 % aller Firmenpleiten in Deutschland Genossenschaften ([Karg u. a. 2021](https://www.zri-online.de/heft-15-2021/zri-2021-667-die-insolvenz-der-genossenschaft/), Zusammenfassung). [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende|Laura Zöckler]] erklärt das mit der jährlichen Pflichtprüfung durch den Genossenschaftsverband.
 
 Das sind keine weichen Werte — das sind strukturelle Stabilitätsmerkmale. Genossenschaften sind langlebiger, krisenresistenter und regional verwurzelter als kapitalmarktorientierte Unternehmen.
 

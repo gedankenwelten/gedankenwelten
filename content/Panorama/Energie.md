@@ -232,7 +232,7 @@ Verbundene Notes: [[Staiy — News Reiche EXPOSED, Kerosinmangel und Haushaltsku
 
 Verbundene Notes: [[ARTE — Woher bekommen wir saubere Energie? (Gute Nachrichten vom Planeten)]] · [[Gesine Schwan — Macht NEU DENKEN]] · [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] · [[erneuerbare tv — Sommerwaerme im Erdreich]]
 
-Die Bürgerwerke bündeln inzwischen über 150 lokale Energiegenossenschaften ([Bürgerwerke](https://buergerwerke.de/ueber-uns)) — [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] zeigt, wie das konkret funktioniert: 100 € Eintritt, eine Person = eine Stimme, Insolvenzquote 0,1 %, und die HEG hat letztes Jahr so viel zugebaut wie in neun Jahren zuvor zusammen. 47 % der Erneuerbaren-Kapazität war 2012 in Bürgerhand. Das ist nicht idealistisches Wunschdenken — es ist die Realität, die politisch zu wenig gefördert wird.
+Die Bürgerwerke bündeln inzwischen über 150 lokale Energiegenossenschaften ([Bürgerwerke](https://buergerwerke.de/ueber-uns)) — [[Laura Zoeckler — Buergerenergie und die Demokratisierung der Energiewende]] zeigt, wie das konkret funktioniert: 100 € Eintritt, eine Person = eine Stimme, eine Rechtsform, die selten insolvent wird (2019 und 2020 waren 0,1 % aller Firmenpleiten Genossenschaften, [Karg u. a. 2021](https://www.zri-online.de/heft-15-2021/zri-2021-667-die-insolvenz-der-genossenschaft/)), und die HEG hat letztes Jahr so viel zugebaut wie in neun Jahren zuvor zusammen. 47 % der Erneuerbaren-Kapazität war 2012 in Bürgerhand. Das ist nicht idealistisches Wunschdenken — es ist die Realität, die politisch zu wenig gefördert wird.
 
 [[erneuerbare tv — Sommerwaerme im Erdreich]] liefert den industriellen Zwilling: **MEFA Kupferzell**, ein familiengeführtes Metallverarbeitungsunternehmen mit 200 Mitarbeitenden, das beim Neubau der Fabrik bewusst auf jeden Gasanschluss verzichtet hat. Erdabsorber speichern Sommerwärme im Erdreich, Betonkernaktivierung macht das Gebäude selbst zur thermischen Batterie, ein Eisspeicher liefert kostenfreie Kühlung als Nebenprodukt — gesteuert von einem KI-basierten Energiemanagementsystem. Das Ergebnis: **2,5 ct/kWh Wärme** (Gasmarktpreis: 6–8 ct), **1,6 ct/kWh Strom**, Amortisation in **3,5 Jahren**. Kein Förderprojekt — eine unternehmerische Entscheidung mit klarer Rendite. Was Zöckler für Bürger formuliert, gilt für den Mittelstand genauso: Dezentrale Energie bedeutet Unabhängigkeit vom Energiemarkt, lokale Wertschöpfung und — entscheidend — kein Kapitalabfluss mehr zu Energiekonzernen. Dass der Bauherr beim Bauamt erklären musste, warum er keinen Gasanschluss beantragt, sagt alles über die institutionellen Standardannahmen.
 
@@ -334,7 +334,7 @@ Verbundene Notes: [[Ines Schwerdtner — Energiepreiskrise und das Versagen der 
 
 Erfolge: Shell setzte 2017 erstmals Scope-3-Ziele, Phillips 66 erhielt 2021 80 % Zustimmung. Bei BPs Hauptversammlung im April 2026 lehnten die Aktionäre zwei Anträge des Managements ab, darunter die Streichung von Klima-Offenlegungspflichten; die Resolution von Follow This hatte BP nicht zur Abstimmung zugelassen ([World Oil 2026](https://worldoil.com/news/2026/4/23/bp-shareholders-reject-key-proposals-amid-pressure-to-boost-upstream-focus/)). ExxonMobil verklagte Follow This 2024 — ein Zeichen, dass der Ansatz wirkt, aber auch seine Grenzen hat.
 
-Van Baals entscheidende Einsicht gegen Divestment: *„Wenn du verkaufst, gehen deine Anteile an noch weniger verantwortungsvolle Investoren. Nur wer Eigentümer bleibt, kann Veränderung erzwingen."*
+Van Baals Satz dazu, den wir als Einwand gegen Divestment lesen: *„Wenn du Veränderung willst, musst du Eigentümer sein“* ([VEB](https://www.veb.net/artikel/10307/de-groene-horzel-is-terug), aus dem Niederländischen von uns). Wer verkauft, kann nicht mehr mitstimmen.
 
 Verbundene Notes: [[Follow This — Die grüne Horzel in Big Oil]] · [[Kai Schöneberg — Ölkrise lohnt sich für BP (taz)]]
 
@@ -358,6 +358,9 @@ Verbundene Notes: [[Follow This — Die grüne Horzel in Big Oil]] · [[Kai Sch�
 
 > [!note] Korrigiert am 22.12.2026
 > Die 80–90 Mrd. € Subventionen standen hier als feste Zahl; sie sind Claudia Kemferts Schätzung, die letzte amtliche Zahl liegt bei gut 65 Mrd. € für 2018. „Jeder 26. Job“ war falsch: Die Bertelsmann-Studie zählt ausgeschriebene Stellen, nicht Arbeitsplätze. Nachgetragen ist, was aus den Plänen für Dachanlagen und Netzengpässe im Dezember geworden ist.
+
+> [!note] Korrigiert am 31.12.2026
+> Die 0,1 % bei den Genossenschaften standen hier als Insolvenzquote; belegt sind sie als Anteil an allen Firmenpleiten. Ein längeres Zitat Mark van Baals gegen Divestment konnten wir an keiner Quelle wiederfinden. Jetzt steht dort sein Satz aus dem VEB-Interview.
 
 ---
 
