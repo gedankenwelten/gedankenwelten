@@ -254,6 +254,10 @@ Nietzsche meint, die Härte der alten Strafen habe den Menschen ein Gedächtnis 
 
 Ein paar Monate vorher, im Januar 2026, leiht sie sich in einem Vortrag über die Stoa Nietzsches Dämon der ewigen Wiederkehr und fragt, ob man diesen einen Tag noch einmal wollte.
 
+### → [[GoodNews/Good News - Was von 2026 bleibt#Ein Vertrag und noch kein Quadratmeter|Good News — Was von 2026 bleibt]]
+
+Ein Versprechen im Großen: 138 Parteien sind dem Hochseeabkommen beigetreten, ein Schutzgebiet danach gab es Ende 2026 noch keines. Wer da am Fenster steht und wartet, ist unsere Frage; Mooslechner-Brüll spricht vom Umzug.
+
 ---
 
 ## Weiterdenken

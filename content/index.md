@@ -22,6 +22,36 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Panorama
+
+> **31.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> **31.12.** — [[Panorama/Fortschritt|Fortschritt]]
+>
+> Zweieinhalb Jahrhunderte lang war klar, dass es besser wird. Was passiert mit einer Gesellschaft, deren Institutionen auf ein Versprechen gebaut sind, das sie selbst nicht mehr glaubt?
+
+> **30.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
+> **30.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> **30.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
+>
+> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
+
+> → *33 weitere in* [[Panorama]]
+
+### GoodNews
+
+> **31.12.** — [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
+>
+> Ein Tiger ist frei und wieder eingefangen, ein Vertrag gilt und schützt noch kein Meer, ein Wasserhahn hängt an der Wand. Was die guten Nachrichten eines Jahres am letzten Tag wert sind.
+
 ### Zeitgeist
 
 > **30.12.** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
@@ -115,36 +145,6 @@ Die Gedankenwelten (luc)
 > **24.12.** — [[Kultur/DW — Mariupol, neue Fassaden, alte Angst|DW — Mariupol: Neue Fassaden, alte Angst]]
 >
 > Von weitem sehen die Häuser gewöhnlich aus, von nahem scheint der Himmel hindurch. Eine Russin fährt Monat für Monat in das besetzte Mariupol und erzählt, wen sie dort im Auto hat.
-
-### Panorama
-
-> **30.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **30.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **30.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
->
-> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
-
-> **30.12.** — [[Panorama/Wie handelt man, wenn man nicht weiss, was kommt|Wie handelt man, wenn man nicht weiß, was kommt?]]
->
-> Man muss los, bevor man sicher ist. Wann trägt das Gefühl, wann reicht das Wissen, und woran merkt man, dass man falschliegt? Fünf offene Fragen für alle, die entscheiden müssen.
-
-> **30.12.** — [[Panorama/Was darf man in Deutschland sagen und zeigen|Was darf man in Deutschland sagen und zeigen?]]
->
-> Fast die Hälfte der Deutschen redet lieber vorsichtig, dabei erlaubt das Recht mehr, als viele denken. Fünf offene Fragen zu Strafe, Schweigen, Absagen, Fördergeld und Kunst.
-
-> → *32 weitere in* [[Panorama]]
-
-### GoodNews
-
-> **30.12.** — [[GoodNews/Good News - Gute Nachrichten September 2026|Good News — Gute Nachrichten September 2026]]
->
-> Milliarden gepflanzte Bäume, und wie viele stehen noch? Elf gute Meldungen, die meisten davon langsame Kurven, und eine Frage, die ausgerechnet die Werbung stellt.
 
 ### Spuren
 

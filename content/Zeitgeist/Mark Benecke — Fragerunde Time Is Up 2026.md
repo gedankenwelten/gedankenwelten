@@ -232,3 +232,7 @@ Rapa Nui als Fall für Pöttingers Einwände gegen 30×30: Das Schutzgebiet füh
 ### → [[Denker/Carolin Emcke — Hoffnung in hoffnungslosen Zeiten#Der Schmerz, der nicht mehr hinnimmt|Carolin Emcke — Hoffnung in hoffnungslosen Zeiten]]
 
 Benecke stellt die Hoffnung jedem frei, Emcke will sie lernen. Beide achten auf denselben Moment, in dem jemand etwas nicht länger mitmachen will; bei Emcke gehört er zu den Quellen der Hoffnung.
+
+### → [[GoodNews/Good News - Was von 2026 bleibt#Ein Vertrag und noch kein Quadratmeter|Good News — Was von 2026 bleibt]]
+
+Was aus Hartliebs Hoffnungsbeispiel wurde: Ende 2026 hat das Hochseeabkommen 138 Vertragsparteien und noch kein Schutzgebiet. Im Januar 2027 tagt in New York die erste Konferenz.

@@ -307,6 +307,7 @@ Er hat darüber nachgedacht. In den Dörfern habe er gebeten, es nicht weiterzus
 - [[Karl-Otto Zentel und Anica Heinlein — Nothilfe und Gaza#Was bringt Entwicklungshilfe|Zentel und Heinlein — Was bringt Entwicklungshilfe?]]: 150 Dollar von einem, der vorbeikommt, gegen Hilfe, die plant und nachprüft. Was man über deren Wirkung weiß und worüber gestritten wird
 - [[Panorama/Was ist Grosszuegigkeit#Wann wird Großzügigkeit zu viel?|Was ist Großzügigkeit?]]: Dort steht, was die Forschung über das Geben weiß, das den Gebenden erschöpft. Hans gibt gern. Müde macht ihn, dass er nur noch gefragt wird, so unsere Brücke
 - [[Yonatan Zeigen — A Place For Us All]]: In Sierra Leone erzählten nach dem Krieg in ausgelosten Dörfern Opfer öffentlich, und Täter gestanden. Danach vergaben die Menschen eher, und vielen ging es seelisch schlechter. In Liberia fragt Hans zweimal nach dem Krieg, und beide Male bleibt es bei wenigen Sätzen
+- [[GoodNews/Good News - Was von 2026 bleibt#Der Hahn ist da|Good News — Was von 2026 bleibt]]: In Indien haben 160 Millionen Haushalte auf dem Land einen Wasseranschluss, und in zwei Dörfern im Distrikt Nashik kam trotzdem nichts heraus. Dieselbe Lücke wie bei den Brunnen hier, so unsere Brücke: Gebaut ist schnell gezählt, das Wasser muss man probieren.
 
 ---
 

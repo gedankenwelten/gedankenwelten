@@ -2,7 +2,7 @@
 title: "Fortschritt"
 description: "Zweieinhalb Jahrhunderte lang war klar, dass es besser wird. Was passiert mit einer Gesellschaft, deren Institutionen auf ein Versprechen gebaut sind, das sie selbst nicht mehr glaubt?"
 date: 25.07.2026
-aktualisiert: 2026-07-25
+aktualisiert: 2026-12-31
 tags:
   - panorama
   - luc
@@ -77,6 +77,8 @@ Woran messen wir „besser"? Freiheit, Gleichheit, Wohlstand, Lebensstandard, Le
 
 Die Alltagsempirie dagegen ist banal und deshalb überzeugend — Herde, die man neu starten muss, Duschschläuche mit Premium-Funktion ([[Gabriel Yoran - Die Entkrempelung der Welt|Gabriel Yoran]]). Die Dinge werden schlechter, während die Kennzahl steigt. Beim Besitz läuft dasselbe eine Etage höher: [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus|Tilo Wesche]] sieht beim Kauf digitaler Güter keine Eigentumsübertragung mehr: Das Unternehmen behält Zugriffsrechte, man kann nicht weitergeben und verwerten, „das ist eigentlich Besitz, nicht Eigentum“.
 
+Auch ein guter Maßstab kann leer laufen, wenn man ihn zum Ziel macht. *„Wenn ein Maß zum Ziel wird, ist es kein gutes Maß mehr“*, schrieb die Anthropologin Marilyn Strathern ([Strathern 1997](https://archive.org/details/ImprovingRatingsAuditInTheBritishUniversitySystem), Aufsatz, unsere Übersetzung). Zwei Zahlen lesen wir so. Indien zählt Wasseranschlüsse auf dem Land; in Dörfern, die volle Versorgung gemeldet hatten, gaben bei der amtlichen Prüfung von 2024 nur 86,5 Prozent der Anschlüsse Wasser ([Pressebüro der Regierung](https://pib.gov.in/PressReleasePage.aspx?PRID=2220145)). Und zehn Prozent des Ozeans sind als geschützt gemeldet, voll oder stark geschützt sind 3,6 ([Marine Conservation Institute](https://marine-conservation.org/on-the-tide/mpatlas-2026/)). Mehr dazu in der [[GoodNews/Good News - Was von 2026 bleibt#Der Hahn ist da, das Wasser nicht|Nachbesprechung zum Good-News-Jahr 2026]].
+
 → [Lösungsansatz ↓](#den-maßstab-öffentlich-machen)
 
 ---
@@ -139,7 +141,7 @@ Der zweite ist **Verlustausgleich** über Vulnerabilität: Verluste sind ungleic
 
 ⚠️ **umstritten.** Alternative Kennzahlen liegen bereit: Happy Planet Index, Donut-Ökonomie, die Suffizienz-Frage nach dem *gut genug*. Göpel bringt Katherine Trebecks *The Economics of Arrival* ein: Wann ist eine Wirtschaft eigentlich gut versorgt? Ihr eigener Befund im Gespräch ist der schärfste Einwand gegen den Reflex, Geld mache eben glücklich: Was glücklich macht, ist der Zugang, den Geld garantiert — zu Bildung, Wohnraum, Gesundheit. Zugang ließe sich anders organisieren. Genau das war das Versprechen der sozialen Marktwirtschaft.
 
-Warum es dennoch nur ⚠️ bekommt: Kennzahlen ändern keine Praktiken. Suffizienz wird im Diskurs zuverlässig als „zurück in die Höhlen" konnotiert, und niemand hat bisher gezeigt, wie man eine Kreditwirtschaft auf ein Genug umstellt, deren Statik auf Wachstum ruht. An dieser Nahtstelle arbeitet [[Markus Gabriel — Ethischer Kapitalismus|Markus Gabriel]]; [[Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel]] fragen eine Stufe darunter, wohin das vorhandene Kapital fließt.
+Warum es dennoch nur ⚠️ bekommt: Kennzahlen ändern von sich aus keine Praktiken. Macht jemand harte Ziele daraus, können sie es: In England sanken so die Wartezeiten der Krankenhäuser, ohne dass eine Studie Schaden an anderer Stelle fand ([Propper u. a. 2010](https://doi.org/10.1016/j.jpubeco.2010.01.002), nur Abstract gelesen). Andere sahen im selben System Trickserei ([Bevan & Hood 2006](https://doi.org/10.1111/j.1467-9299.2006.00600.x), nur Abstract gelesen). Suffizienz wird im Diskurs zuverlässig als „zurück in die Höhlen" konnotiert, und niemand hat bisher gezeigt, wie man eine Kreditwirtschaft auf ein Genug umstellt, deren Statik auf Wachstum ruht. An dieser Nahtstelle arbeitet [[Markus Gabriel — Ethischer Kapitalismus|Markus Gabriel]]; [[Stremlau und Goepel — Investieren NEU DENKEN|Stremlau und Göpel]] fragen eine Stufe darunter, wohin das vorhandene Kapital fließt.
 
 ### Technik als Gestaltungsaufgabe behandeln
 
@@ -200,6 +202,7 @@ Auf der anderen Seite steht [[Rutger Bregman — Ist der Mensch wirklich gut|Rut
 | [[Adriaan van Wagensveld — Ksitigarbha die Wunden als Schatz]] | Denker | Offene Achse — die Wunde als Schatz statt als Störfall |
 | [[Geistesblitz/Jacob Beautemps — Made in Germany Awards 2026 Verleihung\|Made in Germany Awards 2026 — Die Verleihung]] | Geistesblitz | Gegenstimme von der Bühne — Fortschrittsoptimismus als Programm einer Gala mit Ministerin, und warum er das Aber braucht |
 | [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2\|Good News — Gute Nachrichten November 2026 Teil 2]] | GoodNews | Der Maßstab im Kleinen — der gewählte Anfangspunkt macht die Erfolgszahl, WHO-Urkunden als Bewahren, das sich als Nachricht erzählt |
+| [[GoodNews/Good News - Was von 2026 bleibt#Der Hahn ist da, das Wasser nicht\|Good News — Was von 2026 bleibt]] | GoodNews | Problem — wenn die Zahl zum Ziel wird: Wasserhähne ohne Wasser, Schutzgebiete ohne Schutz, und ein Fall, in dem das Zählen half |
 
 ---
 

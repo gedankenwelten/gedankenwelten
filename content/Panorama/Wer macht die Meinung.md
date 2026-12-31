@@ -368,6 +368,10 @@ Was das Bild, das Medien und Plattformen zeichnen, mit unserem Blick aufeinander
 
 Hier geht es darum, wer gehört wird, dort darum, was man sagen darf und wovor man schweigt.
 
+### → [[GoodNews/Good News - Was von 2026 bleibt#Zweimal erzählt|Good News — Was von 2026 bleibt]]
+
+Ein kleiner Fall zu der Probe „wer sich korrigiert“: Freddy Leppin nannte den Kosovo im November minenfrei. Im Jahresrückblick ist dort nur noch die wichtigste Räummission zu Ende gegangen, und dass es vorher anders hieß, sagt er im Video nicht.
+
 ---
 
 ## Weiterdenken

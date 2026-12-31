@@ -260,6 +260,10 @@ Für den Philosophen Tilo Wesche haben die Besetzer im Hambacher Forst stellvert
 
 Bregman hält den Menschen für das freundlichste Tier und weiß, dass Freundlichkeit auch mitlaufen kann, wo sie es nicht sollte. Ansteckung ist also nicht von sich aus gut. In Stuttgart ging sie von einem aus, der nicht mitlief, und das ist vielleicht der Unterschied. Der Schluss ist unserer, Bregman spricht nicht über Schwalbe.
 
+### → [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
+
+Sechs Tage früher erschienen, 58 Meldungen statt zehn. Wir haben am Jahresende nachgesehen, was davon noch stand.
+
 ---
 
 ## Weiterdenken

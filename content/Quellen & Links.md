@@ -218,6 +218,20 @@ tags:
 | **DenkerVita** | [[DenkerVita/Katja Hoyer]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Hoyer_Weimar_ROiMfNvUU9Y_Transkript.txt` (automatische englische Untertitel) |
 
+## Freddy Leppin — Your Yearly Dose of Good News (2026)
+
+| | |
+|---|---|
+| **Video** | [Your Yearly Dose of Good News (2026)](https://www.youtube.com/watch?v=3FpML7Lxbmc) (Good News, 21.12.2026, gut 33 Min., Englisch) |
+| **Quellenliste** | [Good News auf Notion](https://good-news.notion.site/Yearly-Dose-of-Good-News-2026-43d60ebea8a38136b81dc45631ff573e) |
+| **Kasachstan** | [Astana Times, 23.12.2026](https://astanatimes.com/2026/12/kazakhstan-reviews-tiger-reintroduction-plans-after-amur-leaves-nature-reserve/) |
+| **Hohe See** | [Vertragssammlung der UN](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXI-10&chapter=21&clang=_en) · [MPAtlas 2026](https://marine-conservation.org/on-the-tide/mpatlas-2026/) |
+| **Indien** | [Prüfbericht der Wasseranschlüsse 2024 (PDF)](https://jaljeevanmission.gov.in/sites/default/files/2025-12/FHTC_National%20Report%202024.pdf) · [Free Press Journal](https://www.freepressjournal.in/pune/nashik-taps-arrived-but-no-water-in-hirdi-rohile-malegaon-women-walk-2-km-to-fetch-water) |
+| **Strom** | [Ember, Monatsdaten (CSV)](https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv) |
+| **Wolf** | [Stellungnahme Felix Körner, Bundestag (PDF)](https://www.bundestag.de/resource/blob/1146270/02_Stellgn_Felix-Koerner.pdf) |
+| **Notiz** | [[GoodNews/Good News - Was von 2026 bleibt]] · [[DenkerVita/Freddy Leppin]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Leppin_YearlyDose2026_3FpML7Lxbmc_Transkript.txt` (automatische englische Untertitel) |
+
 ## Freddy Leppin — Your Monthly Dose of Good News, Dezember 2026 (Teil 1)
 
 | | |

@@ -46,13 +46,15 @@ Bezahlt wird das unter anderem mit Werbung, Mitgliedschaften und dem Buch. Die S
 
 ## Wie genau nimmt er es?
 
-Wir haben dreizehn seiner Videos aus dem Jahr 2026 nachgeprüft. In den Faktenchecks stehen 143 Urteile: 82-mal bestätigt, 56-mal vereinfacht oder nicht belegt, 5-mal falsch (Stand 30.12.2026). Das ist kein Zeugnis, eher ein Anhaltspunkt, denn unsere frühen Prüfungen waren gröber als die späten, und ein Fehler, der sich in der nächsten Ausgabe wiederholte, zählt zweimal. Drei Muster kehren wieder.
+Wir haben sechzehn seiner Videos aus dem Jahr 2026 nachgeprüft. In den Faktenchecks stehen 182 Urteile: 96-mal bestätigt, 80-mal vereinfacht, überholt oder nicht belegt, 6-mal falsch (Stand 31.12.2026). Das ist kein Zeugnis, eher ein Anhaltspunkt, denn unsere frühen Prüfungen waren gröber als die späten, und ein Fehler, der sich in der nächsten Ausgabe wiederholte, zählt zweimal. Vier Muster haben wir gefunden.
 
 **Die Fehler zeigen fast immer in dieselbe Richtung: Das Gute wird etwas größer.** Eine Prognose für eine Wildtierbrücke in Idaho wird zum Ergebnis ([[GoodNews/Good News - Gute Nachrichten August 2026 Teil 2#Faktencheck|August]]). Eine Ersparnis, die für gut ein Viertel der spanischen Haushaltskunden berechnet ist, wird auf alle hochgerechnet ([[GoodNews/Good News - Gute Nachrichten September 2026#Faktencheck|September]]) und in der [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2#Faktencheck|Ausgabe danach]] wiederholt. Selten kippt dadurch eine ganze Geschichte, der Kern hält meist.
 
 **Was fehlt, steht oft in seinen eigenen Quellen.** Wer die Listen öffnet, findet die Einschränkung häufig dort. Das spricht für die Offenheit des Kanals und zeigt, was beim Kürzen verloren geht.
 
 **Manche Zahl kommt von dem, der gelobt wird.** Die Weltbank berichtet über ihr Projekt, der Sponsor über die Wirkung der Spenden an ihn ([[GoodNews/Good News - Gute Nachrichten November 2026#Faktencheck|November]]). Und in der Ausgabe, in der Leppin um Spenden für den WWF bat, war der Verband zugleich Quelle für zwei Meldungen; die Spendenaktion selbst ist offen als persönliches Projekt erkennbar.
+
+**Im zweiten Anlauf wird er genauer, sagt es aber nicht.** Im November nannte er den Kosovo minenfrei, in der Jahresausgabe ist dort die wichtigste Räummission zu Ende gegangen. Keine der Meldungen, die wir in den Monatsausgaben als falsch markiert hatten, kommt im Jahresrückblick wieder vor. Einen Hinweis darauf gibt es im Video nicht, und warum sie fehlen, wissen wir nicht ([[GoodNews/Good News - Was von 2026 bleibt#Zweimal erzählt|Jahresausgabe]]).
 
 Er setzt aber auch selbst Grenzen. „Now, it's not a perfect picture“, sagt er zur sinkenden Mordrate in den USA, und beim Krieg: Hier könne er nicht sagen, dass es besser werde, jedenfalls nicht im Moment ([▶ 14:20](https://www.youtube.com/watch?v=v2NVu_Na6Nc&t=860)).
 
@@ -80,7 +82,7 @@ Auch eine Auswahl des Guten braucht einen Maßstab. In der [Jahresausgabe 2026](
 | Video | Datum | Worum es geht |
 |---|---|---|
 | [If you think the world is ending, watch this](https://www.youtube.com/watch?v=v2NVu_Na6Nc) | 23.11.2026, 30 Min. | Sein Grundsatzvideo: warum sich alles wie Untergang anfühlt, sieben Sorgen und die Zahlen dazu. → [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Note]] |
-| [Your Yearly Dose of Good News (2026)](https://www.youtube.com/watch?v=3FpML7Lxbmc) | 21.12.2026, 34 Min. | 58 Meldungen eines Jahres, dazu der Rückblick auf den eigenen Kanal. |
+| [Your Yearly Dose of Good News (2026)](https://www.youtube.com/watch?v=3FpML7Lxbmc) | 21.12.2026, 34 Min. | 58 Meldungen eines Jahres, dazu der Rückblick auf den eigenen Kanal. → [[GoodNews/Good News - Was von 2026 bleibt|Note]] |
 | [Your Monthly Dose of Good News · September](https://www.youtube.com/watch?v=K_ToMu4_p98) | 13.09.2026, 21 Min. | Die meistgesehene Ausgabe: Große Grüne Mauer, Mangroven, HPV-Impfung. → [[GoodNews/Good News - Gute Nachrichten September 2026|Note]] |
 | [This Good News Story Is a Little Different](https://www.youtube.com/watch?v=LvFpbDPFDCI) | 29.11.2026, 19 Min. | Der Mensch hinter dem Kanal: Marathontraining zwischen Bali, Sri Lanka und Berlin. |
 | [MegaBuilds](https://www.youtube.com/@MegaBuildsYT) | seit 2020 | Der ältere, größere Kanal über Bauprojekte. |
@@ -104,6 +106,7 @@ Die Brücken schlagen wir. Dass Leppin sich auf jemanden aus dieser Liste beruft
 ## Gedankenwelten-Notes
 
 - [[GoodNews/Good News - Wenn du glaubst die Welt geht unter|Wenn du glaubst, die Welt geht unter]] — das Grundsatzvideo, mit Nachbesprechung: Hilft die andere Hälfte, halten die Leitplanken der Demokratie, sind wir so gespalten, wie wir glauben?
+- [[GoodNews/Good News - Was von 2026 bleibt|Was von 2026 bleibt]] — die Jahresausgabe, zehn Tage später nachgerechnet, mit Nachbesprechung: wenn eine Zahl zum Ziel wird, und wer mit dem Tiger lebt
 - **Die Monatsausgaben 2026:** [[GoodNews/Good News - Positive Nachrichten März 2026|März]] · April [[GoodNews/Good News - Gute Nachrichten April 2026|1]] und [[GoodNews/Good News - Gute Nachrichten April 2026 Teil 2|2]] · Mai [[GoodNews/Good News - Gute Nachrichten Mai 2026|1]] und [[GoodNews/Good News - Gute Nachrichten Mai 2026 Teil 2|2]] · [[GoodNews/Good News - Gute Nachrichten Juni 2026|Juni]] · August [[GoodNews/Good News - Gute Nachrichten August 2026|1]] und [[GoodNews/Good News - Gute Nachrichten August 2026 Teil 2|2]] · September [[GoodNews/Good News - Gute Nachrichten September 2026|1]] und [[GoodNews/Good News - Gute Nachrichten September 2026 Teil 2|2]] · November [[GoodNews/Good News - Gute Nachrichten November 2026|1]] und [[GoodNews/Good News - Gute Nachrichten November 2026 Teil 2|2]] · Dezember [[GoodNews/Good News - Gute Nachrichten Dezember 2026|1]] und [[GoodNews/Good News - Gute Nachrichten Dezember 2026 Teil 2|2]]
 - Als Stimme in den Panoramen [[Panorama/Wer macht die Meinung|Wer macht die Meinung?]] und [[Panorama/Wie kann Demokratie funktionieren|Wie kann Demokratie funktionieren?]]
 

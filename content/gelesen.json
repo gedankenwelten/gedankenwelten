@@ -204,11 +204,6 @@
    "aufrufe": 6
   },
   {
-   "pfad": "/DenkerVita/Martin-Sorg",
-   "leser": 6,
-   "aufrufe": 6
-  },
-  {
    "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
    "leser": 6,
    "aufrufe": 6
@@ -245,6 +240,11 @@
   },
   {
    "pfad": "/DenkerVita/Andreas-Schmitz",
+   "leser": 5,
+   "aufrufe": 5
+  },
+  {
+   "pfad": "/DenkerVita/Martin-Sorg",
    "leser": 5,
    "aufrufe": 5
   },
@@ -814,11 +814,6 @@
      "aufrufe": 6
     },
     {
-     "pfad": "/DenkerVita/Martin-Sorg",
-     "leser": 6,
-     "aufrufe": 6
-    },
-    {
      "pfad": "/Kultur/Hans-Maggi-Aufbruch-und-Alpen",
      "leser": 6,
      "aufrufe": 6
@@ -855,6 +850,11 @@
     },
     {
      "pfad": "/DenkerVita/Andreas-Schmitz",
+     "leser": 5,
+     "aufrufe": 5
+    },
+    {
+     "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 5,
      "aufrufe": 5
     },
@@ -1724,11 +1724,6 @@
      "aufrufe": 4
     },
     {
-     "pfad": "/DenkerVita/Martin-Sorg",
-     "leser": 4,
-     "aufrufe": 4
-    },
-    {
      "pfad": "/Geistesblitz/Albert-Moukheiber-Mein-Hirn-und-ich",
      "leser": 4,
      "aufrufe": 4
@@ -1780,6 +1775,11 @@
     },
     {
      "pfad": "/DenkerVita/Joerg-Baberowski",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
+     "pfad": "/DenkerVita/Martin-Sorg",
      "leser": 3,
      "aufrufe": 3
     },

@@ -208,3 +208,7 @@ Schwesterformat in der „Gute Nachrichten"-Tradition: Die Juni-Ausgabe von Good
 ### → [[Good News - Gute Nachrichten August 2026]]
 
 Die August-Ausgabe schreibt den Faden fort: US-Solarboom trotz Förder-Aus und neue Klimaszenarien, in denen das fossile Worst-Case unrealistisch geworden ist — der globale Zwischenstand zu den Lösungen, die diese Doku im Konkreten zeigt.
+
+### → [[GoodNews/Good News - Was von 2026 bleibt#Der Kater sitzt im Gehege|Good News — Was von 2026 bleibt]]
+
+Kasachstan fängt an, wo Indien schon weiter ist. Im Juli 2026 kam dort eine Tigerin frei, im Oktober ein Kater; er lief aus dem Reservat und sitzt wieder im Gehege. Auch dort sorgen sich die Dörfer, dort um ihr Vieh.
