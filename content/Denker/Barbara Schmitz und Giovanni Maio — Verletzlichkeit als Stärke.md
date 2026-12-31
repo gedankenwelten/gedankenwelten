@@ -208,6 +208,10 @@ Ein Sozialarbeiter in einem spanischen Dorf will die Alten so betreuen, wie sie 
 
 Die japanische Soziologin Chizuko Ueno teilt den Ausgangspunkt, jeder Starke werde einmal schwach, und fragt nach der Macht der Sorgenden: Sorge ist für sie eine Übung darin, diese Macht zu zügeln (unsere Verbindung).
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen#Akzeptierte Verletzlichkeit|Martin Hartmann — Alle wollen Vertrauen]]
+
+Für den Philosophen Martin Hartmann ist Vertrauen „akzeptierte Verletzlichkeit“. Mit Maios Unterscheidung wird klarer, was da akzeptiert werden soll: die Offenheit, nicht die Wunde.
+
 ---
 
 ## Weiterführende Quellen

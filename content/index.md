@@ -76,6 +76,10 @@ Die Gedankenwelten (luc)
 >
 > Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet.
 
+> **31.12.** — [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen|Martin Hartmann — Alle wollen Vertrauen, niemand will vertrauen]]
+>
+> Wir wollen, dass man uns vertraut, und bauen doch überall Kontrollen ein. Der Philosoph Martin Hartmann fragt, wohin das Vertrauen wandert, wenn es uns zu verletzlich macht.
+
 > **31.12.** — [[Geistesblitz/Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]
 >
 > Allmenden tragen sich nicht von selbst: Alle profitieren, wenige tragen die Infrastruktur. Warum das offene Netz keine bessere Technik braucht, sondern zivilgesellschaftliche Power — und Schönheit.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Ein Wochenende, und das alte Geld war wertlos. Sieben Jahre später wollte Fidel Castro das Geld ganz loswerden. Gabriel Vignoli erzählt, was in Kuba geschah, als Arbeit und Lohn sich trennen sollten.
 
-> **30.12.** — [[Geistesblitz/Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache|Benjamin Nathans — Auf den Erfolg unserer hoffnungslosen Sache]]
->
-> Acht Menschen setzten sich 1968 auf den Roten Platz und wussten, dass es nichts ändern würde. Warum tut man das? Weil in einem Land, das jedes Schweigen als Ja zählt, auch Schweigen lügt.
-
-> → *29 weitere in* [[Geistesblitz]]
+> → *30 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

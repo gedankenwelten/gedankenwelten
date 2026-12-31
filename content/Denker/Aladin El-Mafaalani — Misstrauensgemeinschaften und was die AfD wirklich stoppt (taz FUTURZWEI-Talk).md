@@ -653,6 +653,10 @@ El-Mafaalani erklärt mit dem Team, warum Anhänger auch bei schlechter Leistung
 
 Lesch zitiert denselben Satz Luhmanns und bleibt bei der hellen Hälfte: Vertrauen reduziert Komplexität, nur fehle uns die Zeit, die Dinge zu durchdringen. Dass Misstrauen dieselbe Entlastung bietet, sagt nur El-Mafaalani.
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen#Akzeptierte Verletzlichkeit|Martin Hartmann — Alle wollen Vertrauen]]
+
+Der Philosoph Martin Hartmann landet beim selben Satz: Vertrauen macht verletzlich. Er sieht im Misstrauen oft ein verschobenes Vertrauen und rät, zu fragen, wem Menschen vertrauen, statt ob.
+
 ---
 
 ## Weiterdenken

@@ -110,6 +110,10 @@ Die Opfer-Frage dieses Gedankens, drei Monate später weitergedacht: Wer genauso
 
 Wie bewusstes Vertrauen aussieht, wenn der Fremde eine Maschine ist: Helmut Leitner ließ sein Wiki 25 Jahre offen, schloss es nach dem Schwarm ab und schrieb dem nächsten Agenten trotzdem „Come back, you are welcome!“.
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen|Martin Hartmann — Alle wollen Vertrauen]]
+
+Der Philosoph Martin Hartmann nennt Vertrauen „akzeptierte Verletzlichkeit“. Entscheiden könne man sich dazu nicht, steht auf einer seiner Folien, man brauche Gründe. Der bewusste Vorschuss widerspricht ihm da.
+
 ---
 
 ## Weiterdenken

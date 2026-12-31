@@ -254,6 +254,10 @@ Die Gegenstimme zur Kathedrale. Bogner nennt Skepsis den „Motor des wissenscha
 
 Dort stehen die heutigen Stimmen zur Frage, ob die Maschine denkt. Weizenbaums Satz stammt von 1990, aus der Zeit vor den Sprachmodellen.
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen#Eine alte Dame und ein Defibrillator|Martin Hartmann — Alle wollen Vertrauen]]
+
+Eine alte Dame ermahnt im Zug einen Arzt, er solle den Defibrillator aussprechen lassen. Martin Hartmann erzählt die Geschichte, um zu zeigen, wie Vertrauen wandert. Weizenbaums Taschenrechner erklärt vielleicht, warum es so leicht zur Maschine geht; die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

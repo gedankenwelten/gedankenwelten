@@ -225,6 +225,9 @@ tags: [meta]
 ## Saskia Esken
 **Status:** ✓ Vollanalyse — [[DenkerVita/Saskia Esken]]
 
+## Martin Hartmann
+**Status:** ✓ Vollanalyse — [[DenkerVita/Martin Hartmann]]
+
 ## Alexander Bogner
 **Status:** ✓ Vollanalyse — [[DenkerVita/Alexander Bogner]]
 

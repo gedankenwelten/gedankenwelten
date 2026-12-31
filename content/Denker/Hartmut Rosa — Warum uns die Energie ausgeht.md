@@ -324,6 +324,10 @@ Das Herbstgedicht, an das Rosa denkt, hat einen, der das Fallen hält. Später s
 
 1973 erzählt Fromm, wie ihn die Analysestunden erschöpften, solange er tat, was die Lehre vorsah, und wie die Müdigkeit verschwand, als er auf den Menschen vor sich achtete. Rosas Vollziehen, so unsere Lesart, an einem einzelnen Arbeitstag beobachtet.
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen#Akzeptierte Verletzlichkeit|Martin Hartmann — Alle wollen Vertrauen]]
+
+Wem vertraut wird, der gewinnt einen Ermessensspielraum, sagt der Philosoph Martin Hartmann, und das ist Freiheit. Rosas Spielraum aus der Sicht dessen, der ihn gibt.
+
 ---
 
 ## Weiterdenken

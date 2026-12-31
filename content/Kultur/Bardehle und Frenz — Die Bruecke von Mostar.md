@@ -210,6 +210,10 @@ Das Experiment von Mostar maß Zusammenarbeit, keine Vorurteile. Dort steht die 
 
 Dreißig Jahre nach dem Krieg fahren zwei auf Rädern durch die Herzegowina, auch durch Stolac, und im Video fällt kein Wort darüber, was dort geschah. Hans fragt sich, was Grenzen ausmachen. Man sieht einer Gegend das Wichtigste oft nicht an.
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen#Vertrauen zieht eine Grenze|Martin Hartmann — Alle wollen Vertrauen]]
+
+Vertrauen kann auch trennen, sagt der Philosoph Martin Hartmann: Wer nur den eigenen Leuten traut, schafft ein Drinnen und ein Draußen.
+
 ---
 
 ## Weiterdenken

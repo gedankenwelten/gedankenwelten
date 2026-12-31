@@ -1123,6 +1123,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Sabine am Orde|Sabine am Orde]]** — Politikwissenschaftlerin, innenpolitische Korrespondentin der taz für CDU, Kanzleramt und AfD; warnt, dass den Platz einer zerfallenden CDU die AfD einnimmt
 
+**[[DenkerVita/Martin Hartmann|Martin Hartmann]]** — Philosoph, Professor für Praktische Philosophie und seit 2024 Rektor der Universität Luzern; versteht Vertrauen als „akzeptierte Verletzlichkeit“, das oft nicht verschwindet, sondern wandert, und das auch spalten kann.
+
 **[[DenkerVita/Martin Oetting|Martin Oetting]]** — Filmemacher & politischer Essayist, früher Werbung; Wachstumskritik, ökonomische Sackgasse als Nährboden des Faschismus, System Delta
 
 **[[DenkerVita/Ronald Ofteringer|Ronald Ofteringer]]** — Islamwissenschaftler (* 1960), von 2000 bis 2023 beim Internationalen Komitee vom Roten Kreuz (Kairo, Bamako, Sahel); zieht Bilanz aus 25 Jahren Krieg gegen den Terror und will auch mit dschihadistischen Gruppen verhandeln

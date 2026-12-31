@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Martin Hartmann — Alle wollen Vertrauen
+
+| | |
+|---|---|
+| **Vortrag** | [Alle wollen Vertrauen – Niemand will vertrauen](https://www.youtube.com/watch?v=HtzEmk2xJTo) (Universität Luzern, 22.06.2022, 90 Min.) |
+| **Dazu** | [Gutzeit 2020, Der freundliche Halbautomat](https://www.ibme.uzh.ch/dam/jcr:ebd3f9ce-c48a-424b-910a-8cce2a82eb24/saez_2020_19079%20-%20Gutzeit.pdf) · [Interview cogito 2020](https://www.unilu.ch/magazin/artikel/wenn-vertrauen-unser-vertrauen-verliert-10322/) · [Keynote 2026](https://www.youtube.com/watch?v=5uy_5HT60iY) |
+| **Forschung** | [Valgarðsson u. a. 2025](https://doi.org/10.1017/s0007123424000498) · [Cologna u. a. 2025](https://doi.org/10.1038/s41562-024-02090-5) · [Kelly 2025](https://doi.org/10.1002/jhbs.70043) · [Attwell & Freeman 2015](https://doi.org/10.1016/j.vaccine.2015.09.092) |
+| **Notiz** | [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen]] |
+| **Vita** | [[DenkerVita/Martin Hartmann]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Hartmann_Vertrauen_Luzern_HtzEmk2xJTo_Transkript.txt` |
+
 ## Die Brücke von Mostar
 
 | | |

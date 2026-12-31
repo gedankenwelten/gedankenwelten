@@ -333,6 +333,10 @@ Bogners Bericht empfiehlt, zu begründen statt zu verkünden. Nassehi beschreibt
 
 Für Bogner hält die organisierte Skepsis die Wissenschaft beweglich. Weizenbaum, selbst Professor am MIT, sah in seinem Fach 1990 eher eine Kirche mit Glaubenssätzen. Der Vergleich ist unserer.
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen#„I immunise“ Erst Vertrauen, dann Wissen|Martin Hartmann — Alle wollen Vertrauen]]
+
+Martin Hartmann fragt, wie die Wissenschaft Menschen erreicht, die ihr nicht glauben, und antwortet: erst Vertrauen, dann Wissen. In einem Vortrag von 2026 nennt er Bogner und bezweifelt, dass sich Wissenschaft und Politik so klar trennen lassen.
+
 ---
 
 ## Weiterdenken

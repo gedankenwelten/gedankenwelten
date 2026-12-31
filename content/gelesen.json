@@ -5,23 +5,23 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 425,
-   "aufrufe": 478
+   "leser": 426,
+   "aufrufe": 479
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 230,
-   "aufrufe": 247
+   "leser": 229,
+   "aufrufe": 246
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-   "leser": 212,
-   "aufrufe": 255
+   "leser": 211,
+   "aufrufe": 254
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
-   "leser": 87,
-   "aufrufe": 91
+   "leser": 88,
+   "aufrufe": 92
   },
   {
    "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -30,8 +30,8 @@
   },
   {
    "pfad": "/DenkerVita/Der-Dara",
-   "leser": 57,
-   "aufrufe": 65
+   "leser": 56,
+   "aufrufe": 64
   },
   {
    "pfad": "/DenkerVita/Mark-Reicher",
@@ -55,8 +55,8 @@
   },
   {
    "pfad": "/DenkerVita/Albert-Moukheiber",
-   "leser": 29,
-   "aufrufe": 34
+   "leser": 30,
+   "aufrufe": 35
   },
   {
    "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -119,11 +119,6 @@
    "aufrufe": 11
   },
   {
-   "pfad": "/DenkerVita/Giulia-Enders",
-   "leser": 10,
-   "aufrufe": 12
-  },
-  {
    "pfad": "/DenkerVita/Martin-Oetting",
    "leser": 10,
    "aufrufe": 11
@@ -142,6 +137,11 @@
    "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
    "leser": 9,
    "aufrufe": 13
+  },
+  {
+   "pfad": "/DenkerVita/Giulia-Enders",
+   "leser": 9,
+   "aufrufe": 11
   },
   {
    "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
@@ -310,8 +310,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 214,
-     "aufrufe": 241
+     "leser": 215,
+     "aufrufe": 242
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
@@ -321,17 +321,17 @@
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
      "leser": 33,
-     "aufrufe": 39
+     "aufrufe": 38
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 32,
-     "aufrufe": 33
+     "leser": 33,
+     "aufrufe": 34
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 25,
-     "aufrufe": 30
+     "leser": 26,
+     "aufrufe": 31
     },
     {
      "pfad": "/DenkerVita/Kalayo",
@@ -615,23 +615,23 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 425,
-     "aufrufe": 478
+     "leser": 426,
+     "aufrufe": 479
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 230,
-     "aufrufe": 247
+     "leser": 229,
+     "aufrufe": 246
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 212,
-     "aufrufe": 255
+     "leser": 211,
+     "aufrufe": 254
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 87,
-     "aufrufe": 91
+     "leser": 88,
+     "aufrufe": 92
     },
     {
      "pfad": "/Denker/Carlo-Cipolla-Die-fünf-Gesetze-der-Dummheit",
@@ -640,8 +640,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 57,
-     "aufrufe": 65
+     "leser": 56,
+     "aufrufe": 64
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -665,8 +665,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 29,
-     "aufrufe": 34
+     "leser": 30,
+     "aufrufe": 35
     },
     {
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
@@ -729,11 +729,6 @@
      "aufrufe": 11
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 10,
-     "aufrufe": 12
-    },
-    {
      "pfad": "/DenkerVita/Martin-Oetting",
      "leser": 10,
      "aufrufe": 11
@@ -752,6 +747,11 @@
      "pfad": "/Geistesblitz/Christian-Bauckhage-Schon-wieder-Dekaden-vergangen",
      "leser": 9,
      "aufrufe": 13
+    },
+    {
+     "pfad": "/DenkerVita/Giulia-Enders",
+     "leser": 9,
+     "aufrufe": 11
     },
     {
      "pfad": "/Zeitgeist/Dietmar-Dath-und-Wolfgang-M.-Schmitt-Verschwendung-als-Moeglichkeit",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 558,
-     "aufrufe": 623
+     "leser": 559,
+     "aufrufe": 624
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -965,8 +965,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 114,
-     "aufrufe": 120
+     "leser": 115,
+     "aufrufe": 121
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1019,14 +1019,14 @@
      "aufrufe": 37
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 31,
+     "aufrufe": 36
+    },
+    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 31,
      "aufrufe": 34
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 30,
-     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Carlo-Cipolla",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 558,
-     "aufrufe": 623
+     "leser": 559,
+     "aufrufe": 624
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1270,8 +1270,8 @@
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
-     "leser": 114,
-     "aufrufe": 120
+     "leser": 115,
+     "aufrufe": 121
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
@@ -1324,14 +1324,14 @@
      "aufrufe": 37
     },
     {
+     "pfad": "/DenkerVita/Albert-Moukheiber",
+     "leser": 31,
+     "aufrufe": 36
+    },
+    {
      "pfad": "/DenkerVita/Byung-Chul-Han",
      "leser": 31,
      "aufrufe": 34
-    },
-    {
-     "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 30,
-     "aufrufe": 35
     },
     {
      "pfad": "/DenkerVita/Carlo-Cipolla",
@@ -1535,13 +1535,13 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 192,
-     "aufrufe": 192
+     "leser": 191,
+     "aufrufe": 191
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
-     "leser": 168,
-     "aufrufe": 168
+     "leser": 167,
+     "aufrufe": 167
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1550,8 +1550,8 @@
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 45,
-     "aufrufe": 45
+     "leser": 44,
+     "aufrufe": 44
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -1590,8 +1590,8 @@
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",
-     "leser": 17,
-     "aufrufe": 17
+     "leser": 18,
+     "aufrufe": 18
     },
     {
      "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",

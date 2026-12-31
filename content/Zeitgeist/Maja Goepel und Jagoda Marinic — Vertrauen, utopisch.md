@@ -518,6 +518,10 @@ Zwei Jahre später erzählt Friedman in Würzburg dieselbe Geschichte vom Pinsel
 
 Heinz Bude erzählt, wie man in der Pandemie Sicherheit herstellte. Auch Armin Nassehi saß damals in Beratungsrunden, und er erklärt, warum Entscheider mehr Gewissheit zeigen, als sie haben. Nebeneinandergestellt haben wir die beiden.
 
+### → [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen#Verletzlich sein müssen|Martin Hartmann — Alle wollen Vertrauen]]
+
+Heinz Bude nennt Vertrauen hier eine Entscheidung. Auf einer Folie des Philosophen Martin Hartmann steht das Gegenteil: Man könne sich dazu nicht entscheiden, man brauche Gründe.
+
 ---
 
 ## Weiterdenken
