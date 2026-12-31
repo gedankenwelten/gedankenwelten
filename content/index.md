@@ -52,6 +52,10 @@ Die Gedankenwelten (luc)
 >
 > Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet.
 
+> **31.12.** — [[Geistesblitz/Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]
+>
+> Allmenden tragen sich nicht von selbst: Alle profitieren, wenige tragen die Infrastruktur. Warum das offene Netz keine bessere Technik braucht, sondern zivilgesellschaftliche Power — und Schönheit.
+
 > **30.12.** — [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen|Gerd Gigerenzer — Bauchentscheidungen]]
 >
 > Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Acht Menschen setzten sich 1968 auf den Roten Platz und wussten, dass es nichts ändern würde. Warum tut man das? Weil in einem Land, das jedes Schweigen als Ja zählt, auch Schweigen lügt.
 
-> **30.12.** — [[Geistesblitz/Armin Nassehi — Entscheiden unter Unsicherheit|Armin Nassehi — Entscheiden unter Unsicherheit]]
->
-> Wer den Weg kennt, muss nicht entscheiden. Der Soziologe Armin Nassehi zeigt, wie eine Gesellschaft handelt, obwohl niemand weiß, was kommt, und warum sie das meist nicht merkt.
-
-> → *28 weitere in* [[Geistesblitz]]
+> → *29 weitere in* [[Geistesblitz]]
 
 ### Panorama
 

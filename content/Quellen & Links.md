@@ -3847,7 +3847,8 @@ tags:
 | **Vortrag C (#fediday2025)** | [Recht haben reicht nicht — Überlegungen zur Zukunft des Fediverse](https://tube.sekretaerbaer.net/videos/watch/cf4d3a56-da68-4978-a925-c6326a4c25c4) (PeerTube, CC BY-SA 4.0) |
 | **Notiz** | [[Geistesblitz/Fediverse - Die digitale Allmende]] |
 | **DenkerVitas** | [[DenkerVita/Marco Waehner]] · [[DenkerVita/Ralf Stockmann]] |
-| **Transkripte** | `Gedankenwelten/Transkripte/39C3_Dezentrale_Netzwerke_Transkript.txt` · `…/Waehner_Mastodon_Souveraenitaet_Transkript.txt` · `…/Stockmann_Zukunft_Fediverse_Transkript.txt` |
+| **Transkripte** | `Gedankenwelten/Transkripte/39C3_Dezentrale_Netzwerke_Transkript.txt` · `…/Waehner_Mastodon_Souveraenitaet_Transkript.txt` · `…/Stockmann_Zukunft_Fediverse_Transkript.txt` · `…/Stockmann_Fediday2024.vtt` · `…/Stockmann_Fediday2026_Ponyhof.vtt` · `…/Stockmann_PlusEins_Pressekonferenz.vtt` · `…/Stockmann_Barthel_NPA162.vtt` |
+| **Zur Überarbeitung (31.12.2026)** | [Fediday 2024](https://media.fsfe.org/w/m3Cs4a8z9jTySducXKrUkD) · [Fediday 2026](https://fair.tube/w/wQ39EtLE5byALEZ158ZQzT) · [Pressekonferenz +1](https://fair.tube/w/2tfwBo5recxHHppHYbSb1m) · [Netzpolitischer Abend 162](https://fair.tube/w/oMv46aiKKFBm1jYAmpM2i9) · [pluseins.social](https://pluseins.social/de) · [Mastodon 5.0](https://blog.joinmastodon.org/2026/12/mastodon-5.0/) · [heise zum KIDS Act](https://www.heise.de/hintergrund/Altersverifikation-im-Fediverse-Wie-der-KIDS-Act-Mastodon-herausfordert-11474098.html) |
 
 ## Martin Andree — Monopole zerstören unsere Demokratie
 

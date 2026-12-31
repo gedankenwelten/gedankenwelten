@@ -1383,7 +1383,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Steffen Mau|Steffen Mau]]** — Makrosoziologe, Professor HU Berlin, seit 2025 Direktor MPI Göttingen; Triggerpunkte statt Spaltung, Polarisierungsunternehmer, Sortiermaschinen
 
-**[[DenkerVita/Ralf Stockmann|Ralf Stockmann]]** — Bibliothekar und Digital-Stratege (ZLB / Staatsbibliothek Berlin); profilierte Fediverse-Stimme, Mastodon-UX-Reformer; Schöpfer von Ultraschall, Mastowall, Sendegate; „+1"-Prinzip (öffentliches Geld → Fediverse-Pflicht)
+**[[DenkerVita/Ralf Stockmann|Ralf Stockmann]]** — Direktor für Digitale Entwicklung an der Zentral- und Landesbibliothek Berlin; Ultraschall, Mastowall, FediWings; Mitgründer von Sendegate; „+1": Wer öffentliches Geld bekommt, bespielt auch ein freies Netz
 
 **[[DenkerVita/Sergey Lagodinsky|Sergey Lagodinsky]]** — Jurist, Europaabgeordneter (Grüne), stellv. Vorsitzender der Fraktion Grüne/EFA; 1993 als Kontingentflüchtling aus Moskau gekommen; Multipolarität als Herrschernarrativ, „hirngeleitete“ statt wertegeleitete Außenpolitik, KI-Rüstungskontrolle
 
