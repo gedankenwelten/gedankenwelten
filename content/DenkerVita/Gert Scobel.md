@@ -114,6 +114,7 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 - [[Edgar Morin — Das komplexe Denken]] — Scobel führt öffentlich vor, was Morin als komplexes Denken entwirft: Interdisziplinarität als Beruf, und ein Buch, das *Complexify your life* heißt.
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — langjähriger Gesprächspartner, beide arbeiten am METIS-Portal der ETH; Hampes *Wozu?* trägt Scobels Essay über die gefährlichste Frage, Hampes Loopingeffekt widerspricht Scobels Gefühl, die Maschine denke.
 - [[DenkerVita/Zhuangzi|Zhuangzi]] — der Daoist, zu dem Scobel mehrfach zurückkehrt, zuletzt mit dem Koch, dem Schweigen und dem verlorenen Ich.
+- [[DenkerVita/Leo XIV|Leo XIV.]] — der Papst, dessen KI-Enzyklika Scobel solide findet und in fast allem schon bekannt; ihm fehlt darin eine eigene Theologie der KI.
 - [[DenkerVita/Matthieu Ricard|Matthieu Ricard]] — Mitautor der Gamma-Studie von 2004, mit der Scobels zweite Welle der Meditationsforschung beginnt.
 
 ---

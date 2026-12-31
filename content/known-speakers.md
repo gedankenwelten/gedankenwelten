@@ -879,6 +879,9 @@ Humboldt aktualisiert diesen Index automatisch nach jeder Tiefenanalyse.
 ## Konstantin Flemig
 **Status:** ✓ Vollanalyse → [[DenkerVita/Konstantin Flemig]]
 
+## Leo XIV.
+**Status:** ✓ Vollanalyse → [[DenkerVita/Leo XIV]]
+
 ## Leon Black
 **Status:** ✓ Vollanalyse → [[DenkerVita/Leon Black]]
 

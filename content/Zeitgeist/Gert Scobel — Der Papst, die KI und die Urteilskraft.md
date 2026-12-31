@@ -60,9 +60,9 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Gert Scobel, 
 Quelle: [Der Papst gegen die KI: Warum „Magnifica Humanitas“ die Tech-Welt nervös macht](https://www.youtube.com/watch?v=4XEzyIJ_6E8) (scobel, YouTube, 09.07.2026, 23 Min.) · Zweitquellen: [Enzyklika *Magnifica humanitas*](https://www.vatican.va/content/leo-xiv/de/encyclicals/documents/20260515-magnifica-humanitas.html) (15.05.2026) und die Friedensbotschaft oben
 
 > [!info] Wer spricht?
-> **Gert Scobel** (*1959, Aachen*) — Philosoph, Journalist und Moderator. Er studierte katholische Theologie und Philosophie an der Jesuiten-Hochschule St. Georgen in Frankfurt und in Berkeley, moderierte die 3sat-*Kulturzeit* und seit 2008 die Sendung *scobel*. Seit 2025 führt er sie als eigenen YouTube-Kanal weiter. Er kennt die Kirche also von innen und bleibt ihr gegenüber kritisch.
+> **Gert Scobel** (*1959, Aachen*) — Philosoph, Journalist und Moderator. Er studierte katholische Theologie und Philosophie an der Jesuiten-Hochschule St. Georgen in Frankfurt und in Berkeley, moderierte die 3sat-*Kulturzeit* und seit 2008 die Sendung *scobel*. Seit 2025 führt er sie als eigenen YouTube-Kanal weiter. Er kennt die Kirche also von innen und bleibt ihr gegenüber kritisch. → [[DenkerVita/Gert Scobel|DenkerVita]]
 >
-> → [[DenkerVita/Gert Scobel|DenkerVita]]
+> **Leo XIV.** (*1955, Chicago*), um dessen Text es geht, ist seit Mai 2025 Papst, der erste aus den USA. Er studierte Mathematik, lebte rund zwanzig Jahre in Peru und begründete schon seinen Namen mit der künstlichen Intelligenz. → [[DenkerVita/Leo XIV|DenkerVita]]
 
 ---
 
@@ -182,7 +182,7 @@ Am genauesten ist die Botschaft, wo sie den Wettlauf beschreibt. Unter dem Druck
 
 **Genf vertagt sich.** Die Überprüfungskonferenz der UN-Waffenkonvention endete am 21. November 2026. Die Vertragsstaaten gaben ihrer Expertengruppe zwei Jahre, um ein Instrument zu autonomen Waffen „auszuarbeiten“. Das Wort „verhandeln“ fehlt, und ob das Ergebnis verbindlich wird, ist offen ([JLCW](https://www.jlcw.org/articles/ccw-review-conference-autonomous-weapons-mandate-elaborate-instrument)). Das Rote Kreuz bedauerte das. Wenige Wochen zuvor hatten im Ersten Ausschuss der UN-Generalversammlung 163 Staaten für eine Resolution zu diesen Waffen gestimmt; dagegen waren Belarus, Nordkorea, Israel, Russland und die USA.
 
-**Hinter den Kulissen.** Ende September berichtete die *New York Times*, Anthropic habe rund ein Jahr lang Geistliche und Gelehrte zu vertraulichen Gesprächen über die Frage eingeladen, ob Claude Bewusstsein haben könnte. Olah habe vor der Vorstellung versucht, den Vatikan zu einer weicheren Formulierung in dieser Sache zu bewegen, und überlegt, abzusagen. Der Text blieb, wie er war. Der Zeitung sagte Olah danach: „I’m genuinely uncertain“, er sei wirklich unsicher. Wir kennen den Bericht nur aus der Zusammenfassung von [Political.org](https://political.org/2026/10/04/anthropics-secret-courtship-of-religious-leaders-over-ai-consciousness-sparks-backlash-after-clash-with-pope-leo-xiv/).
+**Hinter den Kulissen.** Ende September berichtete die *New York Times* („Religious Scholars Met With Anthropic. What They Heard Stunned Them“), Anthropic habe rund ein Jahr lang Geistliche und Gelehrte zu vertraulichen Gesprächen über die Frage eingeladen, ob Claude Bewusstsein haben könnte. Olah habe vor der Vorstellung versucht, den Vatikan zu einer weicheren Formulierung in dieser Sache zu bewegen, und überlegt, abzusagen. Der Text blieb, wie er war. Der Zeitung sagte Olah danach: „I’m genuinely uncertain“, er sei wirklich unsicher. Der Bericht selbst war für uns nicht lesbar, wir kennen ihn nur aus der Zusammenfassung von [Political.org](https://political.org/2026/10/04/anthropics-secret-courtship-of-religious-leaders-over-ai-consciousness-sparks-backlash-after-clash-with-pope-leo-xiv/).
 
 **Das Schweigen hält an, soweit wir sehen.** Eine Äußerung von Altman, Musk oder Zuckerberg zur Enzyklika haben wir auch Ende Dezember nicht gefunden. Das heißt nicht, dass es keine gibt.
 
