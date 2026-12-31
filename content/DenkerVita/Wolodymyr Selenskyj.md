@@ -91,6 +91,7 @@ Wir ordnen ihn als proeuropäischen Quereinsteiger ein, der 2019 mit dem Verspre
 - [[DenkerVita/Susanne Boshammer|Susanne Boshammer]] — Wer „ich verzeihe dir nie“ sagt, hält nach Boshammer eine Forderung offen; Selenskyjs Satz, Vergebung lasse sich Eltern gefolterter Kinder nicht verordnen, ist die politische Fassung davon.
 - [[DenkerVita/Hanna Notte|Hanna Notte]] — Sie zeigt, wie Russland im Globalen Süden die sowjetische Dankbarkeit für sich allein beansprucht; Selenskyj erzählt dagegen die Ukraine als „Land Nummer zwei“ der Sowjetunion.
 - [[DenkerVita/Michael Thumann|Michael Thumann]] — Seine These, Russland handle aus sich selbst heraus, trifft Selenskyjs „egal, wer Präsident ist, solange Putin da ist“; seinem Glauben an vorbeugende Sanktionen widerspricht sie.
+- [[DenkerVita/Haile Selassie|Haile Selassie]] — Auch er bat als Oberhaupt eines überfallenen Landes in fremden Sälen um Hilfe. Selenskyj blieb in Kyjiw, Selassie ging 1936 ins Exil, als sein Krieg fast verloren war, und manche Landsleute nannten es Flucht. Die Gegenüberstellung ist unsere.
 
 ## Gedankenwelten-Notes
 

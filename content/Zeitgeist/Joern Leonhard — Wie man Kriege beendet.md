@@ -444,6 +444,10 @@ Leonhard fragt, wie Kriege enden, Marwan Muasher, was danach kommen muss. Nach d
 
 Einer, der 1919 dabei war und aus Protest ging. Keynes sah die Gefahr vor allem in der Summe, Leonhard sieht sie in der Demütigung und in den Erwartungen. Heute meinen viele Historiker, Deutschland hätte mehr zahlen können, als Keynes glaubte.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Ein Embargo mit Loch|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Der Völkerbund, von dem Leonhard sagt, er habe nie einen Generalstab bekommen, an seinem schwersten Tag. Seine Sanktionen gegen Italien ließen Öl und Kohle aus, und der Suezkanal blieb offen.
+
 ---
 
 ## Weiterdenken

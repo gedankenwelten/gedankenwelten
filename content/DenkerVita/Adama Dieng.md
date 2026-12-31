@@ -79,7 +79,7 @@ Wir ordnen Dieng dem Völkerrecht der Nachkriegsordnung zu, dem Multilateralismu
 - [[DenkerVita/Hanna Pfeifer|Hanna Pfeifer]] — Die Friedensforscherin liest Entmenschlichung in der Sprache als Frühwarnzeichen und verweist dafür auf Forschung zum Völkermord in Ruanda. Dieng beschreibt den Vorlauf praktisch: Gruppen werden über ihre Identität isoliert, ein „sie gegen uns“ wird gebaut, Hassrede verbreitet sich online. Pfeifer erklärt, warum das Zeichen trägt, Dieng zeigt, wie ein Amt darauf reagieren soll.
 - [[DenkerVita/Christoph Safferling|Christoph Safferling]] — Der Völkerstrafrechtler hält die Selektivität für das Glaubwürdigkeitsproblem des Völkerrechts und folgert, das Recht müsse gleichmäßiger angewandt werden. Dieng, über elf Jahre Kanzler des Ruanda-Tribunals, verlangt dasselbe vor dem Bundestag am Fall Irak: Rechenschaft auch für die Verbrechen der eigenen Seite.
 - [[DenkerVita/Michael Kirby|Michael Kirby]] — Kirby leitete die UN-Untersuchung zu Nordkorea und vermied das Wort Völkermord, das Dieng für Myanmar als Warnung aussprach. Der eine stellte im Nachhinein fest, der andere sollte vorher warnen.
-
+- [[DenkerVita/Haile Selassie|Haile Selassie]] — Beide warnten in einem großen Haus, das zuständig war. Selassie sagte 1936 in Genf, es fehle der Wille, den Angreifer aufzuhalten, Dieng sagt es über Völkermorde unserer Zeit. An Diengs Maß, Rechenschaft von allen Seiten, müsste sich auch der Kaiser messen lassen; so sehen wir es.
 
 ## Gedankenwelten-Notes
 

@@ -389,6 +389,10 @@ Zur Frage „Warum hört der Globale Süden zu?“: Benjamin Zachariahs Buch bes
 
 Van Akens Satz vom Nachbarn, der bleibt, sagt am Golf ein Historiker aus Kuwait über Iran, während sein Land beschossen wird. In der Nachbesprechung geht es darum, ob dort ein Verfahren wie in Helsinki denkbar wäre.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Ein Embargo mit Loch|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Ein früher Fall zur Frage „Isolieren oder reden?“: 1935 verhängten über fünfzig Staaten Sanktionen gegen Italien, ohne Öl, Kohle und Stahl. Der Film schließt daraus, Sanktionen taugten nicht, Haile Selassie, man habe sie absichtlich schlecht gemacht.
+
 ---
 
 ## Weiterdenken

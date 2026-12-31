@@ -1287,6 +1287,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## S
 
+**[[DenkerVita/Haile Selassie|Haile Selassie]]** — Kaiser von Äthiopien (1892–1975); verlangte 1936 vor dem Völkerbund gleiches Recht für kleine Staaten und regierte sein eigenes Reich bis zum Sturz 1974 allein
+
 **[[DenkerVita/Alain Supiot|Alain Supiot]]** — Jurist (Arbeitsrecht, Rechtstheorie), emeritierter Professor am Collège de France; fragt, was Arbeit wert ist und was verloren geht, wenn Zahlen statt Gesetzen regieren
 
 **[[DenkerVita/Helena Steinhaus|Helena Steinhaus]]** — Aktivistin (* 1987 in Bochum), Mitgründerin des Vereins Sanktionsfrei (*Es braucht nicht viel*, mit Claudia Cornelsen); veröffentlicht Bescheide vom Jobcenter fast im Wortlaut

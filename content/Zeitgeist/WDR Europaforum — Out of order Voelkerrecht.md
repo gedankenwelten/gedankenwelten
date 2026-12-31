@@ -256,6 +256,10 @@ Ambos nennt das Warten auf Washington inakzeptabel. Jung zeigt, wie es in der Pr
 
 Was Kaleck in wenigen Sätzen über Guantánamo sagt, erzählt Ofteringer ausführlich, mit einer Folge, die selten vorkommt: Weil gefoltert wurde, warten auch die Angehörigen der Opfer des 11. September bis heute auf einen Prozess.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Welche Antwort soll ich meinem Volk bringen?|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Was Jaff beschreibt, das gebrochene Recht, von dem alle wissen und gegen das niemand etwas tut, trug Haile Selassie schon 1936 in Genf vor. Die Brücke ist unsere.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

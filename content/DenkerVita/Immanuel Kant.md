@@ -142,6 +142,7 @@ Kant hat eine Ethik begründet, die für alle Menschen gelten soll. Im selben We
 - [[DenkerVita/Niklas Luhmann]] — befragt den Optimismus der Aufklärung auf seine Bedingungen hin, eine „Abklärung der Aufklärung“
 - [[DenkerVita/S.N. Goenka]] — nach unserer Lesart verwandt mit Kants Demut vor den Grenzen der Erkenntnis: Beide trauen der eigenen Wahrnehmung nicht blind
 - [[DenkerVita/Michael Hampe|Michael Hampe]] — bestreitet Kants Willen, der von der Lebensgeschichte zurücktreten kann, und damit das Fundament des Schuldstrafrechts; verteidigt die Aufklärung als Lebensform.
+- [[DenkerVita/Haile Selassie|Haile Selassie]] — 1936 stand er vor dem Völkerbund, einem Nachfahren von Kants Friedensbund, und fragte, was dessen Zusagen wert seien. Keine Nation der Erde sei einer anderen überlegen, sagte er dort; dass er damit auch dem jungen Kant antwortet, ist unsere Lesart.
 
 ---
 

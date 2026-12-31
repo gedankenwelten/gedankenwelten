@@ -2639,3 +2639,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Maja Roso Popovac
 **Status:** ✓ Vollanalyse → [[DenkerVita/Maja Roso Popovac]]
+
+## Haile Selassie
+**Status:** ✓ Vollanalyse → [[DenkerVita/Haile Selassie]]

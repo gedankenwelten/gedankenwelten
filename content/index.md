@@ -72,6 +72,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **31.12.** — [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund|Haile Selassie vor dem Völkerbund]]
+>
+> Trillerpfeifen gellen, der Kaiser wartet. 1936 fragt Haile Selassie 52 Staaten, was aus ihrem Versprechen geworden ist. Vier Tage später beschließen sie das Ende der Sanktionen.
+
 > **31.12.** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
 >
 > Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet.
@@ -88,11 +92,7 @@ Die Gedankenwelten (luc)
 >
 > Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
 
-> **30.12.** — [[Geistesblitz/Gabriel Vignoli — Als Kuba das Geld abschaffen wollte|Als Kuba das Geld abschaffen wollte]]
->
-> Ein Wochenende, und das alte Geld war wertlos. Sieben Jahre später wollte Fidel Castro das Geld ganz loswerden. Gabriel Vignoli erzählt, was in Kuba geschah, als Arbeit und Lohn sich trennen sollten.
-
-> → *30 weitere in* [[Geistesblitz]]
+> → *31 weitere in* [[Geistesblitz]]
 
 ### Kultur
 

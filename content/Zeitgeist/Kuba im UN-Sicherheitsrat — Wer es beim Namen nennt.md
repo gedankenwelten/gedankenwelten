@@ -403,6 +403,10 @@ Im Saal sprechen Staaten über Kuba, dort sprechen Menschen von der Insel. Eine 
 
 Im Sicherheitsrat stritten die Staaten darüber, woher Kubas Not kommt. Dort streiten kubanische Ökonomen, und kaum einer gibt nur einer Seite die Schuld. Der amerikanische Vermerk von 1960, der auf Hunger setzte, ist im Original nachgelesen.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Welche Antwort soll ich meinem Volk bringen?|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Genf, 1936: Auch dort klagte ein kleiner Staat gegen einen großen. Der Kaiser von Äthiopien nannte Italien beim Namen, bei Frankreich ließ er es bei „einer gewissen Regierung“.
+
 ---
 
 ## Weiterdenken

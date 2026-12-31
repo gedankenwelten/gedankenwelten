@@ -6,6 +6,18 @@ tags:
   - links
 ---
 
+## ARTE — Haile Selassie vor dem Völkerbund
+
+| | |
+|---|---|
+| **Film** | [Haile Selassies Rede vor dem Völkerbund – 30. Juni 1936](https://www.youtube.com/watch?v=ju6mQR2FGTg) (ARTE, *Zahlen schreiben Geschichte*, Patrick Boucheron, Frankreich 2024, 27 Min.) |
+| **Die Rede** | [englischer Text, Wikisource](https://en.wikisource.org/wiki/Appeal_to_The_League_of_Nations) · [mit den ersten Sätzen, American Rhetoric](https://www.americanrhetoric.com/speeches/haileselassieleagueofnations.htm) · [UN-Rede 1963](https://www.americanrhetoric.com/speeches/haileselassieunitednations.htm) |
+| **Dazu** | [*TIME*, 13.07.1936](https://time.com/archive/6755657/foreign-news-answering-ethiopia/) · [Schweizer Bundesrat zu den Journalisten](https://dodis.ch/46185) · [Africa Watch, *Evil Days*](https://www.hrw.org/sites/default/files/reports/Ethiopia919.pdf) |
+| **Forschung** | [Ristuccia 2000](https://doi.org/10.1017/s1361491600000150) · [Cole 2013](https://doi.org/10.1017/s0020859013000205) · [Felbermayr u. a. 2020](https://doi.org/10.1016/j.euroecorev.2020.103561) · [Pape 1997](https://doi.org/10.1162/isec.22.2.90) |
+| **Notiz** | [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund]] |
+| **Vita** | [[DenkerVita/Haile Selassie]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Selassie_Voelkerbund_1936_Transkript.txt` |
+
 ## Martin Hartmann — Alle wollen Vertrauen
 
 | | |

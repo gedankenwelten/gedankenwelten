@@ -288,6 +288,10 @@ Ein dritter Weg der Kleinen, an seinem Anfang: Die Schweiz war 1815 als Puffer g
 
 Derselbe dritte Weg zwei Jahrhunderte später, unter Druck: Auf einem Zürcher Podium im Mai 2026 setzt eine Diplomatin für den Kleinstaat auf Glaubwürdigkeit, der NZZ-Journalist Georg Häsler schlägt eine Kooperation der Alpenländer nach nordischem Vorbild vor, „nicht in einem Bündnis“, und die Runde ist sich einig, dass eine Neutralität ohne Verteidigung nicht trägt, aber nicht, wohin die Schweiz gehört.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Man möchte Italien nicht zu hart angehen|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Zur Frage, wer am Tisch sitzt und wer zahlt: Im Januar 1935 verhandelten Laval und Mussolini in Rom, im Dezember entwarfen Laval und Hoare einen Plan, der Italien große Teile Äthiopiens gegeben hätte. Äthiopien saß beide Male nicht mit am Tisch.
+
 ---
 
 ## Weiterdenken

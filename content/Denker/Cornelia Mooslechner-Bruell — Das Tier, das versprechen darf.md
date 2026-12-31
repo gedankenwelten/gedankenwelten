@@ -258,6 +258,10 @@ Ein paar Monate vorher, im Januar 2026, leiht sie sich in einem Vortrag über di
 
 Ein Versprechen im Großen: 138 Parteien sind dem Hochseeabkommen beigetreten, ein Schutzgebiet danach gab es Ende 2026 noch keines. Wer da am Fenster steht und wartet, ist unsere Frage; Mooslechner-Brüll spricht vom Umzug.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Welche Antwort soll ich meinem Volk bringen?|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Was ist aus den Versprechen geworden, die man mir gegeben hat? Das fragte 1936 Äthiopiens Kaiser den Völkerbund. Hier wartet ein ganzes Land am Fenster; die Übertragung ist unsere.
+
 ---
 
 ## Weiterdenken

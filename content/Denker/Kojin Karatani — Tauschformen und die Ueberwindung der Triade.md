@@ -309,6 +309,10 @@ Der Ökonom Felwine Sarr beschreibt mit der Bruderschaft der Muriden im Senegal 
 
 1967 sollten kubanische Dörfer vorführen, wie man fast ohne Geld lebt. Es funktionierte nicht gut, und der Anthropologe Gabriel Vignoli vermutet, der Versuch sei den Menschen aufgezwungen worden. Das klingt wie ein Beispiel für Karatanis Satz, die vierte Tauschweise lasse sich nicht durch unseren Willen verwirklichen. Die Brücke ist unsere.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Welche Antwort soll ich meinem Volk bringen?|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Hegels Einwand gegen Kant als Szene: 1936 steht ein Kaiser vor einem Bund, der die Regelbrecher nicht bestraft. Er verlangt trotzdem keinen anderen Bund, er will, dass dieser Wort hält. So lesen wir es, Karatani spricht nicht darüber.
+
 ### → Weiter im Panorama
 
 [[Panorama/Wie teilt man eine endliche Welt#Trägt das Teilen vom Dorf bis zur Welt?|Trägt das Teilen vom Dorf bis zur Welt?]] · [[Panorama/Was ist Grosszuegigkeit|Was ist Großzügigkeit?]] · [[Panorama/Was ist Hoffnung#Ist Hoffnung dasselbe wie Zuversicht?|Ist Hoffnung dasselbe wie Zuversicht?]]

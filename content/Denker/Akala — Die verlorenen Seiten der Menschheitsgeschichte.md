@@ -295,6 +295,10 @@ Der Gegenbeweis zu Naipauls „in Westindien wurde nichts geschaffen", im zwanzi
 
 Ein deutscher Fall zur Miseducation. Die Schamanin von Bad Dürrenberg, das reichste Grab der Region, wurde in den 1930er Jahren zum Mann erklärt; heute weiß man, dass sie eine Frau war und dunkelhäutig. Meller hält den Fehler nicht für ein Versehen: „Sie ahnten das und sie wussten das.“ Auch sein Museum rekonstruierte sie zunächst hell und korrigierte das Bild nach der Genetik, und genau diese Korrektur verlangt Akala von der Wissenschaft.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Rache für Adua|ARTE — Haile Selassie vor dem Völkerbund]]
+
+1896 schlug Äthiopien bei Adua eine italienische Armee. Vierzig Jahre später ließ Rom in Genf vorlesen, es bringe diesem Land die Zivilisation.
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte

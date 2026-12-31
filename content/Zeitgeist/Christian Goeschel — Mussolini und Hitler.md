@@ -332,6 +332,10 @@ Wer der Mann mit den Großräumen war. Hacke erzählt, wie fasziniert Schmitt in
 
 Bevor Hitler ernannt werden konnte, saßen die Gegner der Republik schon in ihren Ämtern. Bisky zählt sie auf, von der Reichswehr bis zu Hindenburg.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Man möchte Italien nicht zu hart angehen|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Die Vorgeschichte der Achse von der anderen Seite: Paris und London schonten Mussolini, damit er nicht zu Hitler ging, und Äthiopien bezahlte dafür. Ob die Rücksicht ihn trotzdem hintrieb oder er ohnehin dorthin wollte, ist unter Historikern umstritten.
+
 ---
 
 ## Weiterdenken

@@ -413,6 +413,10 @@ Der UN-Sonderberater Adama Dieng warnte vor einem Völkermord an den Rohingya un
 
 Zur Frage „Ist es Siegerjustiz?“: Benjamin Zachariahs Buch, wie Lutz Raphael es am Einstein Forum vorstellt, sieht in Radhabinod Pal, dem Richter, der in Tokio als Einziger für Freispruch stimmte, einen Bezugspunkt postkolonialer Völkerrechtstheorie, die den Vorwurf als Werkzeug gegen die liberale Ordnung wendet.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Ein Embargo mit Loch|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Zur Frage „Wer setzt es durch?“, ein Kapitel vor den Vereinten Nationen: 1936 fragte Äthiopiens Kaiser den Völkerbund, was aus dessen Versprechen geworden sei. Es habe nicht am Können gelegen, sagte er, man habe den Angreifer nicht aufhalten wollen.
+
 ---
 
 ## Weiterdenken

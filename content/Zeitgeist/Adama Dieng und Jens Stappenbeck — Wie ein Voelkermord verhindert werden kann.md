@@ -357,6 +357,10 @@ Stappenbeck sagt, Früherkennung aus mehreren Quellen sei treffsicherer als jede
 
 Bei Dürren und Fluten gibt es inzwischen, was hier fehlt: Der Nothilfefonds der Vereinten Nationen vereinbart vorher, bei welcher Prognose Geld fließt. Ob sich das auf Verbrechen übertragen ließe, ist unsere Frage; Menschen sind schwerer vorherzusagen als der Pazifik.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Ein Embargo mit Loch|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Dieng vermisst den politischen Willen. Haile Selassie sagte 1936 dasselbe über die Sanktionen des Völkerbunds: Man könne einen Angreifer sehr wohl aufhalten, man weigere sich nur. Nebeneinandergestellt haben wir die beiden.
+
 ---
 
 ## Weiterdenken

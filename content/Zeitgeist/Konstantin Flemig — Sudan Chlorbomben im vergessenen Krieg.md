@@ -269,6 +269,10 @@ Am unheimlichsten an den Sudan-Leaks ist ihr Betriebsalltag: undichte Bomben, 15
 
 Dort geht es um Zeltstangen, die vor Gaza liegen bleiben, weil sie auch militärisch nutzbar sein könnten. CARE, die Organisation der beiden, hatte auch das Wasserwerk in Omdurman mit Chlor beliefert; ob dieses Chlor in den Bomben landete, ist offen.
 
+### → [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund#Ein Regen aus Flugzeugen|ARTE — Haile Selassie vor dem Völkerbund]]
+
+Neunzig Jahre früher, im Nachbarland: Italien versprühte Senfgas über Äthiopien, das Verbot hatte es unterschrieben. Der Kaiser beschrieb es dem Völkerbund Schritt für Schritt, und vier Tage später beschloss man dort das Ende der Sanktionen.
+
 ---
 
 ## Weiterdenken
