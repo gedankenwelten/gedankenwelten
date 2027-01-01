@@ -187,9 +187,9 @@ Koschi liest den Einsatz von ICE-Beamten an Flughäfen im März 2026 als Druckmi
 
 Die Vorgeschichte zu den Flughäfen: Trump drohte während des Shutdowns, ICE-Beamte an die Flughäfen zu schicken, wenn die Demokraten nicht einlenken. Sein Grenzbeauftragter Tom Homan räumte ein, ICE sei für Sicherheitskontrollen nicht ausgebildet.
 
-### → [[Koshi Politik — ICE Whistleblower packt aus#Was er enthüllt|Koshi Politik — ICE Whistleblower packt aus]]
+### → [[Koshi Politik — ICE Whistleblower packt aus#Was aus der Ausbildung verschwand|Koshi Politik — ICE Whistleblower packt aus]]
 
-Ein ehemaliger Jurist von ICE sagt dort aus, Rekruten sei beigebracht worden, für das Betreten von Wohnungen brauche es keinen richterlichen Beschluss, und die Ausbildung sei gerade bei Verfassungsrecht und rechtmäßiger Festnahme gekürzt worden. Ob das erklärt, was ein südkoreanischer Arbeiter über seine Festnahme berichtet, ist unsere Frage; über Ellabell spricht er nicht.
+Ein ehemaliger Jurist von ICE sagt dort aus, Rekruten sei mündlich beigebracht worden, bei einer rechtskräftigen Abschiebungsanordnung brauche es für das Betreten einer Wohnung keinen richterlichen Beschluss, und die Ausbildung sei gerade bei Verfassungsrecht und rechtmäßiger Festnahme gekürzt worden. Ob das erklärt, was ein südkoreanischer Arbeiter über seine Festnahme berichtet, ist unsere Frage; über Ellabell spricht er nicht.
 
 ### → [[Koschi Politik — ICE erschiesst Joan Sebastian Guerrero#Das DHS-Statement, Wort für Wort|Koschi Politik — ICE erschießt Joan Sebastián Guerrero]]
 

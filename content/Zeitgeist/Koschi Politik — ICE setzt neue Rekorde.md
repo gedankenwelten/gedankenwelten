@@ -468,11 +468,10 @@ wesentlich gebremst.
 
 ### → [[Koshi Politik — ICE Whistleblower packt aus]]
 
-Der institutionelle Unterbau der Zahlen. Wo diese Note zeigt, *dass* fast drei Viertel der
-Festgenommenen keine Vorstrafe haben, zeigt die Whistleblower-Note, *wie* das ausbildungsseitig
-möglich wird: Kadetten wurde beigebracht, der 4. Verfassungszusatz gelte für sie nicht — mündlich,
-ohne Kopien, ohne Papierspur. Eine Behörde, die den Durchsuchungsschutz aus dem Lehrplan nimmt,
-braucht keinen Tatverdacht mehr, um eine Tagesquote zu erfüllen.
+Ein halbes Jahr vorher erzählt ein Anwalt der Behörde, wie die neuen Leute ausgebildet wurden: in viel
+kürzerer Zeit und mit der mündlichen Anweisung, bei einer rechtskräftigen Abschiebungsanordnung auch ohne
+Richter in Wohnungen zu gehen. Die hohen Zahlen erklärt das nicht. Wen die Beamten suchen, gibt eher die
+Führung vor, so unsere Lesart.
 
 ### → [[Koshi Politik — ICE, Palantir und der Überwachungsstaat]]
 

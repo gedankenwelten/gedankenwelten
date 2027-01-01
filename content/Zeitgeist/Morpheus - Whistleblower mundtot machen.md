@@ -261,7 +261,7 @@ Kempers postfordistischer Faschismus braucht keine Massenaufmärsche — er hat 
 
 ### → [[Zeitgeist/Koshi Politik — ICE Whistleblower packt aus]]
 
-Dieselbe Logik auf institutioneller Ebene: Während Objection.ai Whistleblower über externe KI-Tribunale mundtot macht, zeigt die Koschi-Note, wie es innerhalb des Staatsapparats funktioniert — mündliche Befehle statt Schriftstücke, keine Dokumentationsspur. In beiden Fällen: Wer aufdeckt, soll keine Möglichkeit haben, sich zu verteidigen.
+Ein Whistleblower, der sich nicht mundtot machen ließ: Ryan Schwank, Anwalt bei ICE, durfte von einem Memo keine Kopie behalten und nichts aufschreiben. Die internen Beschwerdestellen hielt er für abgeschafft, also ging er zum Kongress.
 
 ### → [[Denker/Rainer Mausfeld — Warum schweigen die Lämmer]]
 

@@ -95,7 +95,7 @@ tags zuvor: was in der Anhörung ans Licht kam
 
 ### → [[Zeitgeist/Koshi Politik — ICE Whistleblower packt aus]]
 
-12 Tage später: interne Details zur Ausbildung
+Zwölf Tage später, mitten im Haushaltsstreit, erzählt ein früherer Anwalt von ICE, wie die Ausbildung gekürzt wurde.
 
 ### → [[Zeitgeist/Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 

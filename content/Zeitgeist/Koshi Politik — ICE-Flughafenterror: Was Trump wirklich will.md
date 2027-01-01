@@ -159,7 +159,7 @@ Unmittelbarer Vorgänger: ICE auf Flughäfen taucht dort erstmals auf, diese Not
 Beide beleuchten die demokratische Kontrollfunktion gegenüber ICE: dort die Anhörung als Korrektiv, hier Trumps aktiver Widerstand gegen jede Einschränkung — zwei Seiten desselben Machtkampfs.
 
 ### → [[Koshi Politik — ICE Whistleblower packt aus]]
-Der Whistleblower-Bericht und der SFO-Vorfall zeigen dasselbe Muster: illegale Praktiken als Normalzustand — ICE agiert bewusst außerhalb rechtlicher Grenzen.
+Ryan Schwank, früher Anwalt bei ICE, nennt die Anweisung, ohne Richter in Wohnungen zu gehen, offenkundig rechtswidrig. Ein Gericht hat darüber noch nicht entschieden. Mit dem Vorfall am Flughafen hat sie nichts unmittelbar zu tun.
 
 ### → [[Philip Manow — Autoritäre Zeiten: Die Macht der Wähler]]
 Manows These, dass Populisten institutionelle Krisen inszenieren, um Wählerblöcke zu mobilisieren, passt exakt auf Trumps Kalkül: Der Save America Act ist kein Kompromissangebot, sondern Wahlkampf mit staatlichen Mitteln.

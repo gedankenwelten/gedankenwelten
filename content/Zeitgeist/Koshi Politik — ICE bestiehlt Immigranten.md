@@ -94,7 +94,7 @@ der Shutdown im Kontext, der dieses Video produziert
 
 ### → [[Zeitgeist/Koshi Politik — ICE Whistleblower packt aus]]
 
-strukturelle Grundlage: Behörde ohne Rechenschaftspflicht
+Ein früherer Anwalt von ICE erzählt, dass Anweisungen mündlich gegeben wurden, damit nichts davon festgehalten ist.
 
 - [[Zeitgeist/Koshi Politik — Trump DHS-Shutdown und ICE an Flughäfen]] → [[Zeitgeist/Koshi Politik — Trump DHS-Shutdown und ICE an Flughäfen]] — Endpunkt der Serie: Trump schickt ICE an Flughäfen
 

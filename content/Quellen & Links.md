@@ -6202,6 +6202,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 |---|---|
 | **Vortrag / Video** | [Das kann Sie doch UNMÖGLICH überstehen oder? ICE Whistleblower packt aus!](https://www.youtube.com/watch?v=IuXL4daZAOo) |
 | **Notiz** | [[Zeitgeist/Koshi Politik — ICE Whistleblower packt aus]] |
+| **Original** | [Forum der Demokraten, 23.02.2026, Mitschrift](https://www.rev.com/transcripts/ice-whistleblower-hearing) |
+| **Dazu** | [DHS OIG, Bericht 27-04](https://www.oig.dhs.gov/sites/default/files/assets/2026-12/OIG-27-04-Dec26.pdf) · [This American Life 882](https://www.thisamericanlife.org/882/transcript) · [Klageschrift zum Memo](https://www.courthousenews.com/wp-content/uploads/2026/04/dhs-home-entry-memo-ice-raids-lawsuit.pdf) |
 | **Transkript** | `Gedankenwelten/Transkripte/KoshiPolitik_ICE_Whistleblower_Transkript.txt` |
 
 ### Koschi Politik — ICE Buffalo — Tod eines Flüchtlings

@@ -108,7 +108,7 @@ Der nächste Tote, diesmal nicht in Gewahrsam, sondern auf offener Straße: Lore
 
 ### → [[Zeitgeist/Koshi Politik — ICE Whistleblower packt aus]]
 
-zwei Tage zuvor: Ausbildungsdefizite, die solche Situationen strukturell produzieren
+Zwei Tage zuvor geht es um die gekürzte Ausbildung bei ICE. Die Beamten in Buffalo gehörten zum Grenzschutz, einer anderen Behörde; diese Ausbildung erklärt ihren Fall nicht.
 
 ### → [[Zeitgeist/Wilhelm Heitmeyer — Die Durchrohung der Gesellschaft]]
 
