@@ -275,6 +275,10 @@ Lucs Gedanke beschreibt Demokratie als einen Kreis derer, die als ganz menschlic
 
 Der Gedenktag, zu dem diese Note erscheint, ist selbst eine Antwort auf die Frage des Panoramas: Er entstand, weil eine Tote nach drei Jahren vergessen war. Gwendolyn Ann Smith steht dort als Stimme neben Gedenktagen, die Staaten setzen, und solchen, die sie verweigern.
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#„Warum musst du so viel darüber reden?“|Philipp Felsch — Hundert Jahre Foucault]]
+
+Im Fernsehen fragen zwei Männer mit Foucault, warum man so viel über sein Geschlecht reden müsse. Wir haben ihnen Kellermanns Rolltreppe danebengestellt: Für sie war das Aussprechen das Ende eines Zwangs.
+
 ---
 
 ## Weiterdenken

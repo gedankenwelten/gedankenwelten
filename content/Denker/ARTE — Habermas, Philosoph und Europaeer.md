@@ -278,6 +278,10 @@ Derselbe Fischer, Jahre später. Im Film sagt er, Deutschland sei Teil des Weste
 
 Lesch schwärmt von der Kneipe, Friedman erinnert daran, wer nicht hineinkam. Es ist der Streit um den Salon, noch einmal, am Tresen (unsere Brücke).
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#Wem gehört Foucault?|Philipp Felsch — Hundert Jahre Foucault]]
+
+Was der Film nur als Vorwurf erwähnt, steht hier ausführlich: ob man mit Foucault noch sagen kann, warum ein Rechtsstaat besser ist als keiner, und was er selbst in den Achtzigern dazu tat.
+
 ---
 
 ## Weiterdenken

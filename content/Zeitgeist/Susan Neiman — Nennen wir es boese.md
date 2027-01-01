@@ -409,6 +409,10 @@ Neiman verteidigt Smiths Metzger-Satz gegen den Schluss, alles Handeln sei Eigen
 
 Zwei Juden in Berlin, denen der offizielle Schutz nicht geheuer ist. Alice Weidel nennt die AfD die „letzte Schutzmacht jüdischen Lebens“; Levit will diesen Schutz nicht, und auch nicht, dass die Gegner der AfD mit den Toten argumentieren. Den Hass sieht er anders als Neiman vor allem auf der Straße, in Hörsälen und im Netz.
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#Ein Lachen im Fernsehen|Philipp Felsch — Hundert Jahre Foucault]]
+
+Neimans dritte Quelle, im Original. 1971 sagt Foucault zu Chomsky, man führe Krieg, um zu gewinnen, und nicht, weil er gerecht ist. Zehn Jahre später klagt er Rechte der Regierten ein. Beides gehört zu ihm.
+
 ---
 
 ## Weiterdenken

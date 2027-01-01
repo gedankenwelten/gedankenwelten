@@ -61,6 +61,8 @@ Für seine Essayistik erhält er 2015 den Förderpreis zum Ernst-Robert-Curtius-
 
 ## Empfehlenswerte Videos & Vorträge
 
+- [100 Jahre Michel Foucault: Der Wahnsinn der Freiheit](https://www.youtube.com/watch?v=liUyOK8W2eM) — im Gespräch mit Wolfram Eilenberger, *Sternstunde Philosophie*, SRF, 11.10.2026
+
 *Aus der Reihe „Theorien zur Praxis – Philosophische Gespräche“ am Deutschen Hygiene-Museum Dresden (Felsch moderiert):*
 
 - [Hannah Arendt und der Ursprung totalitärer Herrschaft](https://www.youtube.com/watch?v=xfcaWStWnhs) — mit der Literaturwissenschaftlerin Eva Geulen, 27.03.2018. Arendts Begriffe von Pluralität, Natalität und Öffentlichkeit, ihr Totalitarismusbuch und die Banalität des Bösen; Anlass war die Ausstellung *Rassismus. Die Erfindung von Menschenrassen*.
@@ -111,4 +113,5 @@ Felsch ist Historiker der Theorie, kein Parteigänger einer ihrer Schulen. Er sc
 
 ## Gedankenwelten-Notes
 
+- [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]] — zu Gast in der *Sternstunde Philosophie*, Oktober 2026
 - [[Philipp Felsch und Eva Geulen — Arendt und die Ursprünge totaler Herrschaft]]

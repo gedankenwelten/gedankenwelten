@@ -317,6 +317,10 @@ Schon 1973 nennt der Psychoanalytiker Erich Fromm den Krieg und die Sklaverei Er
 
 Die Archäologin Linda Manzanilla nennt es dort einen Mythos, dass Jäger und Sammler alle den gleichen Status hatten. Rang habe es früh gegeben, Reichtum noch nicht. Zu den Wildbeutern, die ihre Gleichheit jeden Tag verteidigen mussten, passt das besser, als es klingt.
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#Ein Lachen im Fernsehen|Philipp Felsch — Hundert Jahre Foucault]]
+
+Gibt es eine menschliche Natur, auf die man sich berufen kann? 1971 sagt Chomsky ja, und Foucault lacht: Jedes Bild vom wahren Menschen sei der eigenen Gesellschaft entliehen. Die erste Natur hätte Chomsky gefallen, die Warnung vor der „Kulturblindheit“ Foucault. So lesen wir es.
+
 ---
 
 ## Weiterdenken

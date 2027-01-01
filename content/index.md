@@ -22,161 +22,159 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
-### Zeitgeist
-
-> **31.12.** — [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]]
->
-> Ein Uhrenverkäufer in Berlin fragt einen Amerikaner, warum so viele seiner Landsleute tun, als geschehe das alles nicht. Paul Lance trägt die Frage nach Hause und gibt sie scharf weiter.
-
-> **31.12.** — [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]]
->
-> Wie aus dem Jubel der Jahrtausendwende in einer Generation die Zeit der Monster wurde: Philipp Blom über Entwürdigung, gesichtslose Gegner, den falschen Liberalismus und die Unterschrift, mit der Diktaturen beginnen.
-
-> **31.12.** — [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
->
-> Der Papst schreibt über KI, und der Philosoph findet fast alles schon bekannt. Stark wird der Text dort, wo er fragt, wie viel Zeit einem Urteil bleibt.
-
-> **31.12.** — [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI|Klarsprech — Peter Thiel und ObjectionAI]]
->
-> Im Frühjahr 2026 sollte ein KI-Tribunal über Journalisten richten, mitfinanziert von Peter Thiel. Nach sechs Wochen war es offline. Klarsprech ahnte schon, dass es nicht der letzte Versuch sein würde.
-
-> **30.12.** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
->
-> Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
-
-> → *76 weitere in* [[Zeitgeist]]
-
 ### Denker
 
-> **31.12.** — [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+> **01.01.** — [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]]
+>
+> Velázquez malt den König, und der König ist nicht im Bild. Philipp Felsch erklärt an diesem leeren Platz, warum Foucault über den Menschen lachte und trotzdem die Freiheit suchte.
+
+> **31.12.2026** — [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
 >
 > Ein Vater berechnet, wie schnell ein Elefant den Hügel hinunterrutscht, und er behält recht. Joseph Weizenbaum fragt, was in der Rechnung fehlt.
 
-> **30.12.** — [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
+> **30.12.2026** — [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
 >
 > Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass.
 
-> **30.12.** — [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
+> **30.12.2026** — [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 >
 > Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
 
-> **30.12.** — [[Denker/Ngugi wa Thiongo — Decolonizing the American University|Ngũgĩ wa Thiong'o — Decolonizing the American University]]
+> **30.12.2026** — [[Denker/Ngugi wa Thiongo — Decolonizing the American University|Ngũgĩ wa Thiong'o — Decolonizing the American University]]
 >
 > Sprache vollendet, was das Schwert beginnt: Ngũgĩ wa Thiong'o über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört.
 
-> **30.12.** — [[Denker/Carolin Emcke und Eva von Redecker — Was hat man vom Hassen|Carolin Emcke und Eva von Redecker — Was hat man vom Hassen?]]
->
-> „Richtig befriedigt sehen die auch nicht aus“, sagt Carolin Emcke. Eva von Redecker sieht trotzdem einen Gewinn: Wer keine Zukunft hat, will seinen Anteil an der Zerstörung.
+> → *30 weitere in* [[Denker]]
 
-> → *41 weitere in* [[Denker]]
+### Zeitgeist
+
+> **31.12.2026** — [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]]
+>
+> Ein Uhrenverkäufer in Berlin fragt einen Amerikaner, warum so viele seiner Landsleute tun, als geschehe das alles nicht. Paul Lance trägt die Frage nach Hause und gibt sie scharf weiter.
+
+> **31.12.2026** — [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]]
+>
+> Wie aus dem Jubel der Jahrtausendwende in einer Generation die Zeit der Monster wurde: Philipp Blom über Entwürdigung, gesichtslose Gegner, den falschen Liberalismus und die Unterschrift, mit der Diktaturen beginnen.
+
+> **31.12.2026** — [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
+>
+> Der Papst schreibt über KI, und der Philosoph findet fast alles schon bekannt. Stark wird der Text dort, wo er fragt, wie viel Zeit einem Urteil bleibt.
+
+> **31.12.2026** — [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI|Klarsprech — Peter Thiel und ObjectionAI]]
+>
+> Im Frühjahr 2026 sollte ein KI-Tribunal über Journalisten richten, mitfinanziert von Peter Thiel. Nach sechs Wochen war es offline. Klarsprech ahnte schon, dass es nicht der letzte Versuch sein würde.
+
+> **30.12.2026** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
+>
+> Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
+
+> → *57 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 
-> **31.12.** — [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund|Haile Selassie vor dem Völkerbund]]
+> **31.12.2026** — [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund|Haile Selassie vor dem Völkerbund]]
 >
 > Trillerpfeifen gellen, der Kaiser wartet. 1936 fragt Haile Selassie 52 Staaten, was aus ihrem Versprechen geworden ist. Vier Tage später beschließen sie das Ende der Sanktionen.
 
-> **31.12.** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
+> **31.12.2026** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
 >
 > Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet.
 
-> **31.12.** — [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen|Martin Hartmann — Alle wollen Vertrauen, niemand will vertrauen]]
+> **31.12.2026** — [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen|Martin Hartmann — Alle wollen Vertrauen, niemand will vertrauen]]
 >
 > Wir wollen, dass man uns vertraut, und bauen doch überall Kontrollen ein. Der Philosoph Martin Hartmann fragt, wohin das Vertrauen wandert, wenn es uns zu verletzlich macht.
 
-> **31.12.** — [[Geistesblitz/Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]
+> **31.12.2026** — [[Geistesblitz/Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]
 >
 > Allmenden tragen sich nicht von selbst: Alle profitieren, wenige tragen die Infrastruktur. Warum das offene Netz keine bessere Technik braucht, sondern zivilgesellschaftliche Power — und Schönheit.
 
-> **30.12.** — [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen|Gerd Gigerenzer — Bauchentscheidungen]]
+> **30.12.2026** — [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen|Gerd Gigerenzer — Bauchentscheidungen]]
 >
 > Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
 
-> → *31 weitere in* [[Geistesblitz]]
+> → *25 weitere in* [[Geistesblitz]]
 
 ### Kultur
 
-> **31.12.** — [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
+> **31.12.2026** — [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
 >
 > Eine Architektin hilft, die Brücke ihrer Kindheit Stein für Stein wieder aufzubauen. Der Bogen steht wieder, die Stadt braucht länger.
 
-> **30.12.** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
+> **30.12.2026** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
 >
 > Zwei Wochen mit dem Fahrrad durch eine Region, die man hier meist nur aus den Nachrichten kennt. Sie beschenkt ihre Gäste, bis das Ablehnen unmöglich wird.
 
-> **30.12.** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
+> **30.12.2026** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
 >
 > Vier Schwestern in der Sierra Maestra, kein Mann im Haus und eine Tür, die offen steht. Gefilmt von einem, der aus denselben Bergen kommt.
 
-> **25.12.** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+> **25.12.2026** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
 >
 > Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
 
-> **25.12.** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
+> **25.12.2026** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
 >
 > Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
 
-> → *1 weitere in* [[Kultur]]
-
 ### Panorama
 
-> **31.12.** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+> **31.12.2026** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
 >
 > Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
 
-> **31.12.** — [[Panorama/Fortschritt|Fortschritt]]
+> **31.12.2026** — [[Panorama/Fortschritt|Fortschritt]]
 >
 > Zweieinhalb Jahrhunderte lang war klar, dass es besser wird. Was passiert mit einer Gesellschaft, deren Institutionen auf ein Versprechen gebaut sind, das sie selbst nicht mehr glaubt?
 
-> **30.12.** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+> **30.12.2026** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
 >
 > Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
 
-> **30.12.** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+> **30.12.2026** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> **30.12.** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
+> **30.12.2026** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
 >
 > Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
 
-> → *33 weitere in* [[Panorama]]
+> → *28 weitere in* [[Panorama]]
 
 ### GoodNews
 
-> **31.12.** — [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
+> **31.12.2026** — [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
 >
 > Ein Tiger ist frei und wieder eingefangen, ein Vertrag gilt und schützt noch kein Meer, ein Wasserhahn hängt an der Wand. Was die guten Nachrichten eines Jahres am letzten Tag wert sind.
 
 ### Spuren
 
-> **29.12.** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
+> **29.12.2026** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
 >
 > Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte.
 
-> **25.12.** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
+> **25.12.2026** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
 >
 > Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
 
-> **28.12.** — [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]]
+> **28.12.2026** — [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]]
 >
 > Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert, in Israel ist Netanjahu abgelöst. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?
 
-> **28.12.** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
+> **28.12.2026** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
 >
 > 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
 
 ### Gedanken
 
-> **09.12.** — [[Gedanken/Yin und Yang — Alles trägt sein Gegenteil in sich|Yin und Yang — Alles trägt sein Gegenteil in sich]]
+> **09.12.2026** — [[Gedanken/Yin und Yang — Alles trägt sein Gegenteil in sich|Yin und Yang — Alles trägt sein Gegenteil in sich]]
 >
 > Kein Mensch, keine Gruppe, keine Tugend ist nur hell oder nur dunkel. Beides sehen, ohne beides gleich schwer zu nehmen, und trotzdem handeln.
 
-> **25.10.** — [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]
+> **25.10.2026** — [[Gedanken/Wer die Begriffe praegt — Sprache, Macht und die Haltung des Lernenden|Wer die Begriffe prägt — Sprache, Macht und die Haltung des Lernenden]]
 >
 > Wer die Begriffe prägt, prägt das Denken, sagt die Formel. Ein Wort allein bewegt wenig. Was trägt, ist eine Haltung: das Fragen als Verb, nie als Etikett.
 
-> **22.10.** — [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
+> **22.10.2026** — [[Gedanken/Gefangene des Systems — Elitenerziehung und die Verrohung der Macht|Gefangene des Systems — Elitenerziehung und die Verrohung der Macht]]
 >
 > Verstehen ist nicht entschuldigen. Wo Macht verroht, greifen drei Kräfte ineinander: eine Kindheit, die Härte lehrt, Systeme, die sie belohnen, und Macht, die sie verstärkt.
 

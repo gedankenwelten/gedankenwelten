@@ -143,3 +143,4 @@ Den Faschismusbegriff hält er für ungeeignet, um das Phänomen Trump hinreiche
 - [[Zeitgeist/Annette Kehnel — Vom Mittelalter für die Zukunft lernen]] — als Moderator der *Sternstunde Philosophie*
 - [[Zeitgeist/Ivan Krastev — Wie zukunftsfaehig ist Europa]] — als Moderator, aufgezeichnet am St. Gallen Symposium
 - [[Denker/Clare Carlisle — Spinozas Religion]] — als Moderator der *Sternstunde Philosophie*
+- [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]] — als Moderator der *Sternstunde Philosophie*

@@ -313,6 +313,10 @@ Gary Becker von einer anderen Seite. Sein Schüler Anwar Shaikh erzählt, wie Be
 
 Der Philosoph Frédéric Lordon vergleicht den Unternehmer seiner selbst mit dem neuen Menschen der Sowjetunion. Die Note sagt, wo der Vergleich hinkt und was an ihm trotzdem trifft.
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#Wem gehört Foucault?|Philipp Felsch — Hundert Jahre Foucault]]
+
+Brown hält fest, dass die Demokratie nicht Foucaults Anliegen war. Felsch sagt über seine Zeit, der Rechtsstaat habe damals funktioniert und nicht in Frage gestanden. Vielleicht gehört beides zusammen; die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken

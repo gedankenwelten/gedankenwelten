@@ -514,6 +514,10 @@ Der größere Rahmen zu Hampes Familiengeschichte: was das Reichserbhofgesetz vo
 
 Auch Carlisle liest Spinoza als religiösen Denker. Bei Hampe bilden die biblischen Geschichten das Herz, bei ihr ist Religion eine Tugend: Man ehrt Gott, indem man die Welt und sich selbst besser versteht.
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#Wem gehört Foucault?|Philipp Felsch — Hundert Jahre Foucault]]
+
+Hampe sieht Foucaults Gedanken von den Mächtigen missbraucht und nennt Dugin. Der Kulturhistoriker Philipp Felsch hält gerade diesen Anschluss für „durchaus legitim“ und meint trotzdem, Foucault würde heute die Institutionen verteidigen.
+
 ---
 
 ## Weiterdenken

@@ -163,3 +163,7 @@ Panoptismus als Todesursache: Lorenzo Salgados U-Visa-Antrag machte ihn für den
 - [[Dominik Finkelde — Nietzsche Ueber Wahrheit und Luege]] — Finkelde zeigt den Übergang Nietzsche→Foucault im Detail: Wenn Wahrheit ein „bewegliches Heer von Metaphern" ist (Nietzsche), dann ist Foucaults Diskursanalyse die methodische Konsequenz daraus
 - [[Walther Ziegler — Freud in 60 Minuten]] — Foucaults Disziplinargesellschaft und Freuds Über-Ich entstammen derselben Genealogie des Zwangs: Gesellschaftliche Normen werden verinnerlicht, bis keine äußere Kontrolle mehr nötig ist. Das Panoptikum ist das institutionelle Über-Ich.
 - [[Walther Ziegler — Wittgenstein in 60 Minuten]] — Wittgensteins Sprachspiele und Foucaults Diskurs sind Parallelentwicklungen: Für beide ist Sprache Macht, bestimmt was als wahr und normal gilt. Foucault radikalisiert — er zeigt, wie Diskurse Körper und Institutionen formen. Wo Wittgenstein nur beschreibt, kritisiert Foucault.
+
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#Der König ist nicht im Bild|Philipp Felsch — Hundert Jahre Foucault]]
+
+Ziegler erklärt die Begriffe, Felsch zeigt an einem Gemälde, warum „der Mensch“ bei Foucault erst um 1800 auftaucht. Dort steht auch, was Historiker an der „großen Einschließung“ bezweifeln.

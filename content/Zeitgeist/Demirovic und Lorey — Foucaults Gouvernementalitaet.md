@@ -239,3 +239,7 @@ Ein Fall für Foucaults drei Stufen der Macht, gelesen von uns und nicht von den
 ### → [[Denker/Demirovic und Sarbo — bell hooks und die Bedeutung von Klasse#Stanford und die schwarze Elite|Demirović und Sarbo — bell hooks und die Bedeutung von Klasse]]
 
 Im selben Podcast stellte Demirović 2022 bell hooks vor, die ihrer Herkunft die Treue halten will und ihre Politik aus der gegenseitigen Hilfe ihrer Gemeinschaft baut, quer zur Befreiung von der Bindung an sich selbst.
+
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#„Warum musst du so viel darüber reden?“|Philipp Felsch — Hundert Jahre Foucault]]
+
+Wolfram Eilenberger sagt, wer sich als queer oder trans bekennt und dabei Foucault zitiert, habe ihn nicht verstanden. Loreys Satz, Foucault stehe auf der Seite der heute Geschmähten, ist die kürzeste Antwort darauf.

@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Philipp Felsch — Hundert Jahre Foucault
+
+| | |
+|---|---|
+| **Gespräch** | [100 Jahre Michel Foucault: Der Wahnsinn der Freiheit](https://www.youtube.com/watch?v=liUyOK8W2eM) (*Sternstunde Philosophie*, SRF Kultur, 11.10.2026, 60 Min., Moderation Wolfram Eilenberger) |
+| **Dazu** | [Defert, *Chronology* (2013)](https://catalogimages.wiley.com/images/db/pdf/9781444334067.excerpt.pdf) · [Chomsky und Foucault 1971](https://chomsky.info/1971xxxx/) · [*What Are the Iranians Dreaming About?*](https://press.uchicago.edu/Misc/Chicago/007863.html) · [Offener Brief 1977](https://www.dolto.fr/fd-code-penal-crp.html) |
+| **Forschung** | [Beaulieu & Fillion 2008](https://doi.org/10.22439/fs.v0i5.1411) · [Bracken 2015](https://doi.org/10.1192/bjp.bp.115.165274) · [Beukes 2009](https://doi.org/10.4102/hts.v65i1.124) · [Butler 2005](https://doi.org/10.5422/fso/9780823225033.001.0001) · [Spade](https://doi.org/10.4324/9780203955055-27) |
+| **Notiz** | [[Denker/Philipp Felsch — Hundert Jahre Foucault]] |
+| **Vita** | [[DenkerVita/Michel Foucault]] |
+| **Transkript** | `Gedankenwelten/Transkripte/SRF_Foucault_100_Transkript.txt` · `SRF_Foucault_100_Nachhoeren.txt` |
+
 ## ARTE — Haile Selassie vor dem Völkerbund
 
 | | |

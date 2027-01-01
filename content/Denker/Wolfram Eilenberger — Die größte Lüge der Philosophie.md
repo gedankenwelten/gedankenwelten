@@ -284,6 +284,10 @@ Das wachsende Panorama führt Eilenberger als Stimme unter „Verlernen wir das 
 
 Eilenberger als Gastgeber, und zu Gast ist eine Universitätsphilosophin, die ihr Fach mit ihrem Leben verbindet. Carlisle liest seit dreißig Jahren dasselbe Buch und erzählt, wie es ihr hilft, wenn sie sich ärgert.
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]]
+
+Eilenberger auf der anderen Seite des Tisches. Er fragt Philipp Felsch nach dem Denker, von dem er seinen Maßstab hat, und spitzt dabei gern schärfer zu als sein Gast.
+
 ---
 
 ## Weiterdenken

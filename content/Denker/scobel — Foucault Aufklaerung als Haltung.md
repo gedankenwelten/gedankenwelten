@@ -213,3 +213,7 @@ Neiman zählt Foucault zu den drei Vätern einer Ideologie, die Moral für naiv 
 ### → [[Wolfram Eilenberger — Die größte Lüge der Philosophie#Drei Angebote und ein viertes|Wolfram Eilenberger — Die größte Lüge der Philosophie]]
 
 Eilenberger macht aus Foucaults Unterscheidung einen Vorwurf: An den Universitäten habe die Analytik der Wahrheit die Frage nach der eigenen Gegenwart fast ganz verdrängt. Zwei Philosophen aus dem angegriffenen Lager widersprechen ihm.
+
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]]
+
+Ein Gespräch zum hundertsten Geburtstag. Felsch empfiehlt den Aufklärungstext als ersten, den man von Foucault lesen sollte, und erzählt den Menschen dazu, der ihn schrieb.

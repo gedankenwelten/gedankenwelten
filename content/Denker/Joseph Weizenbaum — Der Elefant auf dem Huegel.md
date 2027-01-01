@@ -258,6 +258,10 @@ Dort stehen die heutigen Stimmen zur Frage, ob die Maschine denkt. Weizenbaums S
 
 Eine alte Dame ermahnt im Zug einen Arzt, er solle den Defibrillator aussprechen lassen. Martin Hartmann erzählt die Geschichte, um zu zeigen, wie Vertrauen wandert. Weizenbaums Taschenrechner erklärt vielleicht, warum es so leicht zur Maschine geht; die Brücke ist unsere.
 
+### → [[Denker/Philipp Felsch — Hundert Jahre Foucault#Der König ist nicht im Bild|Philipp Felsch — Hundert Jahre Foucault]]
+
+Weizenbaum fragt, was in der Rechnung fehlt. Foucault steht vor einem Gemälde und fragt, wer im Bild fehlt. Die Brücke ist unsere.
+
 ---
 
 ## Weiterdenken
