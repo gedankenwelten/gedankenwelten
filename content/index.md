@@ -28,6 +28,10 @@ Die Gedankenwelten (luc)
 >
 > Velázquez malt den König, und der König ist nicht im Bild. Philipp Felsch erklärt an diesem leeren Platz, warum Foucault über den Menschen lachte und trotzdem die Freiheit suchte.
 
+> **01.01.** — [[Denker/Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
+>
+> Afrika soll aufhören, den Westen nachzuahmen. Felwine Sarr sucht die Zukunft in eigenen Quellen und nennt das Ziel Tawfekh, einen Frieden, den kein BIP misst.
+
 > **31.12.2026** — [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
 >
 > Ein Vater berechnet, wie schnell ein Elefant den Hügel hinunterrutscht, und er behält recht. Joseph Weizenbaum fragt, was in der Rechnung fehlt.
@@ -40,11 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
 
-> **30.12.2026** — [[Denker/Ngugi wa Thiongo — Decolonizing the American University|Ngũgĩ wa Thiong'o — Decolonizing the American University]]
->
-> Sprache vollendet, was das Schwert beginnt: Ngũgĩ wa Thiong'o über Amerikas drei Gründungsströme und die Frage, wem eine Universität gehört.
-
-> → *30 weitere in* [[Denker]]
+> → *31 weitere in* [[Denker]]
 
 ### Kultur
 

@@ -58,14 +58,14 @@ Ob Gerechtigkeit einen Frieden stützt oder stört, hängt nach der Forschung we
 - **[[Israel-Gaza-Voelkerrecht-im-Schatten-der-Aufmerksamkeit#2026-09-17 — Die Uhr, die wir für eine Strategie hielten (Konfidenz 63 % → 50 %)|Spur Israel-Gaza]]:** Haftbefehle seit November 2024, keine einzige Festnahme; neu ist, dass schon das Anrufen eines Gerichts mit staatlichen Mitteln bestraft wird.
 - **[[Staiy — News Strafgerichtshof, Verius-Milliarde und Kanzlerschweigen (19.08.2026)#Die Weltpolizei sanktioniert das Gericht|Staiy]]:** Netanjahu wird nicht verhaftet, ein Urteil wird es nicht geben; die Sanktionen verwandeln Recht in Politik.
 - **[[Diba Mirzaei — Irankrieg & Geschichte (Jung & Naiv 815)#War der Tod Khameneis Sohn / der iranischen Generäle ein „guter Tod"?|Diba Mirzaei]]:** Lieber vor Gericht als tot: „Wenn uns Rechtsstaatlichkeit wichtig ist, dann muss das einfach immer gelten.“
-- **[[Felwine Sarr - Gehoert Afrika die Zukunft#Ubuntu — Mandela und die Rehabilitierung der Utopie|Felwine Sarr]]:** Die Gegenstimme zur Strafe: Mandelas Amnestie und die ruandischen Gacaca-Gerichte verhinderten einen Krieg und gingen weiter als das Völkerrecht ihrer Zeit.
+- **[[Felwine Sarr - Gehoert Afrika die Zukunft#Ubuntu — Mandela und die Rehabilitierung der Utopie|Felwine Sarr]]:** Die Gegenstimme zur Strafe: Südafrikas Amnestie habe Rache vermieden und sei weiter gegangen als das Völkerrecht ihrer Zeit, und Ruandas Gacaca-Gerichte hätten viele wieder aufgenommen. Die Amnestie war allerdings auch ein Handel mit der alten Macht, und die Gacaca-Gerichte verhängten für Gewalttaten meist Haft.
 - **[[Irina Scherbakowa und Alice Bota — Erinnern ist Widerstand#Dokumentieren für ein Tribunal, das noch niemand einberufen hat|Alice Bota]]:** Gegen die Amnestie im 28-Punkte-Plan: „Wenn der Täter weiß, dass er davonkommt, dann bitte wieder zuschlagen“ — Kommandeure aus Tschetschenien tauchten später in der Ukraine wieder auf.
 
 - **[[Ralf K. Wuestenberg — Versoehnung und Amnestie#Was wurde aus dem Tausch Wahrheit gegen Straffreiheit?|Ralf K. Wüstenberg]]:** Südafrika gab Amnestie nur gegen öffentliche Wahrheit; der Tausch trägt aber nur, wenn den Schweigenden die Strafe droht, und gerade die blieb fast ganz aus.
 - **[[Wolodymyr Selenskyj — Ein Praesident im Krieg#Butscha|Wolodymyr Selenskyj]]:** Nach Butscha könne niemand zum Verzeihen gezwungen werden; darum sei ein Waffenstillstand an der Linie schon ein „riesiger Kompromiss“, und gerechter Frieden heiße, dass ein Weg zur Strafe sichtbar wird, „vielleicht nicht jetzt“.
 
 > [!question] Die Reibung
-> Keller nennt den unvollstreckten Haftbefehl einen Erfolg, Staiy eine Verwandlung von Recht in Politik, und Sarr erinnert daran, dass Südafrika den Frieden mit Amnestie erkaufte. Die Forschung sagt: Wer keinen Ausweg mehr hat, kämpft länger. *Was ist uns wichtiger, dass der Täter vor Gericht kommt oder dass der Krieg früher endet — und wer entscheidet das für die, die in ihm leben?*
+> Keller nennt den unvollstreckten Haftbefehl einen Erfolg, Staiy eine Verwandlung von Recht in Politik, und Sarr hält dagegen, dass Südafrika mit seiner Amnestie Rache vermieden habe. Die Forschung sagt: Wer keinen Ausweg mehr hat, kämpft länger. *Was ist uns wichtiger, dass der Täter vor Gericht kommt oder dass der Krieg früher endet — und wer entscheidet das für die, die in ihm leben?*
 
 ---
 

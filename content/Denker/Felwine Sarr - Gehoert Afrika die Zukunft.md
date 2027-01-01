@@ -1,8 +1,11 @@
 ---
 title: "Felwine Sarr — Gehört Afrika die Zukunft?"
 date: 02.07.2026
-aktualisiert: 2026-08-11
-description: "Afrika soll aufhören, den Westen nachzuahmen — Sarr entwirft eine Utopie aus eigenen Quellen: Beziehung statt BIP, Ubuntu statt Entwicklungsdogma."
+aktualisiert: 2027-01-01
+modernisiert: 2027-01-01
+originalsprache: fr
+description: "Afrika soll aufhören, den Westen nachzuahmen. Felwine Sarr sucht die Zukunft in eigenen Quellen und nennt das Ziel Tawfekh, einen Frieden, den kein BIP misst."
+raetsel: "Denk dir Frankreichs Altarbilder in Dakar. Wer fragt zuerst, warum?"
 tags:
   - denker
   - afrika
@@ -46,12 +49,14 @@ Keine Nachahmung, nur eine Anlehnung — die Gedanken sind die von Felwine Sarr,
 </details>
 
 > [!abstract] Worum es geht
-> Afrika soll aufhören, den Westen nachzuahmen — Sarr entwirft eine Utopie aus eigenen Quellen: Beziehung statt BIP, Ubuntu statt Entwicklungsdogma. Yves Bossart spricht mit dem senegalesischen Ökonomen, Philosophen und Musiker über sein Buch *Afrotopia*: warum „Entwicklung" ein Wort aus dem Kalten Krieg ist, warum die Muriden-Bruderschaft ohne Anwälte wirtschaftet, was Mandela aus Ubuntu machte — und warum der Kontinent, dem man die Zukunft immer nur versprochen hat, sie diesmal selbst entwerfen will.
+> Afrika soll aufhören, den Westen nachzuahmen. Der senegalesische Ökonom, Schriftsteller und Musiker Felwine Sarr sucht die Zukunft des Kontinents in eigenen Quellen. Mit Yves Bossart spricht er über sein Buch *Afrotopia*: warum er dem Wort „Entwicklung“ misstraut, wie eine Bruderschaft auf das gegebene Wort wirtschaftet, was Mandela und die Dorfgerichte von Ruanda gemeinsam haben, und warum eine Utopie Arbeit ist. Am Ende steht ein Wort, für das die Übersetzung ganze Sätze braucht: Tawfekh.
 
 Quelle: [Felwine Sarr – Gehört Afrika die Zukunft? | Sternstunde Philosophie | SRF Kultur](https://www.youtube.com/watch?v=EptpupHJGRo) (26.12.2021, Moderation: [[DenkerVita/Yves Bossart|Yves Bossart]])
 
+*Sarr spricht Französisch, Bossart Deutsch. Die Zitate folgen der deutschen Übersetzung des SRF, der französische Ton liegt darunter und ist nicht zu verstehen.*
+
 > [!info] Wer spricht?
-> **Felwine Sarr** (geb. 1972 in Niodior, Senegal) — senegalesischer Ökonom, Philosoph, Musiker und Schriftsteller. Bis 2020 Wirtschaftsprofessor an der Université Gaston Berger in Saint-Louis, seither Distinguished Professor an der **Duke University**. Mit Achille Mbembe Mitgründer der **Ateliers de la Pensée** in Dakar; mit Bénédicte Savoy Autor des **Sarr-Savoy-Reports** (2018) zur Restitution afrikanischer Kulturgüter. Sein Essay *Afrotopia* (2016) entwarf eine Utopie für den Kontinent aus eigenen Denk- und Wertquellen.
+> **Felwine Sarr** (geb. 1972 auf der Insel Niodior, Senegal) ist Ökonom, Schriftsteller und Musiker. Dreizehn Jahre lehrte er in Saint-Louis im Norden Senegals, seit 2020 an der **Duke University** in den USA. Mit Achille Mbembe gründete er die **Ateliers de la pensée**, mit Bénédicte Savoy schrieb er 2018 den Bericht über die Rückgabe afrikanischer Kulturgüter. Sein bekanntestes Buch ist der Essay *Afrotopia* (2016). Bossart zitiert im Gespräch mehrmals daraus; wir haben das Buch selbst nicht gelesen.
 >
 > → [[DenkerVita/Felwine Sarr|DenkerVita]]
 
@@ -61,237 +66,295 @@ Quelle: [Felwine Sarr – Gehört Afrika die Zukunft? | Sternstunde Philosophie 
 
 ### Das spirituelle Zentrum der Welt
 
-[▶ 4:58](https://www.youtube.com/watch?v=EptpupHJGRo&t=298) — Bossart beginnt mit dem letzten Satz von *Afrotopia*, der kühnsten Behauptung des Buches: Afrika werde das spirituelle Zentrum der Welt sein. Sarr baut die Antwort von weit unten auf. Das Leben ist in Afrika entstanden, die Wiege der Menschheit steht dort, die ältesten menschlichen Zivilisationen sind afrikanisch — und die afrikanischen Völker haben das Leben über enorme Zeiträume in Ordnungen gehalten, die nicht auf materiellen, sondern auf spirituellen Werten beruhen. Mit Frantz Fanon formuliert er das Ziel:
+[▶ 5:02](https://www.youtube.com/watch?v=EptpupHJGRo&t=302) — Bossart beginnt mit dem letzten Satz von *Afrotopia*: Afrika werde das spirituelle Zentrum der Welt sein. Wie er das meine? Sarr fängt weit unten an. Auf diesem Kontinent ist das Leben der Menschen entstanden, und die ältesten Zivilisationen seien afrikanisch. Seine Völker haben über enorme Zeiträume Höhepunkte und Abgründe erlebt und dabei gelernt, zusammenzuleben. Sie haben es verstanden, *„Leben zu schaffen, es zu bewahren, wachsen zu lassen und weiterzugeben“* [▶ 5:54](https://www.youtube.com/watch?v=EptpupHJGRo&t=354). Der Welt von heute fehle eine Utopie. Sie wisse nicht, wie sie aus einer Technik herauskommt, die ihren eigenen Lebensraum beschädigt. Dagegen könne Afrika ein Projekt setzen,
 
-> *„…wie Fanon sagt: mehr Menschlichkeit — die Menschheit auf eine andere Ebene bringen."* [▶ 6:18](https://www.youtube.com/watch?v=EptpupHJGRo&t=378)
+> *„das nicht auf materiellen, sondern spirituellen Werten beruht und, wie Frantz Fanon sagt, mehr Menschlichkeit vorschlägt und die Menschheit auf eine andere Ebene bringt.“* [▶ 6:18](https://www.youtube.com/watch?v=EptpupHJGRo&t=378)
 
-Entscheidend ist, was Sarr unter „spirituell" *nicht* versteht: keine Religion, keine Esoterik. [▶ 7:18](https://www.youtube.com/watch?v=EptpupHJGRo&t=438) — Das Spirituelle könne von der Religion ausgehen, berühre aber alle Bereiche des Seins; mit Blick auf die Etymologie meint es den menschlichen Geist selbst, das „helle Bewusstsein", das es zum Erblühen zu bringen gilt. Die Prophezeiung ist also weniger Mystik als Wette: dass eine Zivilisation, die Sinn, Gemeinschaft und Bewusstsein nie ganz dem Materiellen untergeordnet hat, genau das anzubieten hat, was der durchökonomisierten Moderne fehlt.
+Das Wort hat einen Hof aus Weihrauch, und Bossart fragt nach der Religion. Sarr zieht den Kreis weiter. Das Spirituelle kann von der Religion ausgehen, aber es geht über sie hinaus. Wer sich um das Bewusstsein kümmert und *„seinen hellsten Teil zum Erblühen“* bringt, ist auf einem spirituellen Weg. Das Beste des Menschen in den Dienst der Gemeinschaft zu stellen, ist ein spirituelles Vorhaben [▶ 7:24](https://www.youtube.com/watch?v=EptpupHJGRo&t=444). Gemessen werden soll Fortschritt daran, ob Wirtschaft, Politik, Kultur und Ökologie dem Lebendigen guttun.
 
 > [!note] Eigene Einschätzung
-> Man kann diesen Satz als Kompensationsrhetorik lesen — der ökonomisch schwächste Kontinent erklärt sich zum spirituell reichsten. Aber Sarr entzieht sich dieser Lesart, indem er das Spirituelle säkularisiert: helles Bewusstsein, nicht Weihrauch. Damit wird aus der Prophezeiung ein prüfbares Argument über Wertordnungen — und die Frage dreht sich um: Nicht „kann Afrika aufholen?", sondern „was hat der Westen verloren, das dort noch da ist?"
+> Man kann den Satz vom spirituellen Zentrum als Trost lesen: Wer an Geld arm ist, erklärt sich an Geist für reich. Sarr macht es dieser Lesart schwer, weil er das Spirituelle an eine Aufgabe bindet und nicht an eine Herkunft. Offen bleibt, warum gerade ein Kontinent darin vorangehen soll und woran man es merken würde.
 
 ### Vom Objekt zum Subjekt — das utopische Bewusstsein
 
-[▶ 9:04](https://www.youtube.com/watch?v=EptpupHJGRo&t=544) — Warum fehlt Afrika eine eigene Zukunftsvision? Sarrs Diagnose ist historisch: Seit dem Kolonialismus ist Afrika **Objekt** — Gegenstand fremder Diskurse, Projekte und Fantasien. Man hat den Westen nachgeahmt, aus nachvollziehbaren Gründen, oft gezwungenermaßen. Das utopische Bewusstsein, das er fordert, ist die Umkehrung dieser Blickrichtung: sich die Zeit nehmen, auf die eigene Geschichte und das eigene Wissen zurückzugreifen und daraus eine eigene Synthese zu erstellen — durchaus mit Anleihen, dies aus Lateinamerika, das aus Norwegen, aber verarbeitet auf der eigenen kreativen Grundlage.
+[▶ 9:17](https://www.youtube.com/watch?v=EptpupHJGRo&t=557) — Warum fehlt Afrika eine eigene Vision? Seit dem Kolonialismus, sagt Sarr, ist der Kontinent ein Objekt. Andere werfen ihre Projekte, ihre Fantasien, ihre Ziele auf ihn. Auch das Bild, das Afrikaner von sich selbst hatten, kam von außen. Man hat ihnen gesagt, sie seien unterentwickelt. Jetzt sollen sie sich die Zeit nehmen und selbst überlegen, welche Gesellschaft sie wollen. Borgen ist dabei erlaubt: dies aus Lateinamerika, das aus Norwegen, dazu die eigene Geschichte, und daraus eine eigene Synthese. Nur abgeben lässt sich die Arbeit nicht.
 
-> *„Diese Arbeit kann nicht von anderen getan werden. Es ist nicht an Ihnen zu entscheiden, wohin unsere Träume gehen sollen."* [▶ 10:02](https://www.youtube.com/watch?v=EptpupHJGRo&t=602)
+> *„Diese Arbeit kann nicht von anderen getan werden. Es ist nicht an ihnen zu entscheiden, wohin unsere Träume gehen sollen, wo sie zu Hause sind und wie wir die Welt sehen und deuten.“* [▶ 10:36](https://www.youtube.com/watch?v=EptpupHJGRo&t=636)
 
-Bemerkenswert die Wendung ins Allgemeine: [▶ 11:18](https://www.youtube.com/watch?v=EptpupHJGRo&t=678) — Die Zukunftslosigkeit sei kein afrikanisches Problem. Der Westen selbst lebe in einer Dystopie-Verwaltung — Umweltkatastrophen abwenden, Krisen vermeiden, Krankheiten eindämmen. *„Wir haben kein Projekt mehr, das uns mitreißt — das ist ein großes Problem, das nicht nur Afrika, sondern die ganze Welt betrifft."* Die Utopie-Frage, die Afrika sich stellen muss, ist damit dieselbe, vor der Europa längst kapituliert hat.
+Dann dreht er die Frage um. Die Welt insgesamt gleiche einem Schiff in Seenot, das vom Kurs abgekommen ist. Wer heute „Zukunft“ hört, denkt an Katastrophen, die es zu verhindern gilt: das Klima, die Atomkraft, die nächste Krankheit. *„Wir haben kein Projekt mehr, das uns mitreißt“*, sagt er, und das betreffe die ganze Welt [▶ 11:28](https://www.youtube.com/watch?v=EptpupHJGRo&t=688).
+
+Bossart war erst in zwei Ländern Afrikas, in Madagaskar und Marokko, und fand sie sehr verschieden. Kann man da von „Afrika“ reden? Sarr hält dagegen mit Europa: Auch dort spricht man von gemeinsamen Werten, und der Süden sieht die Welt trotzdem anders als der Norden. Was Afrika verbinde, sei eine Idee, eine gemeinsame jüngere Geschichte und der Wunsch, Knechtschaft und Entfremdung hinter sich zu lassen [▶ 12:31](https://www.youtube.com/watch?v=EptpupHJGRo&t=751). Später wird er praktisch. Am Plan der Afrikanischen Union, der bis 2063 reicht, ist ihm das Wirtschaftliche das Wichtigste: Straßen und Schienen quer durch den Kontinent, offene Grenzen. Eine politische Föderation sei *„ein bislang erfolgloses Projekt, das aber weitergeht“* [▶ 28:30](https://www.youtube.com/watch?v=EptpupHJGRo&t=1710).
 
 > [!question] Weitergedacht
-> Wenn Europa nur noch Katastrophen *verhindert* und nichts mehr *will* — ist dann nicht der Kontinent, der sich eine Utopie noch zutraut, der modernere von beiden?
+> Katastrophen zu verhindern ist auch ein Ziel, und kein kleines. *Was müsste ein Projekt haben, damit es uns mitreißt und trotzdem niemanden unter sich begräbt?*
 
 ### Die Geschichte als Hysterese
 
-[▶ 14:17](https://www.youtube.com/watch?v=EptpupHJGRo&t=857) — Vier bis fünf Jahrhunderte Sklavenhandel — transsaharisch und transatlantisch — und Kolonialismus sind der Zeit vorausgegangen und haben sie geprägt. Sarr greift zu einem Begriff aus seiner ökonometrischen Werkzeugkiste:
+[▶ 14:14](https://www.youtube.com/watch?v=EptpupHJGRo&t=854) — Lässt sich ein solches Trauma überhaupt verarbeiten, will Bossart wissen. Vier oder fünf Jahrhunderte haben der Sklavenhandel, durch die Sahara und über den Atlantik, und der Kolonialismus gedauert. Sarr greift zu einem Wort, das in der Physik und in der Ökonomie zu Hause ist:
 
-> *„Die Geschichte ist eine Hysterese: Ein Trauma tritt auf und hat auch nach seinem Verschwinden dauerhaft Auswirkungen."* [▶ 14:17](https://www.youtube.com/watch?v=EptpupHJGRo&t=857)
+> *„Ein Trauma tritt auf und hat auch nach seinem Verschwinden dauerhafte Auswirkungen. Die Geschichte ist eine Hysterese. Sie wirkt sich auf die Gesellschaften aus, aber man kann sie überwinden.“* [▶ 14:45](https://www.youtube.com/watch?v=EptpupHJGRo&t=885)
 
-Das ist präziser als die übliche Rede von „Nachwirkungen": Hysterese heißt, dass ein System nicht in seinen Ausgangszustand zurückkehrt, wenn die Kraft verschwindet, die es verformt hat. Zugleich zieht Sarr sofort die Gegengrenze: Es sei nicht gut, Afrika auf dieses Trauma zu *reduzieren* — die lange Geschichte des Kontinents ist älter und größer als seine Wunde. Und die Kolonialität sitzt tiefer als Politik und Wirtschaft: [▶ 16:26](https://www.youtube.com/watch?v=EptpupHJGRo&t=986) in Sprache und Wissen. Die Geistes- und Sozialwissenschaften seien aus der Beobachtung nordeuropäischer Gesellschaften hervorgegangen und hätten eine „Kolonialität des Wissens" mit sich gebracht. Darum müssten sie afrikanisiert werden, sagt er ([▶ 17:26](https://www.youtube.com/watch?v=EptpupHJGRo&t=1046)).
+Ein verbogenes Blech springt nicht zurück, nur weil die Hand loslässt; so könnte man es übersetzen (unser Bild). Die Kolonialzeit ist vorbei, das Ungleichgewicht steckt noch im Denken, in der Wirtschaft, in der Politik. Trotzdem zieht er eine Grenze, und sie ist ihm wichtig. Afrika hat eine lange Geschichte, auch eine ohne diese Wunde. *„Das Trauma darf nicht zur Ontologie werden“*, sagt er, es darf also nicht bestimmen, was man ist [▶ 15:49](https://www.youtube.com/watch?v=EptpupHJGRo&t=949). Geheilt werden könne es nur von den Gesellschaften selbst, und das dauere Generationen.
+
+Wo man die Kolonialherren noch im eigenen Kopf findet? In der Sprache und im Wissen, sagt Sarr. Mathematik gilt überall. Die Soziologie Durkheims und Max Webers aber ist aus dem Blick auf nordeuropäische Gesellschaften entstanden. Sarr nennt das die Kolonialität des Wissens. Sie hilft wenig, ein Dorf in der Casamance zu verstehen, im Süden Senegals, mit seinen Sitten, seinem Glauben, seinen Mythen [▶ 16:57](https://www.youtube.com/watch?v=EptpupHJGRo&t=1017). Die Sozial- und Geisteswissenschaften müssten darum afrikanisiert werden.
 
 ### Biko und Ruanda — die Politisierung
 
-[▶ 18:26](https://www.youtube.com/watch?v=EptpupHJGRo&t=1106) — Bossart fragt nach dem Erweckungserlebnis, und Sarr nennt zwei. Mit vierzehn sah er den Film über Südafrika und **Steve Biko**, den Begründer der Black-Consciousness-Bewegung, der im Gefängnis zu Tode gefoltert wurde — der Moment, sagt er, in dem er verstand, dass er sein Leben auf dieses Projekt ausrichten muss. Das zweite Ereignis kam per Post: [▶ 19:53](https://www.youtube.com/watch?v=EptpupHJGRo&t=1193) Während des Völkermords in **Ruanda** — drei Monate, in denen das Morden tausende Tote pro Tag forderte, während es die Welt kaum kümmerte — war Sarrs Vater als Militär vor Ort und beschrieb ihm die Lage in Briefen. Die Biografie erklärt die Doppelnatur seines Denkens: Black Consciousness lieferte die affirmative Spur (Selbstbild, Würde, eigene Quellen), Ruanda die dunkle (was geschieht, wenn eine Weltordnung afrikanisches Leben für verzichtbar hält).
+[▶ 18:30](https://www.youtube.com/watch?v=EptpupHJGRo&t=1110) — Gab es einen Moment, in dem er begriff, worauf er sein Leben ausrichten muss? Zwei, sagt Sarr. Der erste war ein Film. Als Junge, mit vierzehn oder fünfzehn, sah er in Dakar *Amok*, über Südafrika und über Steve Biko, *„der im Gefängnis gefoltert wurde und verstarb“* *(ob Biko in diesem Film vorkommt, ist unklar → [[#Faktencheck|Faktencheck]])*. Von der Apartheid hatte er vage gehört. Jetzt verstand er, was das Wort heißt [▶ 19:08](https://www.youtube.com/watch?v=EptpupHJGRo&t=1148).
+
+Der zweite kam mit der Post. 1994 studierte er in Frankreich, im zweiten Jahr Wirtschaft. Um ihn herum sprach man über die Fußball-Weltmeisterschaft und den Tod des Rennfahrers Ayrton Senna. Sein Vater war mit den Truppen der Vereinten Nationen in Ruanda und schrieb ihm Briefe. Dort geschah ein Völkermord, der *„drei Monate lang 10'000 Tote pro Tag“* forderte, sagt Sarr, und niemanden kümmerte es [▶ 19:35](https://www.youtube.com/watch?v=EptpupHJGRo&t=1175). Danach dachte er über *„den Wert unseres Lebens“* nach.
+
+Die Wirtschaft hatte er aus Vernunft gewählt, sie könnte dem Kontinent nützen. Lieber hätte er Philosophie studiert [▶ 21:12](https://www.youtube.com/watch?v=EptpupHJGRo&t=1272). Auch die *Ateliers de la pensée*, die Denkwerkstatt, die er mit Achille Mbembe gründete, leitet er aus diesen beiden Erlebnissen her: Bevor man handelt, muss man verstehen, was geschehen ist.
 
 ### „Entwicklung" — ein Wort aus dem Kalten Krieg
 
-[▶ 21:53](https://www.youtube.com/watch?v=EptpupHJGRo&t=1313) — Der Ökonom Sarr demontiert den Zentralbegriff seiner eigenen Disziplin. „Entwicklung" sei hochproblematisch, *„weil man alles in ihn einpacken kann — er bedeutet alles und nichts."* Seine Begriffsgeschichte: Nach dem Zweiten Weltkrieg stellte sich Präsident **Truman** die Frage, wie die entkolonialisierten Nationen im Wettbewerb mit dem Ostblock in den Kreis der amerikanischen Verbündeten eingegliedert werden könnten — man lockte sie mit der Aussicht auf Wohlstand. „Entwicklung" ist also kein neutrales Maß, sondern ein geopolitisches Rekrutierungsinstrument, das eine bestimmte historische Antwort des Westens zur einzig richtigen für alle Menschen zu jeder Zeit erklärt. [▶ 23:28](https://www.youtube.com/watch?v=EptpupHJGRo&t=1408) — Was an einem Ort funktioniert, muss anderswo nicht greifen, weil Kontext, Soziologie und Beziehungsgeflechte andere sind.
+[▶ 22:22](https://www.youtube.com/watch?v=EptpupHJGRo&t=1342) — „Entwicklung“ klingt nach Kindern, die größer werden. Sarr misstraut dem Wort, denn es *„bedeutet alles und nichts“*. Und es hat eine Geschichte. Nach dem Zweiten Weltkrieg habe sich Präsident Truman gefragt, wie er die neu entkolonialisierten Länder auf die Seite der USA ziehen könne, bevor der Ostblock es tut. Man lockte sie mit Wohlstand, falls sie dem amerikanischen Modell folgten [▶ 22:36](https://www.youtube.com/watch?v=EptpupHJGRo&t=1356) *(die Rede sagt das so nicht, und 1949 waren erst wenige Länder unabhängig → [[#Faktencheck|Faktencheck]])*. In dem Wort stecke seither eine Annahme: Der Weg Europas und Amerikas sei der einzige, auf dem Menschen satt und sicher werden.
 
-Dieselbe Logik trifft die Entwicklungshilfe: [▶ 25:13](https://www.youtube.com/watch?v=EptpupHJGRo&t=1513) — Sie habe Menschen in Handlungsunfähigkeit getränkt: Wer in der Not Hilfe liefert, ohne die Selbstverantwortung der Empfänger zu stärken, zerstört die Fähigkeit zum Aufbau eigener Lösungen.
+> *„Man kann sich gegenseitig inspirieren, aber es ist falsch zu behaupten, die Antwort des Westens zu einem bestimmten Zeitpunkt seiner Geschichte wäre die einzig richtige für alle Menschen, zu jeder Zeit und an jedem Ort.“* [▶ 23:37](https://www.youtube.com/watch?v=EptpupHJGRo&t=1417)
 
-> *„Nicht Mitleidsobjekt, sondern in erster Linie Subjekt der eigenen Geschichte sein wollen — dieses psychologische Verhältnis verändert die Dinge."* [▶ 26:04](https://www.youtube.com/watch?v=EptpupHJGRo&t=1564)
+Von hier ist es nicht weit zur Hilfe. Bossart spielt die Ökonomin Dambisa Moyo ein, die aus Sambia stammt; *Dead Aid* heißt ihr Buch. Ihr Einwand: Die Hilfe kennt keinen Punkt, an dem sie aufhört. Sarr stimmt zu und geht weiter. Der Hilfsgedanke habe *„offensichtlich versagt“* [▶ 25:03](https://www.youtube.com/watch?v=EptpupHJGRo&t=1503) *(so pauschal gibt es die Forschung nicht her → [[#Faktencheck|Faktencheck]])*. Wer in der Not für jedes Problem eine fertige Lösung bringt, nimmt den Empfängern die Übung, selbst welche zu finden. Geht die Hilfe, ist das Problem wieder da. Er leiht sich dafür ein Wort der Politikwissenschaftlerin Nadine Machikou aus Kamerun: Afrika werde zum Objekt eines mitleidigen Imperialismus [▶ 25:42](https://www.youtube.com/watch?v=EptpupHJGRo&t=1542). Man muss *„Nein danke“* sagen können.
+
+> *„Dieses psychologische Verhältnis, steuerndes Subjekt zu sein und dem Angebot der Solidarität etwas entgegenzusetzen, verändert die Dinge radikal.“* [▶ 26:07](https://www.youtube.com/watch?v=EptpupHJGRo&t=1567)
 
 > [!note] Eigene Einschätzung
-> Die Truman-Genealogie ist Sarrs stärkster analytischer Zug im Gespräch — sie verwandelt ein scheinbar technisches Wort in ein historisches Dokument. Man muss ihm nicht in jeder Konsequenz folgen (Impfkampagnen und Schulbauten sind keine Rekrutierungstricks), aber der Kern hält: Wer „Entwicklung" sagt, hat das Ziel schon definiert, bevor der andere sprechen durfte. Das ist dieselbe Figur wie beim Wissen — Kolonialität versteckt sich am liebsten in Begriffen, die nach Fürsorge klingen.
+> Wer ein Wort zurückverfolgt, sieht, was es mitschleppt. Das macht Sarr hier gut. Aber aus der Geschichte eines Wortes folgt noch nicht, was eine Impfung wert ist. Wer die Hilfe abschaffen will, findet in „offensichtlich versagt“ ein bequemes Argument, und er muss dafür kein Freund Afrikas sein. Sarr fragt, wer entscheidet. Die Antwort „also gar nichts mehr geben“ steht nicht in diesem Gespräch.
 
 ### Die Ökonomie der Beziehung — die Muriden und das informelle Paradox
 
-[▶ 29:04](https://www.youtube.com/watch?v=EptpupHJGRo&t=1744) — Bossart will es konkret: Was sind sie denn, die „genuin afrikanischen Werte"? Sarrs Antwort beginnt mit einer Selbstwarnung — hier müsse man aufpassen. Authentisch afrikanische Werte stünden nicht nur Afrikanern zur Verfügung; jede Gesellschaft produziere kontextbezogene Antworten, die kulturprägend, aber *verhandelbar und dynamisch* seien. Kein Wesenskern, keine Essenz — Werte als Antworten auf Umwelten, die auch anderen offenstehen.
+[▶ 29:11](https://www.youtube.com/watch?v=EptpupHJGRo&t=1751) — *Der Homo africanus ist kein Homo oeconomicus*, liest Bossart aus dem Buch vor und will wissen, was denn die echten afrikanischen Werte seien. *„Hier muss man aufpassen“*, sagt Sarr. Solche Werte gehören nicht Afrika allein. Jede Gesellschaft gibt Antworten auf ihre Umwelt, auf Hitze oder Kälte, und diese Antworten sind *„verhandelbar und dynamisch“* [▶ 29:50](https://www.youtube.com/watch?v=EptpupHJGRo&t=1790). Mit einem angeborenen Wesen dürfe man das nicht verwechseln. Eine Antwort des Kontinents sei, die Wirtschaft ins Zusammenleben einzubetten. Wer tauscht, stellt auch eine Beziehung her.
 
-Dann das Lehrstück: die **Muriden**, eine senegalesische Sufi-Bruderschaft mit eigener Wirtschaftskultur. [▶ 33:28](https://www.youtube.com/watch?v=EptpupHJGRo&t=2008) — Auf Basis des gegebenen Wortes wird gewirtschaftet, ohne Anwälte, Garantien und Hypotheken — und das Geschäft verläuft reibungsloser als in Handelssystemen, die nicht auf Vertrauen gründen. Sarr dreht den Vergleich gegen den Westen: Was passiert, wenn dort das Vertrauen kippt, haben Finanz- und Bankenkrisen gezeigt — ein Bank-Run ist nichts anderes als der Moment, in dem ein vertrauensloses System seine eigene Fiktion einholt. Der *homo africanus*, sagt er mit seinem Buch, ist kein *homo oeconomicus*: Der Austausch schafft nicht nur Güterbewegung, sondern Beziehungen — eine Ökonomie, die über das Ökonomische hinausgeht.
+Das Wort dafür, relationale Ökonomie, hat er von dem Ökonomen Maurice Obadia, wie Bossart erinnert. Das Beispiel aus dem Buch sind die **Muriden**, eine Sufi-Bruderschaft in Senegal, ihr geistlicher Führer war Amadou Bamba. Ein Muride will in den USA einen Handel anfangen. Er geht nicht zur Bank. Die Bruderschaft gibt ihm Ware und Kapital und verlangt keine Sicherheit.
 
-[▶ 36:16](https://www.youtube.com/watch?v=EptpupHJGRo&t=2176) — Und dann das Paradox, das er selbst so nennt: Es ist die sogenannte **informelle** Wirtschaft — nicht die dominante neoliberale —, welche die Afrikaner tatsächlich ernährt. Sarr will sie weder idealisieren noch zum Fetisch machen, sondern ihre Stärken und Schwächen erkennen: auf den Stärken aufbauen, die Schwächen abmildern — statt sie abzuschreiben, nur weil sie dem Mainstream-Modell nicht folgt. Diese Systeme hätten *„eine eigene Rationalität und Gültigkeit"*.
+> *„An die Stelle eines Vertrags tritt das gegebene Wort. So brauche ich keine Anwälte, Garantien und Hypotheken.“* [▶ 33:24](https://www.youtube.com/watch?v=EptpupHJGRo&t=2004)
+
+Das spart Kosten, und das Geschäft läuft glatter, sagt Sarr. Dass ein Handel ohne Vertrauen nicht trägt, hätten die Bankenkrisen gezeigt: Fürchten die Leute um ihr Geld, laufen alle gleichzeitig zum Schalter, und die Bank bricht zusammen [▶ 33:47](https://www.youtube.com/watch?v=EptpupHJGRo&t=2027).
+
+Bossart zweifelt. In einer kleinen Gruppe geht das, aber in einem ganzen Land? Sarr gibt keine fertige Antwort. Ob es sich vergrößern lässt und was dabei verloren geht, müssten die Sozialwissenschaften herausfinden. *„Noch liegen diese Antworten nicht vor“* [▶ 35:24](https://www.youtube.com/watch?v=EptpupHJGRo&t=2124).
+
+Dann die Straßenhändler und alle, die keine Steuern zahlen und kein Konto haben. Bossart nennt die Zahlen aus dem Buch: sechzig Prozent der Arbeit informell, fünf Prozent der Menschen mit Bankkonto *(beide Zahlen sind zu niedrig → [[#Faktencheck|Faktencheck]])*. Sarr sieht darin ein *„großes Paradox“*. Was die Afrikaner ernährt, ist diese Wirtschaft und nicht die, über die alle reden [▶ 36:30](https://www.youtube.com/watch?v=EptpupHJGRo&t=2190). Schon das Wort „informell“ sei falsch, denn sie hat Regeln, nur andere. Verklären will er sie nicht. Man solle ihre Stärken ausbauen und ihre Schwächen mildern, statt die Menschen so schnell wie möglich aus ihr herauszuholen [▶ 37:22](https://www.youtube.com/watch?v=EptpupHJGRo&t=2242).
+
+> [!note] Eigene Einschätzung
+> Ohne Garantie ist dieser Kredit nicht, die Garantie ist die Gemeinschaft. Wer nicht zahlt, verliert sein Ansehen, seine Brüder und den nächsten Kredit. In einem Vortrag in Wien zählte Sarr 2019 zu dieser Kultur auch den Gehorsam gegenüber dem geistlichen Führer, der viele Hände für gemeinsame Arbeiten rufen kann ([Vortrag 2019](https://tippingpoint.net/prosperity/)). Er meinte das als Lob. Man kann darin auch den Preis sehen. Ein linker Blog hielt schon dem Buch vor, es verliere kein Wort über Arm und Reich unter den Muriden ([izindaba 2020](https://www.izindaba.info/2020/06/25/falwine-sarr-afrotopia/)).
 
 > [!question] Weitergedacht
-> Die Vertrauensökonomie der Muriden funktioniert in einer Gemeinschaft, die sich kennt und einen gemeinsamen Heiligen hat. Skaliert Vertrauen — oder ist die anonyme Vertragsgesellschaft genau das, was entsteht, *wenn* man Wirtschaft über den Kreis der Bekannten hinaus treiben will?
+> Ein Kredit ohne Vertrag kostet keinen Anwalt. *Aber was geschieht mit dem, der ihn nicht zurückzahlen kann, wenn sein Gläubiger zugleich seine Gemeinde ist?*
 
 ### Ubuntu — Mandela und die Rehabilitierung der Utopie
 
-[▶ 38:44](https://www.youtube.com/watch?v=EptpupHJGRo&t=2324) — Als vorkoloniale Inspirationsquelle nennt Sarr **Nelson Mandela** und die Ubuntu-Philosophie der Bantu-Völker, insbesondere der Xhosa: *„Ich bin, weil wir sind."* Nach dem Ende der Apartheid drohte ein Krieg der Kulturen und Rassen — Mandela stellte die im westlichen Recht verankerte Unverjährbarkeit der Apartheid-Verbrechen zur Disposition und brachte stattdessen Ubuntu ein. [▶ 40:29](https://www.youtube.com/watch?v=EptpupHJGRo&t=2429) — Nicht alle Probleme seien damit gelöst, aber es war eine humanistische Moralphilosophie, die einen Krieg gegen die ehemaligen Herrscher vermied und *weiter ging als das damalige Völkerrecht*. Sarr ergänzt das ruandische Beispiel: Wo die klassische Justiz in zwanzig Jahren nur einen Bruchteil der Täter aburteilen konnte, wurde eine traditionelle Form der Gemeinschaftsjustiz wiederbelebt — Schuldeingeständnis vor der Gemeinschaft statt Aktenberg.
+[▶ 38:45](https://www.youtube.com/watch?v=EptpupHJGRo&t=2325) — Als Vorbild nennt Bossart, wieder aus dem Buch, **Nelson Mandela** und einen Satz aus dem südlichen Afrika: *„Ich bin, weil wir sind.“* Ubuntu. Sarr nimmt den Faden auf. Nach der Apartheid hätte es Krieg geben können. Mandela habe darum etwas zur Disposition gestellt, was im westlichen Recht feststehe, nämlich dass solche Verbrechen nie verjähren [▶ 39:26](https://www.youtube.com/watch?v=EptpupHJGRo&t=2366). Ubuntu habe die Wahrheits- und Versöhnungskommission inspiriert und sei in die neue Verfassung eingeflossen *(in der Verfassung von 1996 fehlt das Wort, und die Amnestie war auch ein Handel → [[#Faktencheck|Faktencheck]])*. *„Natürlich sind damit nicht alle Probleme gelöst“*, sagt er. Aber diese Philosophie habe geholfen, Rache zu vermeiden, und sei *„viel weiter als das damalige Völkerrecht“* gegangen [▶ 40:46](https://www.youtube.com/watch?v=EptpupHJGRo&t=2446).
 
-Auf Bossarts Einwand, das klinge nach sozialistischer Utopie, antwortet Sarr mit einer Begriffsrettung:
+Das zweite Beispiel liegt in Ruanda. Zehntausende saßen wegen des Völkermords in den Gefängnissen. Die internationale Justiz habe in zwanzig Jahren *„gerade mal 70 Verbrecher“* abgeurteilt. Für die anderen belebte man eine alte Form wieder, die **Gacaca**, ein Gericht auf der Wiese. Die Gemeinschaft hört den Täter an, er gesteht, er macht wieder gut, sie nimmt ihn auf. So seien viele freigekommen, die Organisatoren ausgenommen [▶ 41:14](https://www.youtube.com/watch?v=EptpupHJGRo&t=2474) *(die meisten Strafen für Gewalttaten waren Haft → [[#Faktencheck|Faktencheck]])*.
 
-> *„Eine Utopie ist kein süßer Traum, sondern ein Prozess der sozialen Transformation."* [▶ 42:29](https://www.youtube.com/watch?v=EptpupHJGRo&t=2549)
+Klingt das nicht nach einer sozialistischen Utopie, fragt Bossart. Da wird Sarr grundsätzlich.
 
-Die totalitären kommunistischen Projekte seien keine Utopien gewesen, sondern Dystopien. Und es gehe nicht um Rückkehr in die Vergangenheit: [▶ 43:14](https://www.youtube.com/watch?v=EptpupHJGRo&t=2594) — Die Frage sei, ob die Humanismen der afrikanischen Gesellschaften eine *Ressource* sind — Mechanismen, die seit langem funktionieren und die man verbessern, aktualisieren, neu einsetzen kann. Ubuntu sei nicht dasselbe wie Sozialismus, sondern gehe darüber hinaus.
+> *„Der Begriff Utopie muss rehabilitiert werden. Eine Utopie ist kein süßer Traum, sondern ein Prozess der sozialen Transformation.“* [▶ 42:46](https://www.youtube.com/watch?v=EptpupHJGRo&t=2566)
+
+Sie ist ein Ort, den es noch nicht gibt und auf den man hinarbeitet. Die totalitären Mythen des Kommunismus seien Dystopien gewesen. Und „Sozialismus“? Eine europäische Brille. Wer das Eigene immer erst mit etwas Fremdem vergleichen muss, sei noch nicht frei. Es gibt ja Wörter: Ubuntu, oder Teranga, die Gastfreundschaft [▶ 43:54](https://www.youtube.com/watch?v=EptpupHJGRo&t=2634). Ubuntu sei nicht dasselbe wie Sozialismus, es gehe darüber hinaus. Zurück in die Vergangenheit will er nicht. Er sucht dort nach Mechanismen, *„die seit Langem funktionieren und die man wieder einsetzen, verbessern, aktualisieren kann“* [▶ 43:41](https://www.youtube.com/watch?v=EptpupHJGRo&t=2621).
 
 > [!note] Eigene Einschätzung
-> Hier liegt der feine Unterschied zu jeder Romantik: Sarr behandelt Tradition wie ein Ingenieur einen bewährten Mechanismus — prüfen, warten, weiterentwickeln — nicht wie ein Priester eine Reliquie. Dass ausgerechnet die Ubuntu-Amnestie *über* das westliche Völkerrecht hinausging (statt hinter ihm zurückzubleiben), ist sein stärkster Beleg: Der „vormoderne" Mechanismus war der modernere. Die Grenze bleibt sichtbar — die Wahrheitskommission hat Gerechtigkeit gegen Frieden getauscht, und die Opfer haben den Preis bezahlt. Sarr sagt das selbst: nicht alle Probleme gelöst.
+> Sarr geht an die Tradition heran wie ein Handwerker an ein altes Werkzeug: Taugt es noch, kann man es schärfen? Das gefällt uns. Gerade darum muss man auch hinsehen, was es im Gebrauch getan hat. In Südafrika und Ruanda war das alte Werkzeug zum guten Teil neu, und wer die Rechnung bezahlte, waren oft die Opfer. In Südafrika bekamen sie Wahrheit statt eines Urteils, und manche wollten beides. In Ruanda mussten sie vor den eigenen Nachbarn aussagen. Dass es anders vielleicht Krieg gegeben hätte, bleibt ein starkes Argument. Beweisen kann es niemand.
 
 ### China und die Verträge — Beziehung statt Rettung
 
-[▶ 45:29](https://www.youtube.com/watch?v=EptpupHJGRo&t=2729) — Der SRF-Einspieler liefert die Zahlen der neuen Abhängigkeit: die Bahnstrecke Nairobi–Mombasa, zu 90 % von chinesischen Banken finanziert; die chinesische Schuhfabrik bei Addis Abeba, deren Arbeiter einen Bruchteil der chinesischen Löhne erhalten; China als größter Handelspartner des Kontinents. Sarrs Antwort verschiebt die Frage charakteristisch: [▶ 47:01](https://www.youtube.com/watch?v=EptpupHJGRo&t=2821) — Es gehe nicht um China, sondern um die *Beziehungen Afrikas zum Rest der Welt* — zu Europa, China, der Türkei, Russland. Der Kontinent müsse eigene Verhandlungskapazitäten aufbauen, über ein Jahrzehnt investieren, und Verträge aushandeln, *„die nicht räuberisch, sondern fair sind — aber diese Aufgabe müssen wir allen gegenüber erfüllen: China wie Westeuropa."* [▶ 48:55](https://www.youtube.com/watch?v=EptpupHJGRo&t=2935)
+[▶ 45:12](https://www.youtube.com/watch?v=EptpupHJGRo&t=2712) — Ein Einspielfilm: Der „rote Drache“ greife nach Afrika. Eine Bahn von Nairobi nach Mombasa, zu neunzig Prozent von chinesischen Banken bezahlt, zurückzuzahlen in vier Jahren. Eine Schuhfabrik bei Addis Abeba, 50 Euro Lohn im Monat statt 500 wie in China *(die Kredite laufen viel länger → [[#Faktencheck|Faktencheck]])*. Was hält Sarr davon?
 
-Dahinter die größere Ordnung: [▶ 49:55](https://www.youtube.com/watch?v=EptpupHJGRo&t=2995) — WTO und die internationalen Institutionen spiegelten das Kräftegleichgewicht von 1945, nicht die heutige Dynamik der Welt; Asien und Afrika hätten nicht den Platz, der ihnen zusteht. Kein antiwestlicher Reflex, kein prochinesischer — sondern die nüchterne Position eines Verhandlers, der weiß, dass Symmetrie nicht geschenkt, sondern aufgebaut wird.
+Ihn amüsiert die Sorge. Ausgerechnet die Europäer weisen auf das schiefe Verhältnis hin, *„obwohl sie selbst seit Jahrhunderten ein asymmetrisches Verhältnis zu Afrika pflegen“* [▶ 47:20](https://www.youtube.com/watch?v=EptpupHJGRo&t=2840).
+
+> *„Die Afrikaner sind nicht dumm. Sie wissen sehr wohl, dass dieses Verhältnis asymmetrisch ist. Zwischen Pest und Cholera versucht man, das kleinere Übel zu wählen.“* [▶ 47:34](https://www.youtube.com/watch?v=EptpupHJGRo&t=2854)
+
+China baue Brücken, stelle keine *„unerfüllbaren Geldforderungen“*, mische sich nicht in die Politik ein und bediene kurzfristige Bedürfnisse [▶ 47:45](https://www.youtube.com/watch?v=EptpupHJGRo&t=2865) *(in den Verträgen steht mehr → [[#Faktencheck|Faktencheck]])*. Auf Dauer will Sarr aber keine Wahl zwischen zwei Übeln. Wer nicht länger ausgebeutet werden will, müsse über ein Jahrzehnt eigene Fähigkeiten aufbauen und Verträge aushandeln, *„die nicht räuberisch, sondern fair sind“*. Das gelte gegenüber allen: China, Westeuropa, der Türkei, Russland, auch gegenüber einem mächtigen Nachbarn in Afrika [▶ 48:48](https://www.youtube.com/watch?v=EptpupHJGRo&t=2928). Denn alle kommen wegen derselben Dinge, wegen der Rohstoffe, des Landes und der jungen Kundschaft.
+
+Auch die Regeln des Welthandels und die Institutionen müssten neu verhandelt werden. Sie stammten aus dem Kräfteverhältnis nach dem Zweiten Weltkrieg, und Asien und Afrika hätten darin nicht den Platz, der ihnen zustehe [▶ 49:54](https://www.youtube.com/watch?v=EptpupHJGRo&t=2994).
 
 ### Restitution — der Bogen zu den Ahnen
 
-[▶ 50:42](https://www.youtube.com/watch?v=EptpupHJGRo&t=3042) — Zum Schluss die Kultur, und Sarr zitiert den eigenen Satz aus *Afrotopia*: *„Wenn es einen Bereich gibt, in dem die Ausstrahlungskraft Afrikas vollkommen intakt geblieben ist, dann ist es der Bereich der Kultur."* Genau deshalb wiegt der Raub so schwer. Seine Begründung der Restitution ist nicht juristisch, sondern zivilisationstheoretisch: [▶ 51:27](https://www.youtube.com/watch?v=EptpupHJGRo&t=3087) — Zukunft braucht Herkunft; um voranzukommen, müssen sich Gesellschaften von den kreativen Werken ihrer Ahnen inspirieren lassen und den Bogen zum Alten spannen können. [▶ 52:49](https://www.youtube.com/watch?v=EptpupHJGRo&t=3169) — Aus den Schöpfungen früherer Zeiten entsteht neue Kreativität; beraubt man eine Gesellschaft ihrer kreativen und spirituellen Werke, durchtrennt man die Übertragungskette — ihr fehlt der fruchtbare Boden früherer Generationen.
+[▶ 50:38](https://www.youtube.com/watch?v=EptpupHJGRo&t=3038) — *„Wenn es einen Bereich gibt, in dem die Ausstrahlungskraft Afrikas vollkommen intakt geblieben ist, dann ist es der Bereich der Kultur“*, liest Bossart aus dem Buch. Dann fragt er nach dem Auftrag, der Sarr bekannt gemacht hat: dem Bericht für Emmanuel Macron über die Kulturgüter, die in der Kolonialzeit aus Afrika in die Museen Frankreichs kamen, geschrieben mit der Kunsthistorikerin Bénédicte Savoy. Warum sind diese Dinge so wichtig?
 
-Das letzte Konzept des Gesprächs schließt den Kreis zur Ökonomiekritik: [▶ 55:57](https://www.youtube.com/watch?v=EptpupHJGRo&t=3357) — **Wohlsein** statt Wohlstand, ein Wohlbefinden, das über das am BIP gemessene wirtschaftliche Wohlergehen hinausgeht. Es ist dasselbe Wort, mit dem Tsitsi Dangarembga in derselben Sendereihe vier Jahre später antworten wird — der Faden, der Sarrs Utopie mit ihrer Praxis-Ethik verbindet.
+Sarrs Antwort führt erst einmal nach Europa. Nach dem Mittelalter sahen Europas Künstler auf die Antike. Michelangelo hat sie nicht kopiert, er hat sich an ihr entzündet und Neues gemacht. Keine Gesellschaft entsteht aus sich selbst [▶ 52:03](https://www.youtube.com/watch?v=EptpupHJGRo&t=3123). Man stelle sich die jungen Künstler und Designer Afrikas vor, sagt er später, wenn sie die Kreativität ihrer Ahnen vor Augen haben [▶ 54:19](https://www.youtube.com/watch?v=EptpupHJGRo&t=3259). Noch stehen viele dieser Werke in Paris in einer Vitrine.
+
+> *„Aus den Schöpfungen früherer Zeiten entsteht neue Kreativität. Alle Gesellschaften funktionieren so. Wenn man eine Gesellschaft ihrer kreativen und spirituellen Werke beraubt, unterbricht man diese Übertragungskette.“* [▶ 53:00](https://www.youtube.com/watch?v=EptpupHJGRo&t=3180)
+
+Europa hat von diesem Feuer schon genommen. Picasso, Vlaminck und Derain waren von afrikanischen Masken *„völlig überwältigt und elektrisiert“* [▶ 54:13](https://www.youtube.com/watch?v=EptpupHJGRo&t=3253). Und dann dreht Sarr den Spieß um, mit einer einzigen Frage: *„Können Sie sich all die Gemälde der französischen Kirchen im Senegal vorstellen?“* [▶ 55:15](https://www.youtube.com/watch?v=EptpupHJGRo&t=3315)
+
+### Tawfekh — das Wort am Schluss
+
+[▶ 55:33](https://www.youtube.com/watch?v=EptpupHJGRo&t=3333) — Zuletzt holt Bossart ein Wort aus dem Buch, das er kaum aussprechen kann: **Tawfekh**. Über die Zukunft, schreibt Sarr, solle man auch in der eigenen Sprache nachdenken. Es heißt Wohlbefinden, sagt Sarr, aber es meint mehr als das, was sich am Bruttoinlandsprodukt ablesen lässt, und auch mehr als Wohlsein. Es ist *„eine Art Frieden der Seele und des Geistes“*, und er kommt erst, wenn *„die wirtschaftlichen Bedürfnisse gestillt und die Fragen des Geistes und der Seele gelöst sind“* [▶ 55:57](https://www.youtube.com/watch?v=EptpupHJGRo&t=3357).
+
+> *„Tawfekh ist umfassender als Wohlbefinden, Entwicklung, Fortschritt oder Wachstum.“* [▶ 56:26](https://www.youtube.com/watch?v=EptpupHJGRo&t=3386)
+
+Am Anfang des Streits stand ein verdächtiges Wort, „Entwicklung“. Am Ende steht eines, das an seine Stelle treten könnte. In einem einzigen deutschen Wort geht es nicht auf.
+
+---
+
+## Was seither geschah
+
+*Stand: 1. Januar 2027. Das Gespräch ist fünf Jahre alt.*
+
+**Die Hilfe aus den USA brach weg, ohne Plan.** Moyo beklagte, es gebe keinen Ausstieg. 2025 kam einer binnen Wochen: Die USA strichen 83 Prozent der Programme ihrer Entwicklungsbehörde USAID ([Al Jazeera 2025](https://www.aljazeera.com/news/2025/3/10/rubio-announces-83-percent-of-usaid-contracts-cancelled-under-trump)). In Sambia, Moyos Geburtsland, hat eine Studie gemessen, was geschah. In den Provinzen, die USAID versorgt hatte, starben zehn bis fünfzehn Monate danach 26 Prozent mehr HIV-Patienten in Behandlung, als nach dem Vergleich mit den übrigen Provinzen zu erwarten war ([Figueiredo Walter u. a. 2026](https://www.nber.org/papers/w36054), Arbeitspapier, noch nicht begutachtet; einer der Autoren war bis Februar 2025 Chefökonom von USAID). Sambias Präsident Hichilema hatte gleich nach dem Stopp gesagt, die Folgen seien kaum zu überschätzen. Irgendwann sei er aber wohl unvermeidlich gewesen, und eigenes Wirtschaften sei überfällig ([Anadolu 2025](https://www.aa.com.tr/en/africa/zambias-president-calls-usaid-funding-freeze-a-wake-up-call-for-africa/3484687)). Beides passt zu Sarrs Gespräch: Die Hilfe rettete Leben, und wer von einer fremden Unterschrift abhängt, hat keinen Boden unter den Füßen (unsere Einordnung).
+
+**China verleiht kaum noch.** 2024 vergab es in Afrika nur noch 2,1 Milliarden Dollar an neuen Krediten ([Boston University 2026](https://www.bu.edu/gdp/files/2026/01/GCI-PB-28-CLA-2026-EN.pdf)). Kenia ließ seine Bahnkredite 2025 auf Yuan umstellen und danach bis 2040 strecken ([Eastleigh Voice](https://eastleighvoice.co.ke/national/257826/kenya-extends-sgr-loan-repayment-to-2040-after-deal-with-china-to-ease-repayment)). Seit Mai 2026 erhebt China auf Waren aus 53 afrikanischen Staaten keine Zölle mehr, bei manchen Waren nur bis zu einer Höchstmenge und für zwanzig der Länder vorerst bis April 2028 ([China Insights 2026](https://china-insights.org/2026/05/china-extends-zero-tariff-access-to-all-53-african-partners/)). Ausgenommen ist Eswatini, das Taiwan anerkennt. Afrikas Handelsdefizit mit China lag 2025 bei 102 Milliarden Dollar, so hoch wie nie ([Ecofin 2026](https://www.ecofinagency.com/news/1602-52922-china-to-scrap-tariffs-on-imports-from-53-african-partners-from-may-1)).
+
+**Frankreich hat ein Gesetz.** Seit dem Bericht sind 28 Stücke zurückgekehrt, nach Benin, nach Senegal und an die Côte d'Ivoire, nur über eigens beschlossene Gesetze. Seit Mai 2026 kann Frankreich geraubte Kulturgüter per Dekret zurückgeben, auf Antrag eines Staates ([Gesetzestext](https://www.senat.fr/leg/tas25-105.html)). Die Regeln dafür gelten erst seit dem 6. Dezember ([Fournol](https://fournol-associes.com/marche-de-lart/restitution-biens-culturels-decret-2026/)). Ein neuer Fall war bis zum Jahreswechsel noch nicht bekannt. Mehr dazu in der [[DenkerVita/Felwine Sarr#Was aus dem Bericht wurde|Vita]].
+
+**Und Sarr?** In *La fabrique du présent* fragt er seit April 2026, wie aus Utopien Taten werden ([Verlag Jimsaan](https://www.editionsjimsaan.com/la-fabrique-du-present)). In einem Interview dazu spricht er manches an, was Kritiker in *Afrotopia* vermissten: die Macht, die Eliten, die Männer ([Afrique Magazine 2026](https://afriquemagazine.com/felwine-sarr-d-un-bout-l-autre-de-l-afrique-les-questions-restent-les-memes)). Die Einwände und seine Antworten stehen in der [[DenkerVita/Felwine Sarr#Einwände|Vita]].
 
 ---
 
 ## Faktencheck
 
-> [!success] Bestätigt — Sarr-Savoy-Report (2018)
-> Emmanuel Macron beauftragte Sarr und Bénédicte Savoy 2018 mit dem Bericht *„The Restitution of African Cultural Heritage — Toward a New Relational Ethics"*; der Report empfahl die dauerhafte Rückgabe kolonial entwendeter Objekte (Frankreich hält allein über 90.000 afrikanische Objekte, davon ~70.000 im Musée du quai Branly). Quelle: [Report on the restitution of African cultural heritage (Wikipedia)](https://en.wikipedia.org/wiki/Report_on_the_restitution_of_African_cultural_heritage), [Übergabe an Macron 23.11.2018 (Élysée)](https://www.elysee.fr/en/emmanuel-macron/2018/11/23/submission-of-the-savoy-sarr-report-on-the-restitution-of-african-heritage)
+*Sarrs Deutung von Ubuntu, Utopie und gutem Leben ist Philosophie und wird hier nicht geprüft. Geprüft sind Zahlen, Recht und Geschichte.*
+
+> [!warning] Nicht eindeutig — der Film „Amok“
+> *Amok* gibt es: ein Spielfilm des marokkanischen Regisseurs Souheil Ben-Barka aus dem Jahr 1982, koproduziert von Senegal. Ein alter Dorflehrer fährt nach Johannesburg und erlebt, was die Apartheid anrichtet. In keiner Inhaltsangabe, die wir gelesen haben, kommt Steve Biko vor. Der bekannte Spielfilm über Biko ist *Cry Freedom*, er lief erst Ende 1987 an. Vielleicht haben sich in der Erinnerung zwei Filme übereinandergelegt, vielleicht auch nicht.
+> Quelle: [AlloCiné, *Amok*](https://www.allocine.fr/film/fichefilm_gen_cfilm=76.html) · [Cinémathèque, *Cry Freedom*](https://www.cinemeteque.com/film/cry-freedom/)
 
 > [!success] Bestätigt — Steve Biko
-> Steve Biko, Begründer der Black-Consciousness-Bewegung, starb 1977 in südafrikanischer Polizeihaft an den Folgen von Folter. Der Film, den Sarr als 14-Jähriger sah, ist *Cry Freedom* (1987, Richard Attenborough). Quelle: [SAHO — Stephen Bantu Biko](https://www.sahistory.org.za/people/stephen-bantu-biko)
+> Biko, eine führende Stimme der Black-Consciousness-Bewegung, starb am 12. September 1977, nachdem ihn die Sicherheitspolizei in der Haft schwer misshandelt hatte. Die Wahrheitskommission verweigerte den beteiligten Polizisten 1999 die Amnestie, weil sie kein politisches Ziel erkannte und ihnen die Geschichte nicht glaubte. 2025 wurde die Untersuchung neu aufgerollt; seit September 2026 ruht sie auf Antrag der Familie, ohne Ergebnis.
+> Quelle: [SAHO, *Stephen Bantu Biko*](https://www.sahistory.org.za/people/stephen-bantu-biko) · [Wahrheitskommission, 16.02.1999](https://www.justice.gov.za/trc/media/pr/1999/p990216a.htm) · [IOL, 09.09.2026](https://iol.co.za/news/2026-09-09-steve-biko-inquest-halted-after-family-wins-urgent-court-order/)
 
-> [!success] Bestätigt — Ruanda: „tausende Tote pro Tag"
-> Der Völkermord an den Tutsi (April–Juli 1994) forderte nach UN-Schätzung ~800.000 Tote in ~100 Tagen — im Schnitt ~8.000 pro Tag, in den intensivsten Phasen noch deutlich mehr. Sarrs Formulierung im Gespräch („tausende Tote pro Tag", „drei Monate", „die Welt kümmerte es kaum") ist korrekt. Quelle: [UN — Outreach Programme on the Rwanda Genocide](https://www.un.org/en/preventgenocide/rwanda/)
+> [!warning] Am oberen Ende — Ruanda: 10.000 Tote am Tag, drei Monate lang
+> Das ergibt rund eine Million Tote. So zählt die ruandische Regierung, und so schreiben es heute die [Vereinten Nationen](https://www.un.org/en/preventgenocide/rwanda/historical-background.shtml). Forscher, die aus Volkszählungen und der Zahl der Überlebenden rechnen, kommen für die ermordeten Tutsi auf weniger: 491.000 bis 522.000 ([McDoom 2020](https://doi.org/10.1080/14623528.2019.1703252)) oder 562.000 bis 662.000 ([Verpoorten 2020](https://doi.org/10.1080/14623528.2019.1703253)). Dazu kommen getötete Hutu, deren Zahl sehr unsicher ist. Auch nach der niedrigsten dieser Schätzungen wurden in drei Monaten fast zwei Drittel der Tutsi in Ruanda ermordet.
 
-> [!success] Bestätigt — Truman und die Genealogie der „Entwicklung"
-> Trumans Antrittsrede vom 20.01.1949 (Punkt vier, „Point Four Program") gilt in der Post-Development-Forschung (Esteva, Escobar, Rist) als Geburtsstunde des modernen Entwicklungsbegriffs im Kontext des beginnenden Kalten Kriegs. Quelle: [Truman Inaugural Address, 20.01.1949 (Truman Library)](https://www.trumanlibrary.gov/library/public-papers/19/inaugural-address)
+> [!warning] Als Deutung vertretbar, als Wiedergabe verkürzt — Truman und die „Entwicklung“
+> Truman versprach in seiner [Antrittsrede vom 20. Januar 1949](https://www.trumanlibrary.gov/library/public-papers/19/inaugural-address), „unterentwickelten Gebieten“ Technik und Wissen zugänglich zu machen, und warnte ausführlich vor dem Kommunismus. Dass er neue Staaten vor dem Ostblock gewinnen will, sagt er dort nicht. Als Absicht der folgenden Jahre beschreibt es aber auch das [Geschichtsbüro des US-Außenministeriums](https://history.state.gov/milestones/1945-1952/asia-and-africa). Unabhängig wurden damals erst Länder in Asien und im Nahen Osten, die große Welle in Afrika kam um 1960.
+>
+> Erfunden hat Truman den Gedanken auch nicht. Der Völkerbund sprach schon 1919 von der „Entwicklung“ der Mandatsgebiete, und die britische Kolonialmacht gab ab 1940 Entwicklungsgeld ([Koponen 2019](https://doi.org/10.1080/08039410.2019.1654542)). Die Wurzel reicht also tiefer in die Kolonialzeit, als Sarr hier sagt. Das spricht eher für ihn.
 
-> [!warning] Vereinfacht — Zahlen des SRF-Einspielers zu China (nicht Sarrs Claims)
-> Bahnstrecke Nairobi–Mombasa (SGR): rund 90 % durch die chinesische Exim-Bank finanziert, 10 % durch Kenia — bestätigt. Die Kostenangabe schwankt in den Quellen zwischen ~3,2 Mrd. USD (bei Eröffnung 2017) und ~3,6 Mrd. USD (spätere Gesamtzahlen); die Größenordnung stimmt. China ist seit 2009 größter Handelspartner Afrikas (überholte damals die USA) — bestätigt. Die Ernst-&-Young-Zahl (66 Mrd. USD Investitionen seit 2005, 130.000 Jobs) entspricht dem EY Africa Attractiveness Report der Zeit; Einzelzahlen nicht unabhängig prüfbar. Quellen: [Mombasa–Nairobi Standard Gauge Railway (Wikipedia)](https://en.wikipedia.org/wiki/Mombasa%E2%80%93Nairobi_Standard_Gauge_Railway), [CARI/Johns Hopkins — China-Africa trade](http://www.sais-cari.org/data-china-africa-trade)
+> [!warning] Vereinfacht — Mandela, Ubuntu und die Verjährung
+> Ubuntu steht wirklich im Gründungstext des neuen Südafrika. Das Nachwort der [Übergangsverfassung von 1993](https://www.gov.za/documents/constitution/constitution-republic-south-africa-act-200-1993) sagt, es brauche Ubuntu und keine neue Verfolgung, und der nächste Absatz verlangt die Amnestie. In der [endgültigen Verfassung von 1996](https://www.justice.gov.za/constitution/SAConstitution-web-eng.pdf) kommt das Wort nicht mehr vor.
+>
+> Die Amnestie selbst war ein später Handel. Die alte Regierung verlangte sie, und die Sicherheitskräfte hätten die Einigung sonst zu Fall gebracht, schreibt Erzbischof Desmond Tutu im [Bericht der Wahrheitskommission](https://www.justice.gov.za/trc/report/finalreport/Volume%201.pdf). Er war es auch, der Ubuntu vor allem zum Leitwort machte, mehr als Mandela ([Wilson 2001](https://doi.org/10.1017/cbo9780511522291), nur im Auszug gelesen). Pauschal war sie nicht: Von 7.112 Anträgen waren bis November 2000 [849 bewilligt](https://www.justice.gov.za/trc/amntrans/index.htm) und 5.392 abgelehnt, und nur wer alles offenlegte, hatte eine Chance.
+>
+> Amnestie und Verjährung sind zweierlei. Südafrika verzichtete in einzelnen Fällen auf Strafe. Dass Verbrechen gegen die Menschlichkeit aus der Apartheid nicht verjähren, entschied ein Gericht in Johannesburg [im April 2025](https://groundup.org.za/media/uploads/documents/apartheid_crimes_against_humanity_judgment.pdf); im Mai 2026 lief dagegen noch [die Berufung](https://hsf.org.za/news/press-releases/hsf-admitted-as-amicus-curiae-in-rorich-v-the-state-and-mfalapitsa). Ob der Weg „weiter“ ging als das Völkerrecht oder in eine andere Richtung, ist eine Wertung. Die Familie Bikos klagte 1996 dagegen, dass es überhaupt eine Amnestie gab, und verlor (Bericht der Kommission, Band 1, S. 175 ff.).
 
-> [!success] Bestätigt — Gacaca-Justiz in Ruanda
-> Ruanda reaktivierte ab 2002 die traditionellen Gacaca-Gemeinschaftsgerichte, die bis zu ihrem Abschluss 2012 über 1,9 Mio. Fälle verhandelten — während der Internationale Strafgerichtshof für Ruanda (ICTR) in zwei Jahrzehnten nur 61 Verurteilungen (bei 14 Freisprüchen) erreichte. Sarrs Kontrast (klassische Justiz: Dutzende Fälle; Gemeinschaftsjustiz: die Masse) trifft zu. Wie traditionell diese Gerichte waren, ist umstritten: Früher schlichteten sie nur örtliche Streitigkeiten, und Bert Ingelaere, der in ruandischen Dörfern forschte, nennt sie trotz des traditionellen Gewands eine moderne, staatlich verordnete Einrichtung ([Ingelaere 2009](https://doi.org/10.1017/s0022278x0999005x), Feldforschung). Quelle: [UN ICTR — Key Figures of Cases](https://unictr.irmct.org/en/cases/key-figures-cases), [BBC — Rwanda 'gacaca' genocide courts finish work](https://www.bbc.com/news/world-africa-18490348)
+> [!warning] Zahl stimmt, Bild zu freundlich — die Gacaca-Gerichte
+> Das [UN-Tribunal für Ruanda](https://unictr.irmct.org/en/cases/key-figures-cases) fällte 75 Urteile, 61 davon Schuldsprüche. Sarrs „70“ ist fair gerundet. Die Gacaca-Gerichte verhandelten fast zwei Millionen Fälle, zwei Drittel davon Eigentumsdelikte. Dort ging es wirklich um Wiedergutmachung. Bei Taten gegen Menschen waren von 318.788 ausgewerteten Strafen 93 Prozent Haft und fünf Prozent lebenslang, und auch Zehntausende Fälle der obersten Kategorie landeten dort ([Nyseth Brehm u. a. 2014](https://doi.org/10.1177/1043986214536660), Auswertung der Gerichtsdaten).
+>
+> Traditionell war vor allem der Name. Das alte Gacaca schlichtete Streit unter Nachbarn, das neue war ein staatliches Gericht ([Ingelaere 2009](https://doi.org/10.1017/s0022278x0999005x), nur Zusammenfassung). [Human Rights Watch](https://www.hrw.org/report/2011/05/31/justice-compromised/legacy-rwandas-community-based-gacaca-courts) beklagt Fehlurteile, Einschüchterung und dass Verbrechen der Siegerarmee ausgeklammert blieben. Für Sarr spricht die Lage von damals: Rund 130.000 Menschen saßen in Gefängnissen für 12.000. Im Tempo der ordentlichen Gerichte hätten die Prozesse mehr als hundert Jahre gedauert, rechnet dieselbe Organisation vor.
 
-*Interpretationen (Ubuntu-Deutung, Utopie-Begriff, Kritik des Entwicklungsparadigmas) sind philosophische Positionen und werden nicht gefaktencheckt.*
+> [!warning] Im Kern bestätigt, als Modell vereinfacht — der Kredit der Muriden
+> Wer vor Ort geforscht hat, beschreibt es wie Sarr: Ware auf Kredit, Geld ohne Vertrag und Pfand, und Ausfälle seien sehr selten. Gemessen hat das nach unserer Kenntnis niemand. Zugleich wird in einer Hierarchie geborgt. Die Schüler geben ihren Marabouts Geld und Arbeit, auf den Feldern früher für fast keinen Lohn, und bekommen Schutz und Kontakte. Dazu gehören Nähe zur Politik und Steuervermeidung ([Golub & Hansen-Lewis 2012](https://works.swarthmore.edu/context/fac-economics/article/1390/viewcontent/chapter8.pdf), Übersicht der Feldforschung). Den Begriff der Beziehungsökonomie hat der französische Ökonom Maurice Obadia [1981 entwickelt](http://www.maurice-obadia.fr/pour-leconomie-de-la-relation/), für Unternehmen. Bei ihm können Beziehungen auch schlecht sein.
+
+> [!warning] Zu niedrig — 60 Prozent informell, fünf Prozent mit Konto (Bossart, aus dem Buch)
+> Informell arbeiten in Afrika weit mehr: 2004 wie 2024 waren es über 80 Prozent der Beschäftigten ([ILO 2025](https://www.ilo.org/sites/default/files/2025-02/Africa_Informality%20Regional%20statistical%20profile.pdf), Schätzung). Ein Konto hatten südlich der Sahara schon 2011 23 Prozent der Erwachsenen, 2024 waren es 58, Konten auf dem Handy mitgezählt ([Weltbank](https://data.worldbank.org/indicator/FX.OWN.TOTL.ZS?locations=ZG-SN)). Dass die meisten von dieser Arbeit leben, stimmt also. Ob sie aus der Armut führt, ist umstritten: Informelle Betriebe seien wenig produktiv und wüchsen selten in die formelle Wirtschaft hinein ([La Porta & Shleifer 2014](https://doi.org/10.1257/jep.28.3.109), Überblick, nur Zusammenfassung).
+
+> [!warning] Zu pauschal — die Hilfe habe „offensichtlich versagt“
+> Ob Hilfe die Wirtschaft wachsen lässt, ist seit Jahrzehnten umstritten. Die einen finden keinen klaren Effekt ([Rajan & Subramanian 2008](https://doi.org/10.1162/rest.90.4.643)), die anderen einen bescheidenen ([Clemens u. a. 2012](https://doi.org/10.1111/j.1468-0297.2011.02482.x)). Bei der Gesundheit ist die Bilanz besser: In den Ländern, auf die sich das US-Programm gegen HIV konzentrierte, sank die Sterblichkeit der Erwachsenen stärker als anderswo ([Bendavid u. a. 2012](https://doi.org/10.1001/jama.2012.2001)). Ob Hilfe die Institutionen eines Landes schwächt, ist ebenso offen: Ein älteres Papier der Weltbank fand das ([Knack 2000](https://doi.org/10.1596/1813-9450-2396)), eine neuere Studie fand eher einen kleinen Nutzen ([Jones & Tarp 2016](https://doi.org/10.1016/j.jdeveco.2015.09.004)). Gelesen haben wir hier jeweils nur die Zusammenfassung. Wer entscheidet und wer Nein sagen kann, messen diese Studien nicht, und danach fragt Sarr.
+>
+> Bossart nennt Moyo „US-amerikanisch“. Sie ist in Sambia geboren und dort zur Schule gegangen ([SAHO](https://www.sahistory.org.za/archive/biography-dambisa-moyo-alex-kamau)).
+
+> [!success] Bestätigt — Nadine Machikou
+> Die Kameruner Politikwissenschaftlerin spricht von *impérialisme compassionnel*, einem Imperialismus des Mitgefühls ([Podcast](https://shows.acast.com/des-nouvelles-de-demain-le-podcast/episodes/nadine-machikou-de-limperialisme-compassionnel-a-la-reparati)). Ein Aufsatz von ihr dazu steht in einem Band, den Sarr mit Mbembe herausgab ([SenePlus](https://www.seneplus.com/opinions/lafrique-et-la-gouvernementalite-de-la-compassion)).
+
+> [!danger] Falsch — die Bahn sei „zurückzahlbar in vier Jahren“ (Einspielfilm)
+> Die beiden Kredite für die Strecke Nairobi–Mombasa laufen gut 15 und gut 20 Jahre ([AidData](https://china.aiddata.org/projects/37103/)). Die 90 Prozent aus China stimmen.
+
+> [!success] Bestätigt — Schuhfabrik, Jobs, Handelspartner (Einspielfilm)
+> Die Größenordnung stimmt: In der Fabrik bei Addis Abeba lagen die Löhne 2018 bei umgerechnet 35 bis 62 Dollar ([AP](https://www.voanews.com/a/amazing-china-documentary-more-fiction-than-fact/4373582.html)). Die 66 Milliarden Dollar und 130.000 Jobs hat die Beratungsfirma EY im Mai 2017 gemeldet ([Xinhua](http://www.xinhuanet.com/english/2017-05/03/c_136254183.htm)); in der Sendung waren sie schon vier Jahre alt. China ist seit rund 2008 Afrikas größter Handelspartner ([Ecofin 2026](https://www.ecofinagency.com/news/1602-52922-china-to-scrap-tariffs-on-imports-from-53-african-partners-from-may-1)).
+
+> [!warning] Vereinfacht — China „mischt sich nicht in die Politik ein“
+> Sarr sagt es als kleineres Übel, ein Lob ist das nicht. Reformen wie die Weltbank verlangt China meist nicht. In hundert ausgewerteten Verträgen stand aber durchaus Einfluss: Verschwiegenheit, der Ausschluss gemeinsamer Umschuldung, Kündigungsrechte, die bis in die Politik des Schuldners reichen können ([Gelpern u. a. 2022](https://doi.org/10.1093/epolic/eiac054), kleine Stichprobe). Das Wort von der „Schuldenfalle“ hält die Politikwissenschaftlerin Deborah Bräutigam trotzdem für einen Mythos ([Bräutigam 2019](https://doi.org/10.1080/23792949.2019.1689828), nur Zusammenfassung).
+
+> [!success] Bestätigt — der Bericht über die Kulturgüter
+> Macron beauftragte Sarr und Savoy im März 2018, am 23. November 2018 [übergaben sie den Bericht](https://www.elysee.fr/emmanuel-macron/2018/11/23/remise-du-rapport-savoy-sarr-sur-la-restitution-du-patrimoine-africain). Er zählt mindestens 88.000 Objekte aus Afrika südlich der Sahara in Frankreich, knapp 70.000 davon im Musée du quai Branly ([Bericht](https://www.vie-publique.fr/files/rapport/pdf/194000291.pdf), S. 38). Gestohlen ist davon nicht alles. Die meisten Stücke der Forschungsreisen vor 1960 seien gekauft worden, schreiben die beiden selbst, oft zu Preisen, die keine waren: eine Maske für sieben Francs, so viel wie ein Dutzend Eier (S. 48).
+
+> [!success] Bestätigt — Wiege der Menschheit
+> Der moderne Mensch ist in Afrika entstanden ([Hublin u. a. 2017](https://doi.org/10.1038/nature22336), nur Zusammenfassung). Ob auch die „ältesten Zivilisationen“ afrikanisch sind, hängt am Wort. Städte und Staaten entstanden in Ägypten und Mesopotamien etwa zur selben Zeit.
+
+> [!note] Ein Übersetzungsfehler
+> Bei [▶ 49:54](https://www.youtube.com/watch?v=EptpupHJGRo&t=2994) sagt die deutsche Stimme „WHO“. Gemeint ist wohl die Welthandelsorganisation WTO, die auf Französisch OMC heißt.
 
 ---
 
 ## Weiterführende Quellen
 
 *Primärquelle:*
-- [Felwine Sarr – Gehört Afrika die Zukunft? (SRF Sternstunde Philosophie)](https://www.youtube.com/watch?v=EptpupHJGRo)
+- [Felwine Sarr – Gehört Afrika die Zukunft?](https://www.youtube.com/watch?v=EptpupHJGRo) (SRF Sternstunde Philosophie, 26.12.2021)
 
 *Im Gespräch erwähnt:*
-- Felwine Sarr: [*Afrotopia*](https://www.genialokal.de/Suche/?q=felwine+sarr+afrotopia) (2016, dt. 2019) — das Buch, um das das ganze Gespräch kreist
-- Felwine Sarr & Bénédicte Savoy: [*Zurückgeben. Über die Restitution afrikanischer Kulturgüter*](https://www.genialokal.de/Suche/?q=sarr+savoy+zurückgeben+restitution) (2019) — der Restitutionsbericht in Buchform
-- Frantz Fanon — Referenz für „mehr Menschlichkeit"; [*Die Verdammten dieser Erde*](https://www.genialokal.de/Suche/?q=fanon+verdammten+dieser+erde)
-- *Cry Freedom* (1987) — der Film über Steve Biko, der Sarr mit 14 politisierte
-- Dambisa Moyo: [*Dead Aid*](https://www.genialokal.de/Suche/?q=dambisa+moyo+dead+aid) — im Gespräch als Referenz der Entwicklungshilfe-Kritik eingespielt
+- Felwine Sarr: [*Afrotopia*](https://www.genialokal.de/Suche/?q=felwine+sarr+afrotopia) (2016, dt. 2019, übersetzt von Max Henninger) — [▶ 4:46](https://www.youtube.com/watch?v=EptpupHJGRo&t=286), das Buch, um das sich alles dreht
+- Dambisa Moyo: [*Dead Aid*](https://www.genialokal.de/Suche/?q=dambisa+moyo+dead+aid) (2009) — [▶ 24:16](https://www.youtube.com/watch?v=EptpupHJGRo&t=1456)
+- Maurice Obadia: [*L'économie désargentée*](http://www.maurice-obadia.fr/les-livres-de-maurice-obadia/) (1983) — [▶ 31:51](https://www.youtube.com/watch?v=EptpupHJGRo&t=1911) nennt Bossart den Autor, den Titel haben wir ergänzt
+- Felwine Sarr und Bénédicte Savoy: [*Zurückgeben. Über die Restitution afrikanischer Kulturgüter*](https://www.genialokal.de/Suche/?q=sarr+savoy+zurückgeben+restitution) (dt. 2019) — [▶ 51:03](https://www.youtube.com/watch?v=EptpupHJGRo&t=3063), der Bericht in Buchform
 
-*Vertiefend (Sherlock):*
-- [Report on the restitution of African cultural heritage (Wikipedia)](https://en.wikipedia.org/wiki/Report_on_the_restitution_of_African_cultural_heritage) — Zusammenfassung, Aufbau und Rezeption des Sarr-Savoy-Reports
-- [Élysée — Übergabe des Savoy/Sarr-Reports, 23.11.2018](https://www.elysee.fr/en/emmanuel-macron/2018/11/23/submission-of-the-savoy-sarr-report-on-the-restitution-of-african-heritage) — Primärquelle für Auftrag und Datum
-- [UN ICTR — Key Figures of Cases](https://unictr.irmct.org/en/cases/key-figures-cases) — offizielle ICTR-Bilanz (61 Verurteilungen / 14 Freisprüche)
-- [AidData — China-Eximbank-Kredit für die SGR Phase 1](https://china.aiddata.org/projects/37103/) — Kreditsumme und -struktur hinter der 90-%-Finanzierung
+*Zum Weiterlesen:*
+- Felwine Sarr: [Vortrag über Wohlstand](https://tippingpoint.net/prosperity/) (Wien 2019, Englisch) — die Beziehungsökonomie, ausführlicher als im Gespräch
+- [Der Restitutionsbericht im Original](https://www.vie-publique.fr/files/rapport/pdf/194000291.pdf) (2018, Französisch)
+- Alain Antil: [Rezension zu *Afrotopia*](https://politique-etrangere.com/2016/12/21/afrotopia/) (2016, Französisch) — vermisst im Buch die Frage nach der Macht
+- Human Rights Watch: [*Justice Compromised*](https://www.hrw.org/report/2011/05/31/justice-compromised/legacy-rwandas-community-based-gacaca-courts) (2011) — die Bilanz der Gacaca-Gerichte
 
 ---
 
 ## Verbindungen
 
-### → [[WDR Europaforum — Out of order Voelkerrecht]]
+### → [[Tsitsi Dangarembga - Feministische Stimme Afrikas|Tsitsi Dangarembga — Feministische Stimme Afrikas]]
 
-Sham Jaffs Pointe — „außerhalb Europas nach Lösungen suchen“ (Ruandas Gacaca-Gerichte) — findet in Sarr ihre philosophische Tiefenschicht: der globale Süden als Quelle eigener Rechts- und Ordnungsentwürfe, nicht als Empfänger westlicher Normen.
+Viereinhalb Jahre später spielt Bossart ihr einen Ausschnitt aus diesem Gespräch vor. „Ich glaube nicht an Utopien“, sagt die Schriftstellerin aus Simbabwe. Sie fragt, ob es dem Menschen vor ihr jetzt gut geht. Sarr malt den Ort, auf den man zugeht, sie prüft den nächsten Schritt.
 
+### → [[Mbembe — The Earthly Community|Achille Mbembe — The Earthly Community]]
 
-### → [[Martin Oetting — Happy Planet Index 2026]]
-
-Der Datenpunkt zu Sarrs Programm: Der Happy Planet Index 2026 zeigt, dass sechs der zehn erfolgreichsten Länder in Lateinamerika liegen und Costa Rica gewinnt, weil es dem Norden nicht folgte — die Rangordnung „reich = Vorbild“ kippt auch quantitativ.
-
-### → [[Jok Madut Jok — Elitenpakt ist kein Frieden]]
-Joks Südsudan ist der Belastungstest von Sarrs Afrotopia: Sein „gewähltes Wir jenseits der Stammeslinie" teilt Sarrs relationales Menschenbild, aber sein Überlebensmodus zeigt, was den Traum erstickt — wer ums Brot ringt, entwirft keine Utopie.
-
-### → [[Gedanken/Vertrauen und das aufgeloeste Opfer|Vertrauen und das aufgelöste Opfer]]
-
-Sarrs Ökonomie der Beziehung als Vertrauensvorschuss im Großformat: Die Muriden-Bruderschaft wirtschaftet ohne Anwälte — eine ganze Ökonomie auf geschenktem Vertrauen, Ubuntu statt Vertragswerk. Was die Gedanken-Note im kleinen Radius beschreibt, entwirft Afrotopia als Gesellschaftsform.
-
-### → [[Tsitsi Dangarembga - Feministische Stimme Afrikas]]
-
-Das Schwestergespräch derselben Sendereihe — und der produktive Dissens: Sarr entwirft die Utopie (*Afrotopia*), Dangarembga antwortet „Ich glaube nicht an Utopien" und setzt eine Praxis-Ethik des Wohlseins dagegen. Beide landen beim selben Begriff — Wohlsein statt BIP —, aber er von der Vision her, sie von der täglichen Übung.
-
-### → [[Mbembe — The Earthly Community]]
-
-Die stärkste Brücke: Mbembe ist Sarrs Mitgründer der *Ateliers de la Pensée* in Dakar, und beide denken vom selben Fundament aus. Wo Sarr die *afrikanische* Utopie entwirft (Afrotopia, Ubuntu, Wohlsein), weitet Mbembe sie zur *planetaren* Erdgemeinschaft — dieselbe Bewegung vom Objekt zum Subjekt, nur einmal kontinental, einmal universell gedacht.
-
-### → [[Das unsichtbare Netzwerk — Ubuntu]]
-
-Direkte Vertiefung von Sarrs Ubuntu-Abschnitt: Die Gedanken-Note holt dasselbe Prinzip („Ich bin, weil wir sind") aus der politischen Versöhnungsjustiz in den gelebten Alltag — Sarr liefert die philosophisch-historische Fassung, die Note die persönlich-erfahrene.
+Mit ihm gründete Sarr die Denkwerkstatt. Beide holen sich Rat aus Afrikas Archiven. Sarr denkt dabei an den Kontinent, Mbembe an die ganze Erde.
 
 ### → [[Geistesblitz/Anke Graness — Denken in Beziehungen#Versöhnt die Wahrheit?|Anke Graneß — Denken in Beziehungen]]
 
-Graneß erklärt mit Tutu und Ramose, was Ubuntu als Denken in Beziehungen meint, und nennt Wahrheitskommission und Gacaca umstritten. Die Nachbesprechung dort zeigt die Kosten für die, die aussagten, und fragt, wie alt die Tradition ist, auf die Sarr sich beruft.
+Die Philosophin erklärt, was Ubuntu als Denken meint. Ihre Nachbesprechung zeigt, was es die Zeuginnen kostete, vor den Gerichten auszusagen, und fragt, wie alt die Tradition ist, auf die Sarr sich beruft.
 
-### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade]]
+### → [[Ralf K. Wuestenberg — Versoehnung und Amnestie|Ralf K. Wüstenberg — Wahrheit gegen Straffreiheit]]
 
-Sarrs „Ökonomie der Beziehung", die bei den Muriden auf dem gegebenen Wort beruht, erinnert an das, was der japanische Philosoph Kojin Karatani die Tauschweise der Gabe und Gegengabe nennt (unsere Brücke). Karatani traut ihr viel zu, solange sie klein bleibt. Sarr denkt sie für einen ganzen Kontinent.
+Hier steht ausführlich, was bei Sarr in drei Sätzen vorkommt: wie Südafrika Wahrheit gegen Straffreiheit tauschte und wie die Opfer später darüber dachten.
 
-### → [[Walther Ziegler — Smith in 60 Minuten]]
+### → [[WDR Europaforum — Out of order Voelkerrecht|WDR Europaforum — Völkerrecht, out of order]]
 
-Der präzise Gegenpol: Smith begründet den *homo oeconomicus* und die unsichtbare Hand des Eigeninteresses, die Sarr mit dem *homo africanus* und der Vertrauensökonomie der Muriden ausdrücklich unterläuft. Sarr liest sich als Antwort auf genau das Menschenbild, das Ziegler bei Smith freilegt.
+Auch die Journalistin Sham Jaff nennt dort die Gacaca-Gerichte und rät, Lösungen einmal außerhalb Europas zu suchen. Was die Gerichte wirklich taten, steht oben im Faktencheck.
 
-### → [[Lacina Kone — Afrikas digitale Souveraenitaet]]
+### → [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer|Souleymane Bachir Diagne — Der Philosoph als Übersetzer]]
 
-Dieselbe Kernfigur — Afrika als Subjekt, nicht mehr um Einlass bittend, sondern im Raum bauend — ins Digitale übersetzt. Koné buchstabiert Sarrs Souveränitätsforderung technologisch aus; beide Fäden laufen zudem nach Ruanda (Koné über Smart Africa/Kigali, Sarr über Gacaca und den Völkermord).
+Auch er kommt aus Senegal, und er schrieb das Vorwort zu Sarrs *Méditations africaines*. Sarr sucht das Eigene. Diagne fragt, wie es sich in andere Sprachen übersetzen lässt, ohne dass eine über der anderen steht.
 
-### → [[Maja Goepel und Achim Truger — Wachstum NEU DENKEN]]
+### → [[Ngugi wa Thiongo — Decolonizing the American University|Ngũgĩ wa Thiong'o — Decolonizing the American University]]
 
-Konvergenz beim Schlussbegriff: Sarrs „Wohlsein statt Wohlstand" (jenseits des BIP) trifft Göpels Wachstums- und BIP-Kritik von der ökonomischen Innenseite her — die postkoloniale und die westlich-transformative Kritik am Wachstumsdogma beschreiben denselben blinden Fleck.
+Sarr will die Geisteswissenschaften afrikanisieren. In Nairobi versuchten es Ngũgĩ und zwei Kollegen schon 1968, mit einem Papier gegen das English Department.
 
-### → [[Die geteilte Fuelle — eine Utopie der Maschinen-Aera]]
+### → [[Benjamin Zachariah und Lutz Raphael — Das postkoloniale Volk]]
 
-Verbindung über die *Rehabilitierung der Utopie*: Sarr rettet die Utopie als „Prozess der sozialen Transformation" gegen den Dystopie-Verwaltungsmodus des Westens; die Gedanken-Note führt genau so eine bewusst durchgespielte, realistische Utopie vor — beide gegen die These, dass wir nichts mehr wollen dürfen, als Katastrophen zu verhindern.
+Die Gegenstimme. Der Historiker Zachariah wirft postkolonialem Denken vor, heimlich zum „Volk“ zurückzukehren. Sarr sagt, man dürfe das Eigene nicht mit Essentialismus verwechseln. Ob ihm das immer gelingt, darf man an dieser Note prüfen. Über ihn spricht Zachariah dort nicht, die Verbindung ist unsere.
 
-### → [[Denker/Soroush und Heck — Politische Tradition des Islam]]
+### → [[Das unsichtbare Netzwerk — Ubuntu]]
 
-Hecks „Epistemologie der Freundschaft" ist Sarrs Forderung in der Islampolitik: Der Westen studiert den Islam, um ihn zu kontrollieren — wie er Afrika vermisst, um es zu „entwickeln". Beide setzen dagegen Wissen als Beziehung: acht Stunden Gespräch mit dem Scharia-Dekan von Damaskus statt eines definierenden Interviews.
+Dasselbe Wort, im Alltag gesucht statt in der großen Politik. Die Gedanken-Note fragt auch, wann das schöne Wort zur Waffe wird.
 
-### → [[Zeitgeist/Inon und Abu Sarah - The Future is Peace|Maoz Inon & Aziz Abu Sarah — The Future is Peace]]
+### → [[Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
 
-Ubuntu und die rehabilitierte Utopie in Anwendung: Versöhnung, die weiter reicht als das Recht (wie Mandelas), und ein Zukunftsentwurf mit Termin gegen den Verwaltungsmodus der Katastrophe.
-
-### → [[Ngugi wa Thiongo — Decolonizing the American University]]
-
-Ngũgĩs Nairobi-Reform von 1968 („from here to there to here") ist die institutionelle Schwester von Sarrs Afrotopia: kein Zurück, sondern ein neues Zentrum aus endogenen Quellen — bei Sarr Ubuntu und die eigene Ökonomie, bei Ngũgĩ das Orchester der Sprachen statt der vertikalen Hierarchie.
-
-### → [[Souleymane Bachir Diagne — Der Philosoph als Uebersetzer]]
-
-Der senegalesische Nächste: Diagne liefert Sarrs endogenem Denken die sprachphilosophische Statik — „eigene Quellen" taugen nur als übersetzbare, reziprok geöffnete, nicht als abgeschottete Andersheit. Ateliers de la Pensée und die Gastfreundschaft der Übersetzung gehören zusammen.
-
-### → [[Zeitgeist/Patrick Kaczmarczyk — Droht die naechste Gaspreiskrise|Patrick Kaczmarczyk — Droht die nächste Gaspreiskrise?]]
-
-Wie dieselbe Frage von europäischer Seite klingt, sagt Patrick Kaczmarczyk über Energie aus Nordafrika: nicht fossile Importe durch grüne ersetzen und alles andere lassen, wie es ist.
-
----
-
-### → [[Vandana Shiva — Erd-Demokratie und die Freiheit des Saatguts]]
-
-Shiva mobilisiert wie Sarr eigenes, verbundenes Wissen gegen die Monokultur des westlichen Fortschrittsmodells — Dekolonisierung der Ökonomie aus den eigenen Quellen.
-
-### → [[Akala — Die verlorenen Seiten der Menschheitsgeschichte]]
-
-Akalas Rundreise durch Kusch, Timbuktu und Great Zimbabwe liefert das historische Fundament für Sarrs Forderung, Afrika solle aus eigenen Quellen schöpfen: Die Quellen waren immer da — die koloniale Erzählung hat sie unsichtbar gemacht. Restitution und Haitis erpresste Goldfrancs sind dieselbe Rechnung.
-
-### → [[Arnaud Orain — Kapitalismus der Endlichkeit]]
-
-Die Gegenprobe auf Sarrs Utopie. Orain beschreibt, wie Staatsbetriebe aus den Emiraten und China Ackerland in Afrika kaufen, Saatgut stellen und die Ernte abtransportieren, ohne dass die Waren je einen Markt durchlaufen — Landnahme ohne Flagge und ohne Kolonialverwaltung. Genau die Bewegung, die den Kontinent wieder zum Objekt macht, während *Afrotopia* ihn zum Subjekt erklären will. Sarrs Ökonomie der Beziehung ist zugleich eine Antwort auf die Leerstelle, die Orain offen lässt: wie eine endliche Welt geteilt wird, ohne dass der Stärkere zuerst greift.
-
-
-### → [[Steelpan — Was aus einem Trommelverbot wurde]]
-
-Sarrs Hysterese-Begriff im Kleinformat: Ein Stigma aus den Dreißigern hält Eltern in Toronto davon ab, ihre Töchter in den Pan Yard zu lassen. Und ein Einwand gegen die Utopie aus eigenen Quellen — Trinidads Nationalinstrument wurde nicht aus dem Eigenen geschöpft, sondern aus den leeren Fässern der Ölindustrie, die das Land ausnahm. Umwidmung des Fremden als dritter Weg zwischen Nachahmung und Rückgriff.
+Die Ökonomie der Muriden erinnert an das, was der japanische Philosoph die Tauschweise der Gabe nennt (unsere Brücke). Karatani traut ihr viel zu, solange sie klein bleibt. Ob sie größer werden kann, lässt Sarr offen.
 
 ### → [[Winnie Byanyima — Ungleichheit bedroht die Demokratie]]
 
-Byanyima, 2018 Chefin von Oxfam International, fragt nach dem Geld für den eigenen Weg: Was den Staaten Afrikas an Steuern entgeht, müssen sie sich leihen oder schenken lassen. Sarrs Misstrauen gegen das Wort „Entwicklung“ teilt sie im Video nicht, das Ziel der Selbstbestimmung schon (unsere Einordnung).
+Byanyima, 2018 Chefin von Oxfam International, fragt nach dem Geld: nach den Steuern, die den Staaten Afrikas entgehen. Sarrs Misstrauen gegen das Wort „Entwicklung“ teilt sie im Video nicht. Die Brücke ist unsere: Wer seine Steuern nicht einnimmt, muss sich leihen oder schenken lassen, und dann redet der Geber mit.
 
 ### → [[Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung|Stiglitz und Sheng — Wer schreibt die Regeln der Globalisierung?]]
 
 Auch der Ökonom Andrew Sheng aus Hongkong will weg von der Hilfe aus Mitleid, weil sie auf Dauer womöglich nicht zu bezahlen sei. Sarrs Grund ist ein anderer, ihm geht es darum, wer handelt.
 
+### → [[Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
+
+Sarr verlangt, dass Afrika über ein Jahrzehnt eigene Fähigkeiten aufbaut, um auf Augenhöhe zu verhandeln. Koné versucht das gerade, mit Daten, Kabeln und einer Allianz von Staaten.
+
+### → [[Jok Madut Jok — Elitenpakt ist kein Frieden]]
+
+Der Anthropologe aus dem Südsudan beschreibt Menschen, die nur noch von einem Tag zum nächsten kommen. Woher nehmen sie die Zeit, die Sarr für die Utopie verlangt? Die Frage ist unsere.
+
+---
+
 ## Weiterdenken
 
 > [!question] Was Sokrates vielleicht gefragt hätte
-> - Sarr warnt selbst vor der Essenzialisierung „afrikanischer Werte" — aber kann eine Utopie mobilisieren, wenn ihre Quellen ausdrücklich „verhandelbar und dynamisch" sind? Braucht Aufbruch nicht gerade den festen Boden, den Sarr redlich verweigert?
-> - Wenn „Entwicklung" ein Rekrutierungsbegriff des Kalten Kriegs ist — mit welchem Wort spricht dann eine ruandische Mutter über die Schule, die sie für ihre Tochter will? Ist die Kritik am Begriff eine Befreiung der Menschen oder ein Luxus derer, die schon entwickelt wurden?
-> - Die Muriden wirtschaften auf das gegebene Wort — innerhalb einer Bruderschaft. Mandela dehnte Ubuntu auf die Feinde aus. Wo ist die Grenze, an der Beziehungsökonomie in Vetternwirtschaft kippt — und wer zieht sie?
-> - Sarr fordert faire Verträge „gegenüber allen — China wie Westeuropa". Aber verhandelt ein Kontinent aus 54 Staaten je mit einer Stimme, oder ist „Afrika verhandelt" selbst die Art Abstraktion, die er dem Westen vorwirft?
-> - Wenn der Westen nur noch Dystopien verwaltet und Afrika sich Utopien zutraut — wandert dann das, was wir „Zukunft" nennen, tatsächlich den Ort? Und was hieße das für uns: lernen — oder wieder nur beobachten?
+> - Afrikanische Werte sind für Sarr „verhandelbar und dynamisch“. *Kann eine Utopie Menschen bewegen, wenn sie keinen festen Boden verspricht?*
+> - „Entwicklung“ trägt eine fremde Geschichte mit sich. *Mit welchem Wort spricht dann eine Mutter in Ruanda über die Schule, die sie sich für ihre Tochter wünscht?*
+> - In der Bruderschaft genügt das Wort. *Wo kippt eine Wirtschaft der Beziehungen in Vetternwirtschaft, und wer darf das sagen?*
+> - Sarr will faire Verträge mit allen. *Verhandelt dann „Afrika“, mit über fünfzig Staaten, oder verhandeln am Ende doch wieder die, die schon immer am Tisch saßen?*
+> - *Hast du selbst ein Wort wie Tawfekh, für ein Leben, in dem genug da ist und die Seele Ruhe hat?*
+
+---
+
+> [!note] Korrektur (01.01.2027)
+> Die Fassung vom Juli 2026 entstand nach lückenhaften automatischen Untertiteln. Nun liegen eine vollständige Abschrift und die Untertitel des SRF zugrunde. Falsch waren: der Film (Sarr nennt *Amok*, wir hatten *Cry Freedom* daraus gemacht); „tausende“ Tote am Tag in Ruanda (er sagt 10.000); die Anrede „an Ihnen“ in seinem Satz über die Träume (gemeint sind „ihnen“, die anderen). Bossart gehören: der Satz von der „eigenen Form der Rationalität und Gültigkeit“, der Hinweis auf Mandela, der *Homo africanus*, der vorgelesene Satz über die Kultur und die Frage, ob sich Vertrauen im Großen trägt, die wir als eigene gestellt hatten. „Wohlsein statt Wohlstand“ sagt Sarr nicht, sein Wort ist Tawfekh, und das soll mehr sein als Wohlsein. Erfunden hatten wir, ein Bank-Run hole die „Fiktion“ des Systems ein. Der Faktencheck hatte Truman, Ruanda und Gacaca zu glatt bestätigt, Ubuntu und die Wirkung der Hilfe gar nicht geprüft. Darum haben wir auch eigene Urteile zurückgenommen, etwa dass Ubuntu der modernere Weg war und „Entwicklung“ nur ein Werkzeug im Kalten Krieg. Zwölf Verbindungen, die nicht trugen oder nur lose passten, sind weg.

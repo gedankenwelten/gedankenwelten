@@ -238,7 +238,7 @@ Eine Gedanken-Note über dasselbe Wort, eine Nummer kleiner gedacht: Wo Mbembe U
 
 ### → [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 
-Der Weggefährte: Sarr ist Mbembes Mitgründer der *Ateliers de la Pensée* in Dakar, beide denken vom selben Fundament aus. Wo Mbembe die Utopie zur planetaren Erdgemeinschaft weitet, entwirft Sarr sie kontinental — *Afrotopia*, Ubuntu, Wohlsein — dieselbe Bewegung vom Objekt zum Subjekt.
+Der Weggefährte: Sarr ist Mbembes Mitgründer der *Ateliers de la Pensée* in Dakar, beide denken vom selben Fundament aus. Wo Mbembe die Utopie zur planetaren Erdgemeinschaft weitet, entwirft Sarr sie kontinental — *Afrotopia*, Ubuntu, Tawfekh — dieselbe Bewegung vom Objekt zum Subjekt.
 
 ### → [[Ngugi wa Thiongo — Decolonizing the American University]]
 

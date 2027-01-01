@@ -280,7 +280,7 @@ Die Gedanken-Note, die aus diesem Gespräch entstand: Dangarembgas Wohlsein-stat
 
 ### → [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 
-Das Kerngespräch hinter dem Einspieler dieser Sendung, jetzt in voller Tiefe: Sarr entwirft die Utopie (*Afrotopia*), auf die Dangarembga mit „Ich glaube nicht an Utopien" antwortet. Beide landen beim Wohlsein statt BIP — er von der Vision her, sie von der täglichen Übung.
+Das Kerngespräch hinter dem Einspieler dieser Sendung, jetzt in voller Tiefe: Sarr entwirft die Utopie (*Afrotopia*), auf die Dangarembga mit „Ich glaube nicht an Utopien" antwortet. Am Ende geht es beiden um ein Leben, das kein BIP misst. Er nennt es Tawfekh, einen Frieden der Seele, der mehr sein soll als Wohlsein; sie bleibt beim Wohlsein und übt es täglich.
 
 ### → [[Ngugi wa Thiongo — Decolonizing the American University]]
 

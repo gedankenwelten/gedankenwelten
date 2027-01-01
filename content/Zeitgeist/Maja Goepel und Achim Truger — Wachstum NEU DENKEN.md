@@ -399,7 +399,7 @@ Was hier „Sofortismus“ heißt, verteidigt Stremlau dort am Sondervermögen: 
 
 ### → [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 
-Dieselbe BIP-Kritik von der postkolonialen Seite: Sarrs „Wohlsein statt Wohlstand" trifft Göpels Wachstumskritik im selben blinden Fleck — die entscheidenden Reichtümer (Beziehung, Sinn, Gemeinschaft) tauchen im BIP nicht auf, ob man von Dakar oder von Berlin aus schaut.
+Dieselbe BIP-Kritik von der postkolonialen Seite: Sarrs *Tawfekh*, ein Frieden der Seele, den kein BIP misst, trifft Göpels Wachstumskritik im selben blinden Fleck — die entscheidenden Reichtümer (Beziehung, Sinn, Gemeinschaft) tauchen im BIP nicht auf, ob man von Dakar oder von Berlin aus schaut.
 
 ### → [[Tom Krebs — Wege aus der Krise und neoliberale Maerchen]]
 

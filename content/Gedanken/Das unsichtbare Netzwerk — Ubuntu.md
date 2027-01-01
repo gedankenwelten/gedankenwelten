@@ -172,7 +172,7 @@ Die Brücke von der Matte in den Alltag: Beobachten heißt bei ihm handeln könn
 
 ### → [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
 
-Die philosophisch-historische Fassung dessen, was diese Note im Alltag sucht: Sarr erzählt, wie Mandela mit „Ich bin, weil wir sind" einen Krieg verhinderte — Ubuntu als Versöhnungsjustiz, die weiter ging als das Völkerrecht. Die große Politik zum selben Wort, das hier im Zimmer nebenan wohnt.
+Die philosophisch-historische Fassung dessen, was diese Note im Alltag sucht: Sarr erzählt, wie „Ich bin, weil wir sind" nach der Apartheid geholfen habe, Rache zu vermeiden. Was davon Ubuntu war und was Verhandlung, steht dort im Faktencheck. Die große Politik zum selben Wort, das hier im Zimmer nebenan wohnt.
 
 ### → [[Gedanken/Wuerde im Alltag — wenn der Markt den Wert misst|Würde im Alltag — wenn der Markt den Wert misst]]
 

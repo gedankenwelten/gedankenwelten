@@ -75,7 +75,7 @@ Ein Panorama, das nur anklagt, wäre selbst zu billig. Die interessantere Frage:
 > - **Andere Kennzahlen statt kein Wachstum.** [[Maja Goepel — Mut zur Zukunft|Maja Göpel]] und die ganze *NEU DENKEN*-Reihe plädieren nicht für den Stillstand, sondern für ein anderes Maß: Wohlergehen, Zeitwohlstand, ökologische Bilanz statt bloßem BIP. Die Zählgrenze verschieben, nicht das Zählen abschaffen.
 > - **Die versteckten Kosten sichtbar machen.** [[Nicole Bendsen - Zirkulaerer Wert statt lineares Risiko|Nicole Bendsen]] rechnet die Wegwerf-Logik nicht ans Gewissen, sondern in die Bilanz: Das eigentliche Risiko liegt nicht in der Transformation, sondern im Nicht-Handeln — man muss nur das Unbezahlte einpreisen.
 > - **Die Natur ins Recht setzen.** [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus|Tilo Wesche]] — Rechte der Natur als Rechtspraxis: Was ein Rechtssubjekt ist, kann nicht mehr als Null geführt werden.
-> - **Aus eigenen Quellen schöpfen.** [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr]] setzt der importierten Entwicklungslogik eine *économie humaine* entgegen — Wirtschaft als Dienst am Menschen, aus Ubuntu und Beziehung gedacht, nicht aus der Kennzahl.
+> - **Aus eigenen Quellen schöpfen.** [[Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr]] setzt der importierten Entwicklungslogik eine relationale Ökonomie entgegen: Wer tauscht, stiftet auch eine Beziehung. Sein Beispiel sind die Muriden in Senegal, die einander auf das gegebene Wort Kredit geben.
 > - **Die Rechnung stellen, die nie gestellt wird.** [[Frauke Fischer — Kann KI die Natur retten|Frauke Fischer]] beziffert, was gratis geliefert wird: rund 150.000 Liter Wasser pro Auto — bei 50 Cent pro Liter wären das 75.000 Euro Aufschlag. Der schärfste Einzelbeleg dieses Panoramas dafür, dass ein Preis nur hält, solange eine Position auf null steht. Ihre Grenze zeigt sie selbst: Der Walhai wird geschützt, weil die Reederei am Schiffsschaden spart — wer kein Eigeninteresse auf seiner Seite hat, fällt aus der Rechnung.
 
 > [!warning] ⚠️ Umstritten / unvollständig
@@ -107,7 +107,7 @@ Ein Panorama, das nur anklagt, wäre selbst zu billig. Die interessantere Frage:
 | [[Tilo Wesche - Rechte der Natur Eigentum Kolonialismus]] | Zeitgeist | Wurzel + Lösung (Natur als Subjekt) |
 | [[Maja Goepel — Mut zur Zukunft]] | Zeitgeist | Lösung (anderes Maß) |
 | [[Nicole Bendsen - Zirkulaerer Wert statt lineares Risiko]] | Zeitgeist | Lösung (Kosten sichtbar) |
-| [[Felwine Sarr - Gehoert Afrika die Zukunft]] | Denker | Lösung (économie humaine) |
+| [[Felwine Sarr - Gehoert Afrika die Zukunft]] | Denker | Lösung (relationale Ökonomie) |
 | [[Christoph Butterwegge — Armut NEU DENKEN]] | Zeitgeist | Kontext (Armut vermessen) |
 | [[Martin Oetting — Happy Planet Index 2026]] | Zeitgeist | Lösung (das andere Maß, gemessen) |
 | [[Adam Tooze und Maja Goepel — Die Polykrise]] | Zeitgeist | Problem (Definitionsmacht, Regrettables, unökonomisches Wachstum) |

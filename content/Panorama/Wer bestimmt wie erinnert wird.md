@@ -222,7 +222,7 @@ Beides zugleich, den Nutzen für die Gemeinschaft und die Last für die Einzelne
 - **[[Mbembe — The Earthly Community#Südafrika als intellektuelles Labor|Achille Mbembe]]:** Das Experiment sei vorerst gescheitert; die Apartheid überlebe in Vermögen und Raum.
 - **[[Susanne Boshammer — Was heisst verzeihen#Bekennen, nicht rechtfertigen|Susanne Boshammer]]:** Die Kommission verlangte das Bekenntnis „Das habe ich getan“, keine Reue; darin liegt, was Verzeihen erst möglich macht.
 - **[[Wolfgang Huber — Bonhoeffer und die Wahrheit#Privat, öffentlich und das Erinnern|Wolfgang Huber]]:** In Südafrika gehörten Wahrheit und Versöhnung zusammen, und von dort führt der Weg zurück zu Auschwitz und Buchenwald.
-- **[[Felwine Sarr - Gehoert Afrika die Zukunft#Ubuntu — Mandela und die Rehabilitierung der Utopie|Felwine Sarr]]:** Mandelas Amnestie im Geist von Ubuntu ging weiter als das Völkerrecht ihrer Zeit.
+- **[[Felwine Sarr - Gehoert Afrika die Zukunft#Ubuntu — Mandela und die Rehabilitierung der Utopie|Felwine Sarr]]:** Südafrikas Amnestie im Geist von Ubuntu sei weiter gegangen als das Völkerrecht ihrer Zeit, sagt er. Sie war auch ein Handel mit der alten Macht.
 - **[[Das unsichtbare Netzwerk — Ubuntu#Ein Wort, das uns fehlt|Luc]]:** Tutu trug Ubuntu in die Kommission: Wer den Täter entmenschlicht, entmenschlicht sich selbst.
 
 - **[[Geistesblitz/Anke Graness — Denken in Beziehungen#Wenn es mir nur gut geht, wenn es dir gut geht|Anke Graneß]]:** Eine Gemeinschaft lebt nicht von der Abwesenheit von Konflikten, sondern von der Fähigkeit, sie zu lösen; als Beispiele würden gern Wahrheitskommission und Gacaca angeführt, beide stünden aber, gerade die Wahrheitskommission, stark in der Kontroverse.
