@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Zeitgeist
+
+> **01.01.** — [[Zeitgeist/Martin Sonneborn — Endloser Krieg|Martin Sonneborn — Endloser Krieg]]
+>
+> Das Ziel sei „ein endloser Krieg“: Martin Sonneborn rechnet den Europäern vor, was die Ukraine-Hilfe kostet und wer daran verdient. Wo seine Rechnung stimmt und was sie auslässt.
+
+> **31.12.2026** — [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]]
+>
+> Ein Uhrenverkäufer in Berlin fragt einen Amerikaner, warum so viele seiner Landsleute tun, als geschehe das alles nicht. Paul Lance trägt die Frage nach Hause und gibt sie scharf weiter.
+
+> **31.12.2026** — [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]]
+>
+> Wie aus dem Jubel der Jahrtausendwende in einer Generation die Zeit der Monster wurde: Philipp Blom über Entwürdigung, gesichtslose Gegner, den falschen Liberalismus und die Unterschrift, mit der Diktaturen beginnen.
+
+> **31.12.2026** — [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
+>
+> Der Papst schreibt über KI, und der Philosoph findet fast alles schon bekannt. Stark wird der Text dort, wo er fragt, wie viel Zeit einem Urteil bleibt.
+
+> **31.12.2026** — [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI|Klarsprech — Peter Thiel und ObjectionAI]]
+>
+> Im Frühjahr 2026 sollte ein KI-Tribunal über Journalisten richten, mitfinanziert von Peter Thiel. Nach sechs Wochen war es offline. Klarsprech ahnte schon, dass es nicht der letzte Versuch sein würde.
+
+> → *58 weitere in* [[Zeitgeist]]
+
 ### Denker
 
 > **01.01.** — [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]]
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
 > → *28 weitere in* [[Panorama]]
-
-### Zeitgeist
-
-> **31.12.2026** — [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]]
->
-> Ein Uhrenverkäufer in Berlin fragt einen Amerikaner, warum so viele seiner Landsleute tun, als geschehe das alles nicht. Paul Lance trägt die Frage nach Hause und gibt sie scharf weiter.
-
-> **31.12.2026** — [[Zeitgeist/Philipp Blom — Die strauchelnde Welt|Philipp Blom — Die strauchelnde Welt]]
->
-> Wie aus dem Jubel der Jahrtausendwende in einer Generation die Zeit der Monster wurde: Philipp Blom über Entwürdigung, gesichtslose Gegner, den falschen Liberalismus und die Unterschrift, mit der Diktaturen beginnen.
-
-> **31.12.2026** — [[Zeitgeist/Gert Scobel — Der Papst, die KI und die Urteilskraft|Gert Scobel — Der Papst, die KI und die Urteilskraft]]
->
-> Der Papst schreibt über KI, und der Philosoph findet fast alles schon bekannt. Stark wird der Text dort, wo er fragt, wie viel Zeit einem Urteil bleibt.
-
-> **31.12.2026** — [[Zeitgeist/Klarsprech — Peter Thiel und ObjectionAI|Klarsprech — Peter Thiel und ObjectionAI]]
->
-> Im Frühjahr 2026 sollte ein KI-Tribunal über Journalisten richten, mitfinanziert von Peter Thiel. Nach sechs Wochen war es offline. Klarsprech ahnte schon, dass es nicht der letzte Versuch sein würde.
-
-> **30.12.2026** — [[Zeitgeist/Arne Semsrott — Wer darf in die Akten sehen|Arne Semsrott — Wer darf dem Staat in die Akten sehen?]]
->
-> Nach dem Anschlag auf das Berliner Stromnetz sollte weniger öffentlich sein. Arne Semsrott erzählt, warum er das Recht auf Akten verteidigt, und wir haben in den Akten nachgesehen.
-
-> → *57 weitere in* [[Zeitgeist]]
 
 ### Geistesblitz
 

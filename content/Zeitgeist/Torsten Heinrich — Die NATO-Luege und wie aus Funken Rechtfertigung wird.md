@@ -282,7 +282,7 @@ Uwe Krüger nannte 2017 den Machtwechsel in Kiew vorsichtig einen „Umsturz“ 
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Dieselbe Bauweise mit einem anderen Funken: Bei Sonneborn ist er ebenfalls wahr — Rüstungsfirmen verdienen am Krieg, und für den 90-Milliarden-Kredit haften am Ende die Bürger. Darauf baut er ein Gebäude, in dem Russland nicht mehr vorkommt und ein abgeschnittenes Verordnungszitat als Beweis dient.
+Auch bei Sonneborn gibt es einen wahren Kern: Rüstungsfirmen verdienen am Krieg, und für den 90-Milliarden-Kredit zahlen am Ende wohl die Bürger. Dass der Krieg deshalb geführt wird, belegt er nicht. Anders als die Erzählung, die Heinrich zerlegt, rechtfertigt er den Angriff nicht.
 
 ### → [[Zeitgeist/Claudia Wittig und Rainer Rothfuss — Frieden mit Russland ueber die Brandmauer|Claudia Wittig und Rainer Rothfuß — Frieden mit Russland über die Brandmauer]]
 

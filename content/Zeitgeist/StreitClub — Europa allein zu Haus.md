@@ -247,7 +247,7 @@ Heinrich liefert die nüchterne Bestandsaufnahme zu Europas Verteidigungsfähigk
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Sonneborn kritisiert EU-Verteidigungsausgaben als Kriegsgewinnlertum — der StreitClub verhandelt die Kehrseite: Was passiert, wenn Europa *nicht* in Sicherheit investiert? Sonneborns Transparenzforderung ist berechtigt, sein impliziter Pazifismus liefert keine Antwort auf die Souveränitätsfrage nach dem US-Rückzug.
+Sonneborn fragt, wohin das Geld für die Ukraine fließt und wer daran verdient. Der StreitClub fragt, was geschieht, wenn Europa sich nicht selbst verteidigen kann. Beide Fragen brauchen einander, so unsere Einordnung.
 
 ### → [[Konstantin Flemig — Deutschland als Ruestungs-Grossmacht]]
 

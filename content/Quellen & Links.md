@@ -7041,7 +7041,8 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 
 | | |
 |---|---|
-| **Vortrag / Video** | [Endloser Krieg](https://www.youtube.com/watch?v=PkOmgoyDTps) |
+| **Vortrag / Video** | [Endloser Krieg](https://www.youtube.com/watch?v=PkOmgoyDTps) — Kanal Martin Sonneborn, 30.04.2026 (7 Min) |
+| **Modernisiert** | 01.01.2027, samt [[DenkerVita/Martin Sonneborn\|DenkerVita]] · Abstimmungen: [HowTheyVote.eu](https://howtheyvote.eu/) · Forschung: [Charap & Priebe 2023](https://doi.org/10.7249/pea2510-1), [Sawyer u. a. 2017](https://doi.org/10.1177/0022002715600761) |
 | **Notiz** | [[Martin Sonneborn — Endloser Krieg]] |
 | **Transkript** | `Gedankenwelten/Transkripte/Sonneborn_Ukraine_Endloser Krieg_Transkript.txt` |
 | **Zitiert** | [Julian Assange, Interview Stop-the-War-Kundgebung London, 08.10.2011](https://www.youtube.com/watch?v=4j4Q6e_wbwM) |
@@ -7589,7 +7590,7 @@ Wertvolle externe Quellen — Videos, Websites, Texte — die zu den Gedankenwel
 | | |
 |---|---|
 | **Video** | [Korrumpiert \| Martin Sonneborn & Marco Bülow](https://www.youtube.com/watch?v=FfsIGJTAtDg) — Westend Verlag, Buchvorstellung, 30.03.2025 (1:18 h) |
-| **Video** | [Marco Bülow: Korruption!](https://www.youtube.com/watch?v=9vKaNRk8ikk) — Festival „Krieg & Frieden“, Volksbühne Berlin, 09.11.2025 (50 Min) |
+| **Video** | [Marco Bülow: Korruption!](https://www.youtube.com/watch?v=9vKaNRk8ikk) — Festival „Krieg & Frieden“, Volksbühne Berlin, Oktober 2025, online seit 09.11.2025 (50 Min) |
 | **Hinweis** | empfohlen von Ardalan Ibrahim in [Jung & Naiv 850 bei 2:33:25](https://www.youtube.com/watch?v=HVojqYBttw0&t=9205) |
 | **Buch** | Marco Bülow: *Korrumpiert. Wie ich fast Lobbyist wurde und jetzt die Demokratie retten will* (Westend, 2025) |
 | **Notiz** | [[Zeitgeist/Marco Buelow — Korrumpiert]] |

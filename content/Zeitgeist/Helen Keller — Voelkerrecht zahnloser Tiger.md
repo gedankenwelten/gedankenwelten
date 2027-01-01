@@ -272,7 +272,7 @@ Heinrich zeigt eine Grenze, die nicht im Recht lag: Die Ukraine hatte ATACMS und
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Sonneborn liest den Ukraine-Krieg als Geschäft des Kapitals, dem Politik und Medien die Zustimmung verschaffen; der Angreifer kommt bei ihm nicht vor. Keller liefert den nüchternen Gegenentwurf: Das Völkerrecht wirkt auch ohne zentrale Durchsetzung, weil die meisten Staaten es meist aus eigenem Interesse einhalten, und es wird von einer wachsenden Zivilgesellschaft mitgetragen.
+Sonneborn liest den Ukraine-Krieg als Geschäft des Kapitals. Für das Völkerrecht hat er trotzdem gestimmt: 2022 verurteilte er im Europaparlament den Angriff als schweren Verstoß dagegen. Keller erklärt, warum solche Sätze auch ohne Weltpolizei etwas wiegen. Die Verbindung ziehen wir.
 
 ### → [[Zeitgeist/Gilda Sahebi und Arne Semsrott — GCA 33 Liegenddemos, Schwarz-Rot, Sea-Watch]]
 

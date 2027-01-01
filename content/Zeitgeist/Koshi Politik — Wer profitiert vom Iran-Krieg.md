@@ -171,7 +171,7 @@ MONITOR ergänzt Koschis Profiteurs-Analyse um die direkte familiäre Bereicheru
 | 4 | NATO verweigert, Trump steckt fest | 17.03.2026 | [[Koshi Politik — Iran-Krieg: NATO verweigert, Trump steckt fest]] |
 - [[Kai Schöneberg — Ölkrise lohnt sich für BP (taz)]] — BP als Energie-Profiteur des Irankriegs — dasselbe Muster der Krisengewinnler auf Konzernebene.
 - [[Follow This — Die grüne Horzel in Big Oil]] — Follow This stellt die Systemfrage an die Krisengewinnler: Wie lange noch profitabel, wenn Ölnachfrage sinkt?
-- [[Martin Sonneborn — Endloser Krieg]] — Sonneborn stellt dieselbe Cui-bono-Frage für den Ukraine-Krieg: 290 Milliarden EU-Gelder als Kriegsgewinngeschäft. Dasselbe Muster wie Koschis Iran-Analyse, aber ohne die konkrete Belegführung — eher rhetorische Empörung als investigative Recherche.
+- [[Martin Sonneborn — Endloser Krieg]] — Sonneborn stellt dieselbe Frage für den Ukraine-Krieg, mit 290 Milliarden Euro Hilfe. In beiden Fällen sind die Zahlungen belegt, und offen bleibt, ob sie die Ursache sind.
 - [[Koschi Politik — TACO Tuesday, Operation Freedom abgesagt]] — Reuters bestätigt: Der Krieg hat den Atomzeitrahmen nicht verändert. Die Frage „wer profitiert?" wird damit umso dringlicher — der Krieg verfehlt sein erklärtes Ziel.
 
 ### → [[Zeitgeist/Nachtsitzung — TheTrumpWeek Oelkrise, KI-Staatsfonds, Thiel|TheTrumpWeek — Ölkrise, KI-Staatsfonds, Thiels Abgang]]

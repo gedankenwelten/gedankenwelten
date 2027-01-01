@@ -264,7 +264,7 @@ Theveßen nennt die Korruption ein Hindernis für den EU-Beitritt [▶ 57:26](ht
 
 Eigendorf hat recht, dass niemand das Ausmaß kennt und die Korruption bis an die Spitze reicht. Bei den Waffen haben die Prüfer keine Abzweigung gefunden, und die einzige harte Abflusszahl stammt aus anderen Ländern.
 
-→ Für diese Frage gibt es noch kein Panorama. Im Bestand: [[Martin Sonneborn — Endloser Krieg#Die Kontrolle, die im Zitat fehlt|Martin Sonneborn]], der der EU vorwirft, beim „hochkorrupten Oligarchenparadies“ auf Kontrolle zu verzichten; unsere Note zeigt, dass der Satz verkürzt ist und Prüfrechte bestehen.
+→ Für diese Frage gibt es noch kein Panorama. Im Bestand: [[Martin Sonneborn — Endloser Krieg#Die Kontrolle, die im Zitat fehlt|Martin Sonneborn]], der der EU vorwirft, beim „hochkorrupten Oligarchenparadies“ auf jede wirksame Kontrolle zu verzichten; unsere Note zeigt, welche Prüfrechte bestehen und wo sie schwach sind.
 
 ### Kollabieren Diktaturen plötzlich?
 

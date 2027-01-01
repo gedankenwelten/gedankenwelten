@@ -384,7 +384,7 @@ Matteis Austerität als Disziplinierung ist Gouvernementalität avant la lettre:
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Sonneborn beschreibt die Symptome, Mattei liefert die historische Diagnose: 290 Mrd Ukraine-Hilfe, Bürger zahlen durch Inflation — das ist Austerität als Klassenpolitik. Kriegsausgaben fließen nach oben (Rüstungsindustrie), Kosten nach unten (Sozialkürzungen).
+Mattei sagt, der Staat nehme Investoren das Risiko ab und garantiere bei der Rüstung den Absatz. Das ist die nüchterne Fassung des Geldkreislaufs, den Sonneborn „Kriegsgewinngeschäft“ nennt. Die Verbindung ziehen wir.
 
 ### → [[MONITOR — Fleischindustrie Menschen als Ware]]
 

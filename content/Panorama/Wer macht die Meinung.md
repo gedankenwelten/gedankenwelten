@@ -92,7 +92,7 @@ Und manches bleibt ungesagt, ohne dass es jemand verlangt. Drei staatliche Einri
 - **[[scobel — Luhmann Abklaerung der Aufklaerung#Die Überforderungsmaschine|Niklas Luhmann]]:** Eine Öffentlichkeit, die nur noch entlarvt, wird zur Dauerentlarvungsmaschine; er rät zur Abgeklärtheit.
 - **[[Walther Ziegler — Adorno in 60 Minuten#Kulturindustrie — Lachen als Betrug am Glück|Theodor W. Adorno]]:** Die Kulturindustrie gleicht den Geschmack aus Kassenlogik an, Struktur ohne Verschwörer, aber mit Folgen.
 - **[[Walther Ziegler — Heidegger in 60 Minuten#Das Man — Die Diktatur des Anonymen|Martin Heidegger]]:** „Das Man“ urteilt, wie man urteilt; die Meinung hat keinen Urheber.
-- **[[Martin Sonneborn — Endloser Krieg#Das Assange-Paradigma Afghanistan als Blaupause|Martin Sonneborn]]:** Westliche Medienapparate normalisieren Kriege; die Note hält ihm vor, dass der Aggressor bei ihm nicht vorkommt.
+- **[[Martin Sonneborn — Endloser Krieg#Das Assange-Paradigma Afghanistan als Blaupause|Martin Sonneborn]]:** Westliche Medienapparate normalisieren Kriege, die das Kapital erdacht habe; auf die Ukraine übertragen trägt das nach unserer Einordnung nicht, dort griff Russland an.
 
 </details>
 
@@ -208,7 +208,6 @@ Manche Staaten streichen lieber, als zu erfinden. Israels Militärzensur griff 2
 - **[[Adam Johnson - How to Sell a Genocide#Das Fenster, das sich schloss Oktober bis Dezember 2023|Adam Johnson]]:** Die Formel einer Regierung, „Hamas ist ISIS“, wanderte über Präsidenten und Minister in die Medien; die Propaganda verlor die Meinung und behielt die Politik.
 - **[[Holy Koolaid — Amerikanische Propaganda 7 Formen#1. US-zentrische Bildung Die Welt als Kulisse Amerikas|Holy Koolaid]]:** Westliche Staatspropaganda steckt im Unterricht und in Ritualen und wird darum nicht als solche erkannt.
 - **[[Anat Saragusti — Zensur und Pressefreiheit in Israel#Gaza ohne Zeugen|Anat Saragusti]]:** Ein Staat kann die Berichterstattung durch Zugangssperren beschneiden, ohne einen einzigen Satz zu fälschen.
-- **[[Martin Sonneborn — Endloser Krieg#Die Kernthese Krieg als Geschäftsmodell|Martin Sonneborn]]:** Kriege werden von westlichen Medienapparaten normalisiert; die Note hält ihm Putins Großmachtlogik entgegen, die bei ihm fehlt.
 
 <details><summary>Weitere Stimmen (5)</summary>
 

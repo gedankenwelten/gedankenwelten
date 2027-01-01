@@ -276,7 +276,7 @@ Die Haberman/Swan-Recherche zu Trumps drei Situation-Room-Sitzungen als Innenans
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Sonneborn behauptet abstrakt, was Navidi für den Iran-Krieg konkret belegt: Kriegsgewinnlertum durch eine „transnationale Sicherheitselite". Navidi liefert die Buchhaltung (Polymarket, BlackRock), Sonneborn bleibt bei der rhetorischen Empörung.
+Beide fragen, wer an einem Krieg verdient, Navidi beim Iran-Krieg, Sonneborn bei der Ukraine. Bei beiden ist belegt, dass Geld geflossen oder gewettet worden ist. Dass es den Krieg gemacht hat, bleibt Vermutung.
 
 ### → [[MONITOR — Trumps Milliarden mit der Praesidentschaft]]
 

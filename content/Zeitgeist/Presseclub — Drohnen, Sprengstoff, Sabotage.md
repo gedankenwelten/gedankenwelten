@@ -348,7 +348,7 @@ Die Note fragt, wer über Krieg reden darf und ob er dazusagt, was er weiß und 
 
 ### → [[Zeitgeist/Martin Sonneborn — Endloser Krieg|Martin Sonneborn — Endloser Krieg]]
 
-Die ausgearbeitete Fassung dessen, was Zuschauer Gornik in der Fragerunde nur andeutet: Je mehr Deutschland liefert, desto größer die Gefahr für die eigene Bevölkerung. Sonneborn dreht die Sorge zur Systemthese — Krieg als Geschäftsmodell einer transnationalen Sicherheitselite — und blendet dabei den Aggressor aus, was die Note selbst als blinden Fleck markiert. Kormbakis Antwort im Presseclub setzt genau dort an: Der Expansionsdrang endet nicht an der ukrainischen Grenze. Beide Notes zusammen zeigen, dass hinter derselben Angst zwei sehr verschiedene Schlüsse stehen können — und dass die Angst selbst berechtigt bleibt, ganz gleich welcher Schluss trägt.
+Zuschauer Gornik fürchtet, die Waffenhilfe gefährde die eigene Bevölkerung. Sonneborn lehnt sie aus einem anderen Grund ab: Er hält sie für ein Geschäft. Die Note trennt, was an der Kritik der Waffenhilfe ernst zu nehmen ist, von dem, was unbelegt bleibt.
 
 ### → [[Zettl-Schabath, Fischer, Strotmann — Angriffsziel Infrastruktur]]
 

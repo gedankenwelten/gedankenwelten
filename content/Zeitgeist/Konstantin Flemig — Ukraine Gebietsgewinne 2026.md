@@ -171,7 +171,7 @@ Heinrich analysiert die Frage, ob die westliche Unterstützungspolitik den Krieg
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Sonneborn liefert die Gegenthese zu Flemigs Perspektive: EU-Ukraine-Hilfen als Kriegsgewinngeschäft des militärisch-industriellen Komplexes. Wo Flemig den Aggressor Putin dokumentiert und ukrainische Gebietsgewinne zeigt, blendet Sonneborn den Angreifer komplett aus und reduziert den Krieg auf ein Finanzierungsmodell. Beide zusammen ergeben erst das vollständige Bild.
+Sonneborn fragt, wer im Westen am Krieg verdient, Flemig, was er Putin im eigenen Land nützt. Nebeneinander gelesen sind es zwei Hälften derselben Frage; die Verbindung ziehen wir.
 
 ### → [[Konstantin Flemig — Was Moskau verschweigt: Nazis und Sowjets verbündet]]
 

@@ -242,7 +242,7 @@ Der Streit, der hinter der Doku steht: Will Russland im Osten der NATO überhaup
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Dialektischer Gegenpol: Sonneborn verkörpert die vom Film geflaggte Parole („Pazifisten, aber…", Krieg als Geschäftsmodell) — und die Note markiert ihren eigenen blinden Fleck (der Aggressor wird ausgeblendet). Genau hier lebt die Doku-Frage, wie man legitime Kriegskritik von der russisch verstärkten Erzählung unterscheidet, ohne beide gleichzusetzen.
+Sonneborn kritisiert die Waffenhilfe als Geschäft, und den russischen Angriff hat er 2022 im Europaparlament verurteilt. An seinem Fall lässt sich die Frage der Doku üben: Wie trennt man eigene Kriegskritik von der, die Moskau verstärkt, ohne jeden Kritiker zum Agenten zu erklären?
 
 ### → [[Anna from Ukraine — Orbán verliert Ungarn (12.04.2026)]]
 

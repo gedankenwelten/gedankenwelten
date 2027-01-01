@@ -183,7 +183,7 @@ Münkler analysiert Krieg als politisches Instrument; Flemigs Bericht über Übe
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Sonneborn sieht EU-Rüstungshilfen als Kriegsgewinngeschäft. Flemig liefert die Zahlen, die Sonneborns These Material geben — aber auch den Kontext, der sie relativiert: Rheinmetalls Wachstum ist nicht Kriegstreiberei, sondern Antwort auf eine Bedrohungslage, die Russland geschaffen hat.
+Flemigs Zahlen zu Rheinmetall zeigen, dass die Industrie am Krieg verdient. Ob der Krieg geführt wird, damit sie verdient, wie Sonneborn meint, folgt daraus nicht. Flemigs Frage nach den Überkapazitäten im Frieden steht zwischen beiden.
 
 ### → [[StreitClub — Europa allein zu Haus]]
 

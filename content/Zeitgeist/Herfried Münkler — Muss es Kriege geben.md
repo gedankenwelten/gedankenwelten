@@ -251,7 +251,7 @@ Heinrich formuliert Münklers Strukturanalyse als konkrete Diagnose: „Eskalati
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
 
-Sonneborns These des „endlosen Krieges" als Geschäftsmodell nutzt intuitiv Münklers Konzept des perpetuierten Konflikts — aber ohne die entscheidende Ergänzung: Münkler fragt, was passiert, wenn dem Aggressor *nicht* entgegengetreten wird. Sonneborn fordert Frieden, ohne Friedensbedingungen zu benennen.
+Sonneborn erklärt die Endlosigkeit des Ukraine-Kriegs mit denen, die daran verdienen. Münkler sucht die Ursache tiefer: Es fehle ein Hüter des Friedens. Die Gegenüberstellung ist unsere.
 
 ### → [[Ruben Mawick — Als Sanitaeter an der Ukraine-Front]]
 

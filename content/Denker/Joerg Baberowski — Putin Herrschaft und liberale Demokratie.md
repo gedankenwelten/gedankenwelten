@@ -252,7 +252,7 @@ Möller liefert die Demokratietheorie zu Baberowskis Bauchgefühl: Populismus is
 Krastev liest den Populismus als Rebellion gegen die Demütigung des Nachahmungszwangs, Baberowski als Reaktion auf eine Demokratie, die „am Volk vorbei" regiert — zwei Erklärungen desselben Ressentiments. Beide nehmen die illiberale Wende ernst, statt sie als bloßen Rückfall abzutun.
 
 ### → [[Martin Sonneborn — Endloser Krieg]]
-Dieselbe Eskalationsdynamik des Ukraine-Kriegs, entgegengesetzte Blickrichtung: Sonneborn macht die westliche Kriegsökonomie zur Ursache und blendet den Aggressor aus, während Baberowski gerade die unkontrollierbare Logik der Spirale und das Diktatorendilemma Putins ins Zentrum stellt — ein Kontrast, der zeigt, wie sehr der Standpunkt das Urteil formt.
+Warum endet dieser Krieg nicht? Sonneborn sucht die Antwort im Westen, bei denen, die daran verdienen. Baberowski sucht sie in Moskau, bei einer Führung, die mit dem Rücken zur Wand steht. Die Gegenüberstellung ist unsere.
 
 ### → [[Ruben Mawick — Als Sanitaeter an der Ukraine-Front]]
 Baberowski denkt vom Tod her — erst die Endlichkeit nötigt zum Sinn; Mawick hat das nicht gedacht, sondern in einer Nahtoderfahrung durchlebt. Und Baberowskis ideologiefreie *Eigendynamik der Gewalt* (Gruppenbindung, das Wissen um den Tod der Opfer) findet im drohnendominierten Frontalltag, von dem Mawick aus erster Hand berichtet, ihre konkrete Anschauung.
