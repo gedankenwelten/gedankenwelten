@@ -1576,6 +1576,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Maja Roso Popovac|Maja Roso Popovac]]** — Architektin und Professorin in Mostar (* 1973); half, die Alte Brücke wieder aufzubauen, und schrieb über die osmanischen Steinbrücken des Landes
 
+**[[DenkerVita/Joe Hediger|Joe Hediger]]** — Sekundarlehrer, erst in Schwyz, ab 2011 in Zürich; SRF Dok zeigte 2022, was seiner Abschlussklasse von ihm geblieben ist
+
 **[[DenkerVita/Joseph Weizenbaum|Joseph Weizenbaum]]** — Informatiker am MIT (1923–2008), in Berlin geboren, 1936 geflohen; baute mit ELIZA einen der ersten Chatbots und fragte danach, was wir Computern nie überlassen sollten
 
 **[[DenkerVita/Wendy Brown|Wendy Brown]]** — Politische Theoretikerin und Kritikerin des Neoliberalismus (bis 2026 UPS Foundation Professor, heute emeritiert, Institute for Advanced Study in Princeton); Foucault-Gelehrte; Analyse: Neoliberalismus als Regierungsrationalität, nicht nur Wirtschaftspolitik; Demokratie-Aushöhlung von innen; Kernwerk *Undoing the Demos* (2015, Spitz Prize 2017); *In the Ruins of Neoliberalism* (2019); aktive akademische Widerstandspraxis gegen UC-Privatisierung

@@ -293,6 +293,10 @@ In Schneiders Straße hatten alle wenig Geld, und keiner hielt sich für einen V
 
 Der NDR-Journalist Manuel Biallas erzählt dort, wie er vorarbeitete, um sich unbezahlte Praktika leisten zu können. Eine Chefredakteurin habe ihm danach geraten, es beim Privatfernsehen zu versuchen, „Menschen wie er“.
 
+### → [[Kultur/SRF — Joes Klasse#Rösti|SRF — Joes Klasse]]
+
+Wuttigs Lehrerin weiß wohl nicht, was sie angestoßen hat. In diesem Film besuchen drei Ehemalige ihren Lehrer und sagen es ihm.
+
 ---
 
 ## Weiterdenken

@@ -255,6 +255,10 @@ Im März 2022 sieht die Familie die Bilder aus Mariupol im Fernsehen. Hier erzä
 ### → [[Zeitgeist/Musa Deli — Kinder die fuer ihre Eltern entscheiden#Beschriftete Türen|Musa Deli — Kinder, die für ihre Eltern entscheiden]]
 Deutsch lernen und sich mit Werten und Normen auseinandersetzen müsse jeder, sagt Musa Deli, Sohn eines Kölner Fordarbeiters aus der Türkei, „aber dabei sich nicht unsichtbar machen“. Raoaas Mütze stellt die Frage, wo das eine aufhört und das andere anfängt.
 
+### → [[Kultur/SRF — Joes Klasse#Einfach Beni|SRF — Joes Klasse]]
+
+Dasselbe Jahr, dieselbe Filmemacherin, nun zusammen mit Jeanne Rüfenacht. Ein Lehrer sagt dort zu einem früheren Schüler: Du warst für alle einfach Beni. Kusai nannte es „ein Schüler wie alle andern“.
+
 ---
 
 ## Weiterdenken

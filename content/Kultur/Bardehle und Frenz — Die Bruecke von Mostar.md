@@ -214,6 +214,10 @@ Dreißig Jahre nach dem Krieg fahren zwei auf Rädern durch die Herzegowina, auc
 
 Vertrauen kann auch trennen, sagt der Philosoph Martin Hartmann: Wer nur den eigenen Leuten traut, schafft ein Drinnen und ein Draußen.
 
+### → [[Kultur/SRF — Joes Klasse#Was man über solche Lehrer weiß|SRF — Joes Klasse]]
+
+Gemeinsam zur Schule zu gehen, hilft nicht von selbst, sagt die Forschung dort. Es kommt auch darauf an, ob Kinder ihre Lehrkraft als zugewandt erleben.
+
 ---
 
 ## Weiterdenken

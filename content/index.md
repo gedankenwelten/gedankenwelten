@@ -46,6 +46,54 @@ Die Gedankenwelten (luc)
 
 > → *30 weitere in* [[Denker]]
 
+### Kultur
+
+> **01.01.** — [[Kultur/SRF — Joes Klasse|SRF — Joes Klasse]]
+>
+> Sechsundzwanzig Jugendliche, einundzwanzig Sprachen und ein Lehrer, der nach dreißig Jahren Rösti etwas Neues suchte. Acht Jahre später erzählen sie, was davon geblieben ist.
+
+> **31.12.2026** — [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
+>
+> Eine Architektin hilft, die Brücke ihrer Kindheit Stein für Stein wieder aufzubauen. Der Bogen steht wieder, die Stadt braucht länger.
+
+> **30.12.2026** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
+>
+> Zwei Wochen mit dem Fahrrad durch eine Region, die man hier meist nur aus den Nachrichten kennt. Sie beschenkt ihre Gäste, bis das Ablehnen unmöglich wird.
+
+> **30.12.2026** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
+>
+> Vier Schwestern in der Sierra Maestra, kein Mann im Haus und eine Tür, die offen steht. Gefilmt von einem, der aus denselben Bergen kommt.
+
+> **25.12.2026** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
+>
+> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
+
+> → *1 weitere in* [[Kultur]]
+
+### Panorama
+
+> **01.01.** — [[Panorama/Was macht Schule mit uns|Was macht Schule mit uns?]]
+>
+> Ein Schemel in der Ecke, eine Empfehlung nach der vierten Klasse, eine Ziffer unter der Klassenarbeit, ein Handy in der Tasche: Fünf offene Fragen dazu, was Schule aus Kindern macht, und die Stimmen, die sich an ihnen reiben.
+
+> **31.12.2026** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
+>
+> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
+
+> **31.12.2026** — [[Panorama/Fortschritt|Fortschritt]]
+>
+> Zweieinhalb Jahrhunderte lang war klar, dass es besser wird. Was passiert mit einer Gesellschaft, deren Institutionen auf ein Versprechen gebaut sind, das sie selbst nicht mehr glaubt?
+
+> **30.12.2026** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
+>
+> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
+
+> **30.12.2026** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
+>
+> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
+
+> → *28 weitere in* [[Panorama]]
+
 ### Zeitgeist
 
 > **31.12.2026** — [[Zeitgeist/Paul Lance — Amerikaner fragt Deutsche ueber Trump|Paul Lance — Amerikaner fragt Deutsche über Trump]]
@@ -93,52 +141,6 @@ Die Gedankenwelten (luc)
 > Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
 
 > → *25 weitere in* [[Geistesblitz]]
-
-### Kultur
-
-> **31.12.2026** — [[Kultur/Bardehle und Frenz — Die Bruecke von Mostar|Die Brücke von Mostar]]
->
-> Eine Architektin hilft, die Brücke ihrer Kindheit Stein für Stein wieder aufzubauen. Der Bogen steht wieder, die Stadt braucht länger.
-
-> **30.12.2026** — [[Kultur/Hans Maggi — Kurdistan im Nordirak|Hans Maggi — Kurdistan im Nordirak]]
->
-> Zwei Wochen mit dem Fahrrad durch eine Region, die man hier meist nur aus den Nachrichten kennt. Sie beschenkt ihre Gäste, bis das Ablehnen unmöglich wird.
-
-> **30.12.2026** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
->
-> Vier Schwestern in der Sierra Maestra, kein Mann im Haus und eine Tür, die offen steht. Gefilmt von einem, der aus denselben Bergen kommt.
-
-> **25.12.2026** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
->
-> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
-
-> **25.12.2026** — [[Kultur/Hans Maggi — Sokotra|Hans Maggi — Sokotra]]
->
-> Allein mit dem Rad über eine Insel am Rand des Krieges: Kinder, die rennen, ein Berg ohne Wasser, eine Ziege im Arm und ein Mann von vierundsechzig Jahren, der in seiner Höhle den ganzen Tag singt.
-
-### Panorama
-
-> **31.12.2026** — [[Panorama/Wie teilt man eine endliche Welt|Wie teilt man eine endliche Welt?]]
->
-> Wer glaubt, es reiche nicht für alle, greift zu. Am Bodensee einigten sich Fischer jedes Jahr neu, beim Ozon die ganze Welt. Offene Fragen dazu, wie man teilt, was nicht mehr wächst.
-
-> **31.12.2026** — [[Panorama/Fortschritt|Fortschritt]]
->
-> Zweieinhalb Jahrhunderte lang war klar, dass es besser wird. Was passiert mit einer Gesellschaft, deren Institutionen auf ein Versprechen gebaut sind, das sie selbst nicht mehr glaubt?
-
-> **30.12.2026** — [[Panorama/Wirkt Protest|Wirkt Protest?]]
->
-> Wer laut wird, wird gehört, aber nicht unbedingt verstanden. Drei offene Fragen dazu, was Protest bewirkt: die Straße, die Störung und die Gewalt, mit dem Stand der Forschung und den Stimmen, die sich daran reiben.
-
-> **30.12.2026** — [[Panorama/Wie werden gewoehnliche Menschen zu Taetern|Wie werden gewöhnliche Menschen zu Tätern?]]
->
-> Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
-
-> **30.12.2026** — [[Panorama/Wann darf der Staat Preise setzen|Wann darf der Staat Preise setzen?]]
->
-> Zwei Ökonominnen bauten 2022 dieselbe Gaspreisbremse und erzählen sie verschieden, als Signal und als Schutz. Drei offene Fragen: Muss der Preis in der Knappheit sprechen, wer bekommt die Entlastung, und wer verdient am Deckel?
-
-> → *28 weitere in* [[Panorama]]
 
 ### GoodNews
 

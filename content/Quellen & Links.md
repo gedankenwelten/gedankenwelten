@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## SRF — Joes Klasse
+
+| | |
+|---|---|
+| **Film** | [Joes Klasse – Ein ungewöhnlicher Lehrer und seine Schülerinnen und Schüler](https://www.youtube.com/watch?v=CSFUb6aeBSY) (SRF Dok, Andrea Pfalzgraf und Jeanne Rüfenacht, 30.06.2022, 50 Min.) |
+| **Dazu** | [Joe Hediger im Werbefilm von Swiss Exams](https://www.youtube.com/watch?v=YIbQfUpN70o) (2017) · [Bildungsbericht Schweiz 2023](https://www.skbf-csre.ch/fileadmin/files/pdf/bildungsberichte/2023/BiBer_2023_D.pdf) · [Die Schulen im Kanton Zürich 2025/26](https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/bildung/bildungssystem/zahlen/berichte/die_schulen_im_kanton_zuerich_2025_2026.pdf) |
+| **Forschung** | [Jackson 2018](https://doi.org/10.1086/699018) · [Grütter u. a. 2021](https://doi.org/10.3389/feduc.2020.586709) · [Munniksma u. a. 2021](https://doi.org/10.1007/s10964-021-01507-y) |
+| **Notiz** | [[Kultur/SRF — Joes Klasse]] |
+| **Vita** | [[DenkerVita/Joe Hediger]] |
+| **Transkript** | `Gedankenwelten/Transkripte/SRF_Joes_Klasse_CSFUb6aeBSY_Transkript.txt` |
+
 ## Philipp Felsch — Hundert Jahre Foucault
 
 | | |

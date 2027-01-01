@@ -2642,3 +2642,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Haile Selassie
 **Status:** ✓ Vollanalyse → [[DenkerVita/Haile Selassie]]
+
+## Joe Hediger
+**Status:** ✓ Kurzvita → [[DenkerVita/Joe Hediger]]

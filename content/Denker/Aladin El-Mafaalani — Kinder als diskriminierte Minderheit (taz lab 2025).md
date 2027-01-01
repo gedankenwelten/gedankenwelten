@@ -372,6 +372,10 @@ Adorno hielt 1969 die Ablösung von einer Vaterfigur für den Weg zur Mündigkei
 ### → [[Zeitgeist/DIE ZEIT — Junge Menschen und die AfD|DIE ZEIT — Junge Menschen und die AfD]]
 Der Jugendforscher Simon Schnetzer beschreibt dieselbe Kluft zwischen jungen Frauen und Männern in seiner Studie von 2026 und wünscht sich ebenfalls einen Zukunftsrat, bei ihm im Kanzleramt.
 
+### → [[Kultur/SRF — Joes Klasse#Nicht nur die wenigen, die zeichnen|SRF — Joes Klasse]]
+
+Ein Lehrer in Zürich lässt die ganze Klasse über einen Faltzettel abstimmen, damit alle dahinterstehen. Es ist Mitbestimmung in ihrer kleinsten Form.
+
 ---
 
 ## Weiterdenken

@@ -308,6 +308,10 @@ Der Sohn einer syrischen Familie in der Schweiz ist froh, als seine Freunde aufh
 
 Stefania nimmt ihr Baby mit in den Unterricht, eine Schafbäuerin im Aveyron ihre Zwillinge in den Melkstand. Beide wollen etwas nicht aufgeben, das ihnen wichtig ist.
 
+### → [[Kultur/SRF — Joes Klasse#„Nein, dafür muss man studieren“|SRF — Joes Klasse]]
+
+Stefania sagt man, Weiterlernen lohne sich nicht. In Zürich redete sich eine Schülerin ihren Berufswunsch selbst aus, weil man dafür studieren müsse. Acht Jahre später studiert sie.
+
 ---
 
 ## Weiterdenken
