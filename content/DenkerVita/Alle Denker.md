@@ -1293,7 +1293,7 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 **[[DenkerVita/Helena Steinhaus|Helena Steinhaus]]** — Aktivistin (* 1987 in Bochum), Mitgründerin des Vereins Sanktionsfrei (*Es braucht nicht viel*, mit Claudia Cornelsen); veröffentlicht Bescheide vom Jobcenter fast im Wortlaut
 
-**[[DenkerVita/Martin Sonneborn|Martin Sonneborn]]** — Satiriker (geb. 1965 in Göttingen), Ex-Chefredakteur der *Titanic*, Gründer von Die PARTEI, seit 2014 im EU-Parlament
+**[[DenkerVita/Martin Sonneborn|Martin Sonneborn]]** — Satiriker (geb. 1965 in Göttingen), früher Chefredakteur der *Titanic*, Vorsitzender der Partei Die PARTEI, seit 2014 im Europaparlament
 
 **[[DenkerVita/Karim Sadjadpour|Karim Sadjadpour]]** — Iran-Fachmann bei Carnegie, Autor von „Reading Khamenei“; nimmt Irans Führung beim Wort: Die Ideologie ruiniert das Land und hält das Regime zusammen
 
