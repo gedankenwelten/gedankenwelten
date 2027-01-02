@@ -22,6 +22,24 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Spuren
+
+> **02.01.** — [[Spuren/Halbzeit-Amerika-zwischen-den-Midterms-und-2028|Halbzeit — Amerika zwischen den Midterms und 2028]]
+>
+> Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf.
+
+> **29.12.2026** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
+>
+> Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte.
+
+> **28.12.2026** — [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]]
+>
+> Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert, in Israel ist Netanjahu abgelöst. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?
+
+> **28.12.2026** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
+>
+> 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
+
 ### Zeitgeist
 
 > **01.01.** — [[Zeitgeist/Martin Sonneborn — Endloser Krieg|Martin Sonneborn — Endloser Krieg]]
@@ -44,7 +62,7 @@ Die Gedankenwelten (luc)
 >
 > Im Frühjahr 2026 sollte ein KI-Tribunal über Journalisten richten, mitfinanziert von Peter Thiel. Nach sechs Wochen war es offline. Klarsprech ahnte schon, dass es nicht der letzte Versuch sein würde.
 
-> → *58 weitere in* [[Zeitgeist]]
+> → *30 weitere in* [[Zeitgeist]]
 
 ### Denker
 
@@ -68,7 +86,7 @@ Die Gedankenwelten (luc)
 >
 > Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
 
-> → *31 weitere in* [[Denker]]
+> → *23 weitere in* [[Denker]]
 
 ### Kultur
 
@@ -87,12 +105,6 @@ Die Gedankenwelten (luc)
 > **30.12.2026** — [[Kultur/Television Serrana — Die vier Schwestern|Televisión Serrana — Die vier Schwestern]]
 >
 > Vier Schwestern in der Sierra Maestra, kein Mann im Haus und eine Tür, die offen steht. Gefilmt von einem, der aus denselben Bergen kommt.
-
-> **25.12.2026** — [[Kultur/Hans Maggi — Liberia und Sierra Leone|Hans Maggi — Liberia und Sierra Leone]]
->
-> Zwei Dörfer im Regenwald, zwei kaputte Brunnen, eine halbe Stunde Tanz. Gut eine Woche später fährt derselbe Mann neun Stunden lang an allen Menschen vorbei.
-
-> → *1 weitere in* [[Kultur]]
 
 ### Panorama
 
@@ -116,7 +128,7 @@ Die Gedankenwelten (luc)
 >
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
-> → *28 weitere in* [[Panorama]]
+> → *24 weitere in* [[Panorama]]
 
 ### Geistesblitz
 
@@ -140,31 +152,13 @@ Die Gedankenwelten (luc)
 >
 > Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
 
-> → *25 weitere in* [[Geistesblitz]]
+> → *18 weitere in* [[Geistesblitz]]
 
 ### GoodNews
 
 > **31.12.2026** — [[GoodNews/Good News - Was von 2026 bleibt|Good News — Was von 2026 bleibt]]
 >
 > Ein Tiger ist frei und wieder eingefangen, ein Vertrag gilt und schützt noch kein Meer, ein Wasserhahn hängt an der Wand. Was die guten Nachrichten eines Jahres am letzten Tag wert sind.
-
-### Spuren
-
-> **29.12.2026** — [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt, das er zerschlagen wollte?]]
->
-> Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte.
-
-> **25.12.2026** — [[Spuren/AfD-an-der-Macht-die-Probe-auf-das-Gutachten|AfD an der Macht — die Probe auf das Gutachten]]
->
-> Das GFF-Gutachten weist der AfD verfassungswidrige Ziele nach. Diese Spur beobachtet über Jahre, ob ihre Praxis das Urteil einlöst — dort, wo sie wirklich Macht hat.
-
-> **28.12.2026** — [[Spuren/Abgewaehlt-kehrt-die-Demokratie-zurueck|Abgewählt — kehrt die Demokratie zurück, wenn die Autoritären gehen?]]
->
-> Ungarn und Serbien haben ihre Autoritären abgewählt, Brasilien hat ihre Rückkehr knapp verhindert, in Israel ist Netanjahu abgelöst. Der leichtere Teil ist geschafft. Gelingt der Rückbau, ohne das Werkzeug des Vorgängers?
-
-> **28.12.2026** — [[Spuren/Ueber-sie-ohne-sie-wer-entscheidet-ueber-die-Kleinen|Über sie, ohne sie — wer entscheidet über die Kleinen?]]
->
-> 1938 hieß es in Prag „über uns ohne uns“. Diese Spur prüft an den Verhandlungen über die Ukraine, Venezuela und Taiwan, ob die Großen wieder den Rahmen ziehen, bevor die Betroffenen am Tisch sitzen.
 
 ### Gedanken
 

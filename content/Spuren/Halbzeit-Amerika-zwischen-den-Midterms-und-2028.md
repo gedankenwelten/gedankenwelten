@@ -14,7 +14,7 @@ status: offen
 spur-art: beobachtung
 review-takt: 14-tage
 eroeffnet: 2026-10-29
-aktualisiert: 2026-12-17
+aktualisiert: 2027-01-02
 description: "Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf."
 raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 ---
@@ -43,25 +43,23 @@ raetsel: "Das Passwort klebte am Schloss. Geöffnet hat trotzdem niemand."
 
 ## Lagebild
 
-*Stand 17.12.2026. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf.*
+*Stand 02.01.2027, mittags. Wird bei jedem Sweep neu geschrieben, das Alte steht im Verlauf.*
 
-Die Wahl ist ausgezählt. Im Repräsentantenhaus haben die Demokraten ab Januar **260 von 435 Sitzen**, die größte Mehrheit
-einer Partei seit der Wahl von 1990; mit den beiden Stichwahlen in Louisiana am 12. Dezember, die an die Republikaner gingen,
-waren die letzten Rennen entschieden ([Roll Call, 12.12.](https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment)).
-Im Senat halten sie 56 von 100 Sitzen, die beiden Unabhängigen mitgezählt, die mit ihnen stimmen. Dass ein Staat oder County
-die Zertifizierung am Ende verweigert hätte, haben wir nicht gefunden. In sechs Counties in Colorado haben einzelne
-Republikaner im Zählausschuss ihre Unterschrift verweigert, ohne Folgen.
+Morgen, am **3. Januar** um 12 Uhr Ortszeit, bei uns 18 Uhr, tritt der neue Kongress zusammen. Die Demokraten haben dann **260 von
+435 Sitzen** im Repräsentantenhaus und 56 von 100 im Senat, die beiden Unabhängigen mitgezählt, die mit ihnen stimmen. Hakeem
+Jeffries soll zum Speaker gewählt werden, als erster Schwarzer in diesem Amt. Die Wahl selbst hat bis hierher gehalten: Verweigerte
+Unterschriften in einzelnen Counties blieben ohne Folgen. Trump bestreitet die Niederlage nicht mehr. Seinen Zweifel an der Wahl vom
+9. November hat er aber auch nicht zurückgenommen.
 
-Trump nennt die Niederlage inzwischen in eigenen Grafiken, mit 48 verlorenen Sitzen im Haus (netto sind es 45). Zugleich schreibt er, er hätte die
-Wahl gewonnen, wenn er selbst auf dem Stimmzettel gestanden hätte. Am 9. November hatte er gefragt, ob irgendjemand glaube, diese „Wahl“ sei
-ehrlich gewesen; zurückgenommen hat er das nicht (→ Verlauf 15.11.).
+Der alte Kongress hat sein größtes Gesetz liegen lassen. Das Verteidigungsgesetz scheiterte zum ersten Mal seit 1961, am Streit um den
+Iran-Krieg. Über hundert Kandidaten Trumps bestätigte der Senat noch in einem einzigen Paket. Das Geld für die Regierung reicht bis
+zum **19. März**.
 
-Bis zum 3. Januar regieren die alten Mehrheiten. Das Geld für die Regierung reicht jetzt bis zum **19. März**, ohne Auflagen
-für den Iran-Krieg und ohne das zusätzliche Geld, das die Regierung für das Pentagon wollte. Das Verteidigungsgesetz steckt
-fest. Gegen das zweite Epstein-Gesetz legte Trump am 16.12. sein Veto ein; das Repräsentantenhaus überstimmte es am 17.12. mit
-415 zu 5 Stimmen, der Senat am selben Tag mit 98 zu 1. Damit ist es Gesetz; Justizminister Blanche will es vor Gericht anfechten. Die künftige Mehrheit hat ihre Themen benannt: Begnadigungen, Korruption, Epstein. Eine Amtsenthebung
-treibt ihre Führung vorerst nicht voran. Als Nächstes schauen wir auf die letzten Abstimmungen im Senat vor Weihnachten, auf die
-Waffenruhe in der Ukraine vom 24. bis 26. Dezember und auf den **3. Januar**.
+Nach außen war die letzte Woche der alten Mehrheit die unruhigste seit der Wahl. Am 28. Dezember bombardierten die USA den Hafen von
+Havanna, in der Nacht zum 2. Januar griffen sie mit Israel erneut den Iran an. Beides geschah ohne Zustimmung des Kongresses. Die neue
+Mehrheit will in ihren ersten Tagen darüber abstimmen, die Einsätze zu beenden. Ein Veto könnte sie nur mit vielen Republikanern
+überstimmen. Als Nächstes schauen wir auf die Vereidigung, auf diese Abstimmungen und auf den **12. Januar**, für den der künftige
+Vorsitzende des Streitkräfteausschusses im Senat, Jack Reed, Verteidigungsminister Hegseth zur Anhörung aufgefordert hat.
 
 ---
 
@@ -138,7 +136,12 @@ Keine These, aber feste Stellen, an denen hingesehen wird. Jede gilt für **beid
 | 16./17.12.2026 | Epstein-Gesetz: Veto und Überstimmung | Trumps Veto am 16.12. kurz vor Mitternacht; das Haus überstimmt es am 17.12. mit 415 zu 5, der Senat mit 98 zu 1; das Gesetz gilt |
 | **11.12.2026** | **Haushaltsfrist** | Überbrückung bis 19.03.2027, unterschrieben am 12.12.; keine Auflagen zum Iran-Krieg |
 | 14./15.12.2026 | G20-Gipfel in Doral | Putin kam nicht, er sprach per Video; Abschlusserklärung ohne Ukraine- und Iran-Krieg |
-| **03.01.2027, 12 Uhr** | **Neuer Kongress** | alte Mandate enden; Wahl des Speakers, Vereidigung |
+| 20.12.2026 | Letzter Sitzungstag des Senats vor den Feiertagen | über 100 Kandidaten Trumps in einem Paket bestätigt; das Verteidigungsgesetz bleibt liegen |
+| 28.12.2026 | US-Angriff auf den Hafen von Havanna | ohne Zustimmung des Kongresses; schriftlich unterrichtet am 29.12. |
+| 01./02.01.2027 | erneuter Angriff der USA und Israels auf den Iran | ohne Zustimmung des Kongresses |
+| **03.01.2027, 12 Uhr** (18 Uhr bei uns) | **Neuer Kongress** | alte Mandate enden; Wahl des Speakers, Vereidigung |
+| Januar 2027, angekündigt | Abstimmungen zu Kuba und Iran | ob die neue Mehrheit ein Ende der Einsätze verlangt und wie viele Republikaner mitgehen |
+| 12.01.2027, angesetzt | Anhörung Hegseths im Streitkräfteausschuss des Senats | ob der Minister kommt und was er zum Iran-Krieg sagt |
 | 2027 | erste Vorladungen, Anhörungen | ob und wie der Kongress aufsieht |
 | **19.03.2027** | **nächste Haushaltsfrist** | die erste, bei der die neue Mehrheit Bedingungen stellen kann |
 | erste Hälfte 2027 | Schuldengrenze von 41,1 Bio. Dollar | ob sie zum Druckmittel wird (→ [[Spuren/Dalios Fenster — Amerikas Schuldenlast bis November 2028\|Dalios Fenster]]) |
@@ -306,6 +309,72 @@ den *„Bazillus“*, der *„in diesem Kulturkampf auch die Demokraten erfasst�
 ---
 
 ## Verlauf
+
+### 2027-01-02 — Der letzte Tag der alten Mehrheit
+
+**Befund** (Stand 2. Januar, mittags)**:** *Bis zur Übergabe.* Das **Verteidigungsgesetz** ist gescheitert, zum ersten Mal seit 1961. Das
+Repräsentantenhaus lehnte es mit 216 zu 205 ab, mit 15 Republikanern
+([Guardian, 17.12.](https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure)).
+Im Senat kamen am 20.12. 56 von 60 nötigen Stimmen zusammen; die Demokraten verlangten Grenzen für den Iran-Krieg
+([Kyiv Independent](https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/)). Sold und
+laufende Ausgaben hängen daran nicht, wohl aber die Solderhöhung und neue Programme. In derselben Nacht bestätigte der Senat mit 50 zu 47
+ein Paket von **103 Kandidaten** Trumps, meist für weniger umstrittene Posten. Zwei lehnte er mit republikanischen Stimmen ab, und über
+Kari Lake stimmte er gar nicht ab
+([AP](https://spectrumlocalnews.com/us/snplus/public-safety/2026/12/20/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majority-s-final-acts)).
+
+Das **Chipgesetz**, das China den Zugang zu amerikanischer Technik erschwert, hatte der Kongress einstimmig beschlossen. Trump
+unterschrieb es nicht und legte auch kein Veto ein; damit gilt es seit dem 2. Januar
+([The Hindu/Reuters, 02.01.](https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece)).
+Eine weitere große Runde von Begnadigungen haben wir nach dem 3. Dezember nicht gefunden.
+
+*Danach, schon vorher.* Jack Reed, der den Streitkräfteausschuss des Senats übernimmt, hat Verteidigungsminister Hegseth für den 12. Januar
+zur Anhörung über den Iran-Krieg aufgefordert
+([Guardian, 22.12.](https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate)). Auf der Gegenseite fehlte hier bisher
+ein Schritt vom November: Trump wies Firmen mit Bundesaufträgen an, Anfragen des Kongresses mit dem Weißen Haus abzustimmen. Wer
+sich weigert, riskiert seine Aufträge. Jamie Raskin, der den Justizausschuss übernimmt, hält sie für so
+verbindlich wie ein internes Rundschreiben: *„It doesn't mean anything in terms of federal law“* ([CNN, 23.11.](https://www.cnn.com/2026/11/23/politics/trump-democrats-investigations-congress)).
+
+*Quer dazu: nach außen.* Am **28.12.** bombardierten die USA eine Marinewerft in **Havanna**. Der Brief an den Kongress vom Tag darauf nennt als
+Ziel Anlagen, in denen Kuba Drohnen entwickle und lagere, und als Grund den Schutz von Amerikanern und der nationalen Sicherheit. Trump
+beruft sich auf sein Amt als Oberbefehlshaber
+([Lawfare](https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes)). Die künftigen Vorsitzenden der
+beiden Geheimdienstausschüsse sagten nach der Unterrichtung, nichts darin habe auf eine unmittelbare Bedrohung hingedeutet
+([The Hill](https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/)). Den Hergang
+erzählt die Note [[Zeitgeist/Bert Hoffmann — Kuba unter dem Druck der USA#Was seither geschah|Bert Hoffmann — Kuba unter dem Druck der USA]].
+
+In der Nacht zum **2. Januar** griffen die USA und Israel erneut den **Iran** an. Trump begründet das mit Arbeit an atomaren und chemischen
+Waffen und mit Anschlagsplänen gegen amerikanische Politiker ([BBC, 02.01.](https://www.bbc.co.uk/news/articles/cmkggry0lkxgo)). Was im Iran
+geschieht, verfolgt die Spur [[Spuren/Iran-hat-der-Krieg-das-Regime-gestaerkt|Iran — hat der Krieg das Regime gestärkt?]].
+
+Jeffries kündigte für die kommende Woche ein bindendes Gesetz an, das den Iran-Krieg beenden soll, der Abgeordnete Ro Khanna für den 3. Januar
+einen Antrag auf Amtsenthebung
+([Al Jazeera, 02.01.](https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran)).
+Auch zu Kuba soll abgestimmt werden ([BBC, 29.12.](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo)). Gegen ein Veto bräuchte es in beiden
+Kammern zwei Drittel. Stimmen alle Demokraten zu, fehlen nach unserer Rechnung 30 Republikaner im Haus und 11 im Senat.
+
+*Drei Stimmen.* Der scheidende Mehrheitsführer John Thune stellt sich hinter den Angriff auf den Iran: Er unterstütze *„President Trump's
+commitment to protecting our country“*, die Aggression gegen Amerika müsse enden ([NTD](https://www.ntd.com/congressional-democrats-condemn-iran-strikes-vow-to-end-conflict_1194736.html)).
+Die konservative National Review hält es für ein legitimes Ziel, Kubas Drohnen auszuschalten, die Begründung aber für *„quite plainly
+pretextual“*: Von der Bedrohung habe man Berichten zufolge seit fast einem Jahr gewusst, und so lange hätte Trump den Kongress fragen können
+([Leitartikel](https://www.nationalreview.com/article/trump-s-improvisational-cuba-policy)). Der Republikaner Don Bacon, der das Haus verlässt,
+gibt dem alten Kongress die Note *„D for dysfunction“* ([Guardian, 02.01.](https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership)).
+
+**Deutung:** Zwei Monate lang war die Gegenprobe zu Theveßens These offen: Bleibt die Außenpolitik ruhig, trägt sie nicht. Ruhig ist sie
+nicht geblieben. Dass die Wahlniederlage der Grund war, ist damit nicht gezeigt. Am nächsten kommt dem ein Bericht von Axios, den wir nur aus
+zweiter Hand kennen. Demnach trieb Trump die Entscheidung selbst voran: Er suchte einen letzten Schlag, um den Sieg erklären und viele
+Soldaten heimholen zu können. Beschlossen wurde der Angriff am 22. Dezember, und Trump schlug den 31. vor, auch weil am 3. Januar der neue
+Kongress zusammentritt
+([Iran International](https://www.iranintl.com/en/202701027759) · [European Pravda](https://www.yahoo.com/news/politics/articles/axios-reveals-trump-decided-resume-102600478.html)).
+Stimmt das, dann trägt ein Teil der These: Trump sucht draußen einen Sieg. Ob er ihn sucht, weil er zu Hause verloren hat, sagt der Bericht
+nicht. Er will damit einen Krieg beenden, der schon lief, und er nutzt die letzten Tage, in denen noch niemand bremst. Für den Kongress ist die Folge in beiden Fällen dieselbe: Die erste Machtprobe der neuen Mehrheit gilt dem Krieg.
+
+**Gegenbeobachtung:** (1) Der Iran-Krieg begann im Februar, der Angriff auf Venezuela lag noch davor. Trump führte also schon Krieg, als er im
+Inneren kaum gebremst war. (2) Den Plan für den neuen Angriff stellte das Militär ihm laut Axios schon im Oktober vor, vor der Wahl. Als
+Gründe für den Zeitpunkt nennt der Bericht auch den Regierungswechsel in Israel und die festgefahrenen Gespräche. (3) Als Sieg taugt
+der Angriff auf Kuba zu Hause bisher nicht: 58 Prozent sind dagegen, 27 dafür (Washington Post, nach
+[Al Jazeera](https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics)). (4) Auch der alte
+Kongress hätte bremsen können. Eine bindende Resolution zum Iran hielt der Senat im Juli auf (BBC, 29.12.). (5) Ob die Firmen der
+Verfügung folgen, wissen wir nicht, und eine Klage des Justizministeriums gegen das Epstein-Gesetz haben wir nicht gefunden.
 
 ### 2026-12-17 — Das Veto, und die eigene Partei folgt nicht
 
@@ -814,6 +883,10 @@ allen voran Koschi und das ZDF.
   verteidigt, haben wir gesucht, aber nur kurz, und im Dezember keine gefunden. Daraus folgt nicht, dass es keine gibt. Dazu ein
   Fehler aus Eile: Am 03.12. haben wir „noch nichts zu sehen“ geschrieben, und am selben Tag kamen 63 Gnadenakte. Wer einen Tag
   beschreibt, der noch läuft, schreibt besser dazu, bis wann er geschaut hat.
+- **Eine These, die uns gerade gefällt (02.01.).** Zwei Angriffe in fünf Tagen, und Theveßens Satz vom Präsidenten, der seine Siege draußen
+  sucht, liest sich wie bestätigt. Gerade darum steht oben auch, was dagegen spricht: Der Krieg gegen den
+  Iran ist älter als die Niederlage, der Plan auch. Das stärkste Stück für die These, der Bericht von Axios, liegt uns nur nacherzählt vor.
+  Einen Verteidiger haben wir diesmal gefunden, Thune. Zitiert ist er mit einer Erklärung, nicht mit einem Argument.
 - **Ein Wort, das wir meiden.** „Manipulation“ benennt eine Absicht. Wo die Absicht nicht belegt ist, schreiben
   wir, was geschah: Klage, Liste, Durchsuchung, Werbespot.
 
