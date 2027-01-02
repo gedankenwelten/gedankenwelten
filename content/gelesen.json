@@ -45,8 +45,8 @@
   },
   {
    "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-   "leser": 39,
-   "aufrufe": 45
+   "leser": 40,
+   "aufrufe": 46
   },
   {
    "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -359,6 +359,11 @@
      "aufrufe": 12
     },
     {
+     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
+     "leser": 10,
+     "aufrufe": 12
+    },
+    {
      "pfad": "/DenkerVita/Der-Dara",
      "leser": 9,
      "aufrufe": 12
@@ -367,11 +372,6 @@
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 9,
      "aufrufe": 12
-    },
-    {
-     "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 9,
-     "aufrufe": 11
     },
     {
      "pfad": "/DenkerVita/Mark-Reicher",
@@ -655,8 +655,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 39,
-     "aufrufe": 45
+     "leser": 40,
+     "aufrufe": 46
     },
     {
      "pfad": "/DenkerVita/Manuel-Koschi-Politik",
@@ -970,8 +970,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 111,
-     "aufrufe": 124
+     "leser": 112,
+     "aufrufe": 125
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1275,8 +1275,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 111,
-     "aufrufe": 124
+     "leser": 112,
+     "aufrufe": 125
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
@@ -1570,8 +1570,8 @@
     },
     {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
-     "leser": 26,
-     "aufrufe": 26
+     "leser": 27,
+     "aufrufe": 27
     },
     {
      "pfad": "/DenkerVita/Albert-Moukheiber",

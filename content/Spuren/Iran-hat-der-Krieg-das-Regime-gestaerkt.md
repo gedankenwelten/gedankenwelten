@@ -16,6 +16,7 @@ tags:
 status: offen
 konfidenz: 60%
 review-takt: 21-tage
+spur-feed: true
 eroeffnet: 2026-06-19
 aktualisiert: 2027-01-02
 presseschau_aktualisiert: 2026-09-12
@@ -40,18 +41,18 @@ raetsel: "Einer schlug auf den Riss im Krug. Hält er seitdem, oder klingt er nu
 > Ziel des Krieges war, eine **atomar strebende, terror-stützende Macht zu zerschlagen** — Irans Bombe und
 > Urananreicherung *und* den Staat, der Hisbollah, Hamas und Huthis stützt (was als „Achse des Bösen"
 > gerahmt wird). *Nicht* das Wohl der iranischen Menschen, das nie das Motiv war. Im März
-> ging das Amt an seinen Sohn **Mojtaba**. Am 2. Januar 2027 griffen beide
-> Länder erneut gemeinsam an. Diese **Spur** verfolgt *nicht* die Schuldfrage,
+> ging das Amt an seinen Sohn **Mojtaba**. Am 2. Januar 2027 griffen die USA
+> und Israel erneut gemeinsam an. Diese **Spur** verfolgt *nicht* die Schuldfrage,
 > sondern eine **These über die Wirkung**: Hat der Krieg sein *eigenes* Ziel verfehlt — und als Nebenwirkung
 > das innerlich wankende Regime **gefestigt** statt zerschlagen? Ein Schlag, der schweißt statt zu brechen.
 
 *Stand 02.01.2027, 15:10 Uhr MEZ · neuer Angriff der USA und Israels, ob Mojtaba Khamenei lebt, ist umstritten · unsere
 Einschätzung: 60 %, unverändert seit dem 08.11. · Was wir vermuten und woran wir merken, ob
-wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
+wir falsch liegen, steht weiter unten, unter [[#Die These|Die These]].*
 
 ---
 
-## Verlauf
+## Das Neueste
 
 ### 2027-01-02 — Ein neuer Angriff, Mojtaba Khameneis Schicksal umstritten (Konfidenz 60 % → 60 %)
 
@@ -138,6 +139,71 @@ festgelegten Bedingungen geschwächt oder widerlegt. Sie unterscheiden nicht, we
 **Nächste Station:** ein Lebenszeichen Khameneis oder eine Bestätigung seines Todes · was die IAEO über die Anlagen sagen kann ·
 der neue US-Kongress ab dem 03.01. · der 8. und 9.01., Jahrestag der Nächte mit den meisten Toten · Review 19.01., früher,
 sobald Gesichertes vorliegt.
+
+## Stimmen aus der Welt
+
+*Wie Menschen anderswo darüber denken. Es sind ihre Lesarten, nicht unsere. Geprüft haben wir, dass sie es so geschrieben
+oder gesagt haben, nicht, ob sie recht behalten. Die Übersetzungen sind von uns.*
+
+### Zum Angriff vom 2. Januar
+
+„Sie haben wieder angegriffen.“ So beginnt ein kurzer Text, den der iranische Philosoph Mohammad Reza Nikfar noch am selben Tag bei
+*Radio Zamaneh* veröffentlichte, einem persischen Exilmedium in Amsterdam, dessen Chefredakteur er bis 2023 war. Der Angriff
+verletze offen das Völkerrecht, Washington wolle keine Verhandlung, sondern die Kapitulation. Zwinge der Kongress Trump zum Abbruch, dann stehe man wieder dort, wo im
+Frühjahr nach vierzig Tagen die großen Angriffe endeten, nur mit mehr Spannung und mehr Misstrauen. *„Diese Atmosphäre treibt die
+iranische Regierung in die Unnachgiebigkeit“*, schreibt Nikfar. Der eigentliche Schlag treffe die Menschen im Land: *„Wer Krieg will, will das Elend der Menschen.“*
+([Radio Zamaneh](https://www.radiozamaneh.com/910554), persisch)
+
+Der jordanische Iran-Forscher Mahjoob Zweiri arbeitet am Forschungszentrum von Al Jazeera. Der Sender gehört Katar; das Land vermittelt und
+wurde an diesem Tag selbst getroffen. Zweiri zählt den dritten Krieg, nach dem vom Juni 2025 und dem, der im Februar 2026 begann. Diesmal, vermutet er, sollten nicht das System, sondern seine Gesichter
+ausgetauscht werden. Darauf würde er nicht wetten: Druck von außen spalte die iranische Elite oft tiefer und lasse sie vor mutigen Entscheidungen zögern.
+Er *„verfestigt, was er zu brechen sucht“*, schreibt Zweiri über diesen Druck. Im zweiten Krieg habe das Überleben des Systems als Sieg gegolten, zu einem hohen
+Preis. Im dritten genüge das nicht mehr, nun müsse Iran eine lange aufgeschobene Frage beantworten: *„Überleben, wofür?“*
+([Al Jazeera](https://www.aljazeera.net/opinions/2027/1/2/%D8%A3%D8%A8%D8%B9%D8%AF-%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%85%D8%B1%D8%B4%D8%AF-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%AC%D8%B9%D9%84), arabisch)
+
+In Pakistan, das ebenfalls vermittelt, lässt Ishtiaq Ahmad den Ausgang offen. Er ist emeritierter Professor für Internationale Beziehungen in Islamabad
+und leitet heute die zwischenstaatliche Organisation COMSATS. Für den Angriff sieht er keine Rechtfertigung, gibt aber auch Teheran viel Schuld an verspielten
+Friedenschancen. Dass Luftschläge allein das System zerlegen, hält er für unwahrscheinlich. Anders sein könne diesmal die Lage im Inneren, denn die Wirtschaft sei
+verwüstet und das Land isoliert. *„Ob die Aggression von außen erneut den nationalen Zusammenhalt festigt oder den inneren
+Zerfall beschleunigt, bleibt abzuwarten“*, schreibt Ahmad. ([The Friday Times](https://www.thefridaytimes.com/02-Jan-2027/iran-attack-now-pakistan-can), englisch)
+
+### Was schon vorher gesagt wurde
+
+**April 2026, aus einem Londoner Exilblatt.** Elaheh Boghrat ist Chefredakteurin von *Kayhan London*. Das Blatt bekennt sich offen zu Reza
+Pahlavi, dem Sohn des gestürzten Schahs. Die Gefahr ist für sie ein Kriegsende, bei dem das Regime bleibt. Ende der Krieg *„nicht
+mit dem Sturz dieses Regimes“*, schreibt sie in der sechsten Kriegswoche, dann ende *„weder der Krieg zwischen dieser Herrschaft und dem Volk
+noch ihr Krieg mit Israel und den USA“*. Lange dauern dürfe er trotzdem nicht, denn das ermüde die Gesellschaft und gebe dem Regime
+Gelegenheit, sich durch einen Handel zu retten. ([Kayhan London, 04.04.2026](https://kayhan.london/1405/01/15/399951/), persisch)
+
+**Juni 2026, aus Chile.** Gonzalo Bustamante Kuschel, Professor an der Universidad Adolfo Ibáñez, erkennt in Washingtons Rechnung ein Bild aus seinem
+eigenen Erdteil. Man habe Iran für die Herrschaft eines Caudillo gehalten, eines starken Mannes, mit dem auch sein Regime fällt. Die
+Islamische Republik aber ruhe auf Institutionen, die einander stützen. *„Der Kopf rollte; der Körper blieb stehen“*, schreibt er. Iran gehe
+*„geschwächt, verarmt, verwundet“* daraus hervor, *„aber ganz“*. Das war zwei Tage nach dem Memorandum, das dann nur drei Wochen hielt.
+([CIPER, 19.06.2026](https://www.ciperchile.cl/2026/06/19/el-error-de-la-decapitacion-a-iran-lo-que-firmo-trump/), spanisch)
+
+**März 2026, in einem afrikanischen Magazin.** Priscillia Kounkou Hoveyda ist iranisch-kongolesische Filmemacherin und forscht an der
+Universität Kapstadt über Schwarze Menschen in Iran. Sie ist gegen den Krieg und stellt eine andere Frage als diese Spur. Rechts feierten manche den Krieg, links stellten sich
+manche hinter die Islamische Republik, sagt sie, *„und die ist eine Theokratie. Wer also steht bei alldem hinter den Menschen und
+ihrem Recht auf Selbstbestimmung?“* Manche Iraner fürchteten die Bomben, andere sagten, sie sollten
+fallen, weil sie die Diktatur satthätten. Ihre eigene Meinung zähle nicht mehr als deren. Am liebsten wäre ihr, das
+Land könnte frei abstimmen. ([Africa Is a Country](https://africasacountry.com/2026/03/who-speaks-for-iran), Gespräch vom 11.03.2026, englisch)
+
+### Wen wir nicht gehört haben
+
+Aus dem Land selbst kommt in diesem Abschnitt niemand zu Wort. Das Netz ist nach der Messgruppe NetBlocks fast ganz abgeschaltet. Und wer sich äußert, geht
+ein Risiko ein: Über 60.000 Festnahmen wegen Meinungsäußerung zählte die Menschenrechtsorganisation HRANA von Jahresbeginn bis Ende Oktober 2026
+([HRANA](https://www.en-hrana.org/monthly-report-october-2026-human-rights-situation-in-iran/)). Was in Iran gedruckt wird, können wir darum
+schwer als freie Meinung lesen. Aus Lateinamerika fanden wir zum neuen Angriff noch keine Stimme. Aus Afrika fanden wir erst nach dem Eintrag oben eine, die
+Erklärung eines muslimischen Gelehrtenrats in Kapstadt, der den Angriff Staatsterror nennt
+([Cape Times](https://iol.co.za/capetimes/news/2027-01-02-iran-attacks-cape-town-ulama-board-calls-on-sa-government-to-break-its-silence/)).
+Auch aus dem Irak und dem Jemen fehlt uns jemand. Gesucht haben wir nur wenige Stunden.
+
+Ausführlicher kommen bei uns zu Wort: der Historiker Bader Al-Saif aus Kuwait, der beide Seiten verurteilt und daran erinnert, dass man
+[[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn#Näher als Teheran|Nachbarn bleibt]]; die deutsch-iranische Journalistin Natalie Amiri, die im April 2026 von Menschen
+in Iran [[Zeitgeist/Natalie Amiri — Hoelle auf Erden im Iran#Keine Sammlung hinter der Fahne, aber auch keine Hoffnung mehr|keine Sammlung hinter der Fahne hörte, aber auch keine Hoffnung mehr]];
+und der Reformdenker [[Denker/Abdolkarim Soroush — Reformation des Glaubens von innen|Abdolkarim Soroush]], der auf Wandel von innen setzt.
+
+## Was bisher geschah
 
 ### 2026-12-29 — Ein ausgeschlagener Rang, kaum noch Öl, ein Jahr danach (Konfidenz 60 % → 60 %)
 
@@ -845,6 +911,11 @@ oder wenn Iran seine regionalen Allianzen rekonstituiert.
 
 ## Stimmenspektrum
 
+*Bis zum 02.01.2027 haben wir die Stimmen zum Krieg hier in Tabellen gesammelt, geordnet nach Nähe zum Krieg. Sie bleiben als
+Nachschlagewerk stehen. Was Menschen anderswo denken, steht seitdem oben unter [[#Stimmen aus der Welt|Stimmen aus der Welt]].*
+
+<details><summary>Die Tabellen, Juni 2026 bis 02.01.2027</summary>
+
 *Wie blickt die Welt gleichzeitig aus verschiedenen Winkeln auf den 17.06.2026 — nicht nur die Default-Quellen. Jede Stimme mit Provenienz, keine Diskreditierung.*
 
 | Ring | Stimme | Lesart | Bias-Flag |
@@ -904,6 +975,8 @@ oder wenn Iran seine regionalen Allianzen rekonstituiert.
 | **Globaler Süden — Malaysia** | Premierminister Anwar Ibrahim: Die Angriffe verletzten Irans Souveränität und die UN-Charta, der berichtete Anschlag auf Khamenei sei *„equally deplorable“* ([CNA](https://www.channelnewsasia.com/world/regional-governments-reaction-us-israeli-strikes-iran-6746566)) | sofortiges Ende der Angriffe, zurück an den Verhandlungstisch | mehrheitlich muslimisches Land, nicht am Krieg beteiligt |
 | **Globaler Süden — Indien** | Premierminister Modi: Die Angriffe gefährdeten Frieden und Stabilität der ganzen Region ([DW](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504)) | Zurückhaltung auf allen Seiten, Schutz der Zivilisten | verurteilt keine Seite; ein Inder starb in Dubai |
 
+</details>
+
 ## Verbindungen
 
 ### → [[Zeitgeist/Staiy — News Briefwahl, Femizid und Erbschaftssteuer (28.08.2026)|Staiy — News Briefwahl, Femizid und Erbschaftssteuer (28.08.2026)]]
@@ -936,7 +1009,7 @@ Das augenzwinkernde Schwester-Stück: Die hier ernst eingehegte „banale Obama-
 
 ### → [[Zeitgeist/Bader Al-Saif — Wir bleiben Nachbarn|Bader Al-Saif — Wir bleiben Nachbarn]]
 
-Eine Stimme vom Golf, die im Stimmenspektrum bisher fehlt: Bader Al-Saif, Historiker aus Kuwait, verurteilt den Krieg der USA und Israels und ebenso Irans Angriffe auf die Nachbarn. Im Dezember rechnete er mit einem Konflikt auf niedriger Flamme.
+Eine Stimme vom Golf, die in den Tabellen des Stimmenspektrums fehlt: Bader Al-Saif, Historiker aus Kuwait, verurteilt den Krieg der USA und Israels und ebenso Irans Angriffe auf die Nachbarn. Im Dezember rechnete er mit einem Konflikt auf niedriger Flamme.
 
 ### → [[Zeitgeist/Carnegie-Panel — Bauen dauert Jahrzehnte#Überleben genügt|Carnegie-Panel — Bauen dauert Jahrzehnte, Zerstören Wochen]]
 
