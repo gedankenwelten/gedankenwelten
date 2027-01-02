@@ -33,6 +33,15 @@ Ein Absatz, der ganz fett steht (`**Frohe Weihnachten**`), erscheint als Gruß u
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2027-01-02 · Welttag der Introvertierten
+
+Im Herbst 2011 schlug die Psychologin Felicitas Heyne in ihrem Blog diesen Tag vor und suchte ihm den 2. Januar aus: Weihnachten und Neujahr sind überstanden, die Verwandten sind abgereist, und manche holen wohl zum ersten Mal wieder tief Luft. Amtlich ist er nicht. Wer gern für sich ist, ist darum noch nicht einsam, und wer unter Leuten sitzt, kann es trotzdem sein. Was tut dir gut, wenn alle gegangen sind?
+
+- [[Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit]] — sie nennt sich selbst introvertiert und sagt, auch wer das Alleinsein genießt, braucht die anderen, nur ein bisschen anders
+- [[Ruediger Safranski — Wie bleiben wir menschlich]] — den Mut, ein Einzelner zu sein, und wann Alleinsein guttut
+- [[ARTE 42 — Koennen wir uns aendern]] — was an unserer Art fest ist und was sich dehnen lässt
+- [[Josef Pieper — Glueck im Schauen]] — können wir noch dasitzen, wenn nichts zu tun ist?
+
 ## 2027-01-01 · Weltfriedenstag
 
 Im Dezember 1967 bat Papst Paul VI. alle Menschen guten Willens, den ersten Tag des Jahres dem Frieden zu widmen, als Hoffnung und als Versprechen. Seither begeht ihn die katholische Kirche jeden 1. Januar, heute zum sechzigsten Mal. Die Botschaft dazu handelt diesmal von Maschinen: Je weniger Zeit zwischen Erkennen und Angreifen bleibt, desto nötiger werde ein Mensch, der bewusst entscheidet. Wo hättest du im neuen Jahr gern mehr Zeit für ein Urteil?
