@@ -111,7 +111,7 @@ Bei Kindern ist es noch deutlicher: Als Schutz nennt die erste systematische Üb
 - **[[Benneckenstein und Wichmann — Zwischen Hass und Ausstieg#Weckt der Rechtsstaat auf?|Felix Benneckenstein]]** (Rechtsstaat): Junge TikTok-Neonazis melden sich meist nach einer Hausdurchsuchung; die Forschung sagt, früh und verlässlich wirkt, hart kaum — und als unfair erlebt erzeugt Trotz.
 - **[[Marcant und Eichi — Ausstieg aus der Neonazi-Szene#Alkohol, Angst und eine stille Grenze|Eichi]]** (Gegenbefund): Seine private Grenze bei Waffen hat ihn nicht aus der Szene geführt — er hat sie nie laut gesagt.
 - **[[DW Reporter — AfD und rechte Influencer in Sachsen-Anhalt#Die Symbole, und was Wegsehen kostet|Ein junger AfD-Anhänger]]:** „Ich distanziere mich stark davon“ — und bleibt. Wissen allein löst keinen Ausstieg aus.
-- **[[Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird#Die These|Spur Loosh]]** (übertragbar, Verschwörungsglaube): Widerlegung tötet kein Weltbild; die Peripherie fällt ab, der Kern bleibt.
+- **[[Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird#Die These|Spur Loosh]]** (übertragbar, Verschwörungsglaube): Eine geplatzte Vorhersage beendet kein Weltbild; der Termin wird zu einem Vorgang, den nichts mehr widerlegt. Dass nur ein Kern bleibt, hat sich dort nicht bestätigt.
 - **[[Florian Homm - Ich war eine Leistungsmaschine#Die Leere an der Spitze — Der Ausstieg|Florian Homm]]** (übertragbar): Leere auf dem Gipfel, dann eine Partnerin, die fragt, wer etwas von ihm will.
 
 - **[[Oschmann und Kowalczuk — Kraenkung oder Freiheitsschock#Abendbrottisch und Baseballschläger|Ilko-Sascha Kowalczuk]]** (Familie): „Diese Baseballschläger, die sind jetzt Eltern“ — die stärkste Sozialisationsinstanz sei der Abendbrottisch.

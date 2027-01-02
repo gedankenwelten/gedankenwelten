@@ -410,7 +410,7 @@ Rosa beschreibt Resonanz als echte Verbindung — als ein Berührt-werden von de
 
 ### → [[Spuren/Loosh-und-Solar-Flash-was-aus-einer-datierten-Prophezeiung-wird|Loosh & Solar-Flash]]
 
-Das kosmische Erwähltheitsgefühl der „schlafenden Götter" bedient narzisstische Kompensationsbedürfnisse. Isolation und innere Leere sind die Einstiegsbedingungen — das Loosh-Narrativ bietet in einem Schritt: vollständige Welterklärung, Feindbilder, kosmische Mission und Sonderstatus als „Erwachter".
+„Du bist nicht verrückt. Du bist nur endlich wach“, sagt das Video, mit dem die Spur beginnt. Dass der Satz Menschen erreicht, die sich nicht gesehen fühlen, ist unsere Vermutung. Über die einzelnen Menschen, die ihm zuhören, sagt sie nichts.
 
 ### → [[Jonathan Haidt — Die moralischen Wurzeln von Liberalen und Konservativen]]
 
