@@ -44,7 +44,7 @@ Die Gedankenwelten (luc)
 >
 > Nicht welches Modell das beste ist entscheidet die KI-Ära, sondern ob die Schicht zwischen Mensch und Wissen zentral und besessen bleibt — oder offen und anfechtbar wird.
 
-> → *4 weitere in* [[Spuren]]
+> → *5 weitere in* [[Spuren]]
 
 ### Zeitgeist
 
