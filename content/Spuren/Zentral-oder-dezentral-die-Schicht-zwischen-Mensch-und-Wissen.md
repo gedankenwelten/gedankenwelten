@@ -102,7 +102,8 @@ Manipulation, Kontrollverlust), gilt: *„Open-weight release may not proceed un
 internally documented margin of safety“*. Im selben Papier steht: *„We remain committed to the open-weight approach“*
 ([DeepSeek, Kurzfassung als PDF, Kopie](https://ismg-cdn.nyc3.cdn.digitaloceanspaces.com/asset_files/external/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf);
 [TechNode](https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/)).
-Bisher hat DeepSeek weiter veröffentlicht, zuletzt im Dezember eine neue Fassung von V4.1 Flash
+Ganz neu ist das nicht: Z.ai, auch bekannt als Zhipu, hatte die Gewichte von GLM-5.3 schon im August rund zwei Wochen zurückgehalten, um das Modell wegen seiner
+Hacking-Fähigkeiten vorher zu prüfen ([Z.ai](https://z.ai/blog/glm-5.3)), und gab sie dann frei. Bisher hat DeepSeek weiter veröffentlicht, zuletzt im Dezember eine neue Fassung von V4.1 Flash
 ([Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)).
 
 *(2) Das US-Embargo steht jetzt im Gesetz.* Der Kongress beschloss den Export Controls Modernization Act im Dezember einstimmig. Seit dem
