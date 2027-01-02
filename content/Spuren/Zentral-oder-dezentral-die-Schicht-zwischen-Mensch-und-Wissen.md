@@ -10,11 +10,13 @@ tags:
   - überwachung
   - year-2026
 status: offen
-konfidenz: 32%
+konfidenz: 30%
 review-takt: 30-tage
 eroeffnet: 2026-06-15
-aktualisiert: 2026-12-01
+aktualisiert: 2027-01-02
+modernisiert: 2027-01-02
 description: "Nicht welches Modell das beste ist entscheidet die KI-Ära, sondern ob die Schicht zwischen Mensch und Wissen zentral und besessen bleibt — oder offen und anfechtbar wird."
+raetsel: "Das Buch durfte jeder mitnehmen. Die Druckerpresse blieb im Haus."
 ---
 
 # Zentral oder dezentral — wer kontrolliert das Sprachmodell zwischen Mensch und Wissen?
@@ -37,59 +39,152 @@ description: "Nicht welches Modell das beste ist entscheidet die KI-Ära, sonder
 > heutigen US-Champions wirklich erodiert — oder ob der Wert nur in Schichten wandert, die man nicht
 > öffnen kann (Compute, Distribution). Eine These mit *eingebautem Gegner* (Jevons), die sterben darf.
 
----
+*Stand 02.01.2027 · unsere Einschätzung: 30 %, zuletzt 32 % · Was wir vermuten und woran wir merken, ob wir falsch liegen,
+steht [[#Die These|unter dem Verlauf]].*
 
-## Die These
+*Offengelegt: Diese Spur ist mit Claude geschrieben, einem Modell von Anthropic. Die Firma kommt hier als Beteiligte vor, und
+Opus 5.6, das am 02.01.2027 die zitierte Rangliste anführt, hat den jüngsten Eintrag geschrieben. Was Anthropic über sich selbst sagt,
+ist als Selbstauskunft gekennzeichnet. Mehr dazu im [[#Gleichmut-Spiegel|Gleichmut-Spiegel]].*
 
-> **Stand (Konfidenz 32 %, seit 01.12.2026):** Der eigentliche Machtkampf der KI-Ära läuft auf der Achse
-> **Zentralisierung gegen Dezentralisierung**, nicht auf der Achse „wer hat das beste Modell". Die
-> Geschäftsmodelle der heutigen US-Champions (OpenAI, Anthropic, Google, Meta) *verlangen*
-> Zentralisierung — sie monetarisieren Modell-Knappheit, Cloud-Miete oder die Datenader. Eine seltsame
-> Koalition aus geopolitischen Gegnern (China, Apple, EU, Globaler Süden, Privacy-Bewegung) treibt aus
-> *unvereinbaren* Gründen die Dezentralisierung. Die These-in-progress: Open Weights + lokale KI werden
-> den zentralen Burggraben erodieren. **Konfidenz bewusst niedrig**, weil ein starker Gegen-Mechanismus
-> dagegensteht (Jevons, siehe Falsifikation).
+## Was bisher geschah
 
-Drei Schichten sind dabei zu unterscheiden — sie können getrennt gewinnen oder verlieren:
+*Ein Überblick für alle, die neu hier sind, Stand 02.01.2027. Die Daten in Klammern führen zu dem Eintrag, in dem die Quellen stehen.*
 
-| Schicht | Zentral (Status quo) | Dezentral (Herausforderer) |
+Zwischen einem Menschen und dem, was er wissen will, sitzt heute oft ein Sprachmodell. Die stärksten gehören wenigen Firmen und
+laufen in deren Rechenzentren. Daneben gibt es offene Modelle: Ihre fertig trainierten Werte, die „Gewichte“, darf jeder
+herunterladen und selbst betreiben. Als die US-Regierung im Juni 2026 zwei Modelle von Anthropic vom Netz nehmen ließ, warb das
+ungewollt für die offenen ([[#2026-06-15 — Anlage: die Achse formt sich (Konfidenz — → 50 %)|15.06.]]). Seitdem laufen zwei Bewegungen nebeneinander.
+
+**Offen wird das Alltägliche.** Auf einem Vermittler für Entwickler liefen im August erstmals mehr als die Hälfte aller Tokens, der
+Wortstücke, in denen solche Modelle rechnen, über offene Modelle; vom Geld bekamen sie 14 % ([[#2026-10-11 — Die Mehrheit der Tokens ist offen, das Geld bleibt geschlossen (Konfidenz 34 % → 37 %)|11.10.]]). Im September waren es
+23 %, bei geänderter Zählung ([[#2026-10-29 — Das Geld folgt den offenen Tokens, die Spitze zieht davon, und lokal wird teuer (Konfidenz 37 % → 34 %)|29.10.]]). Auf einem zweiten Marktplatz kamen sie Ende November auf 78 % der Tokens und gut
+ein Viertel der Ausgaben ([[#2027-01-02 — Das Embargo wird Gesetz, und die Offenheit bekommt Bedingungen (Konfidenz 32 % → 30 %)|02.01.]]). Die Preise fallen.
+
+**Zentral bleiben Geld, Chips und die Spitze.** Billigere Modelle haben die Nachfrage nach Rechenleistung nicht gesenkt, sondern erhöht.
+Nvidia will Hugging Face kaufen, die Plattform, auf der die offenen Modelle liegen ([[#2026-09-10 — Nvidia kauft Hugging Face: der Burggraben absorbiert die Offenheit (Konfidenz 50 % → 34 %)|10.09.]]); abgeschlossen ist das nicht.
+Die Rechenzentren ziehen den Speicher an sich, darum werden gerade die Geräte teurer, auf denen eine eigene KI laufen könnte
+([[#2026-10-29 — Das Geld folgt den offenen Tokens, die Spitze zieht davon, und lokal wird teuer (Konfidenz 37 % → 34 %)|29.10.]]). Die stärksten Modelle sind geschlossen, und ihr Vorsprung wuchs im November. Zugleich rückten die offenen Modelle nach, die man
+tatsächlich herunterladen kann ([[#2026-12-01 — Kimi liefert, Qwen schließt, und die Spitze springt (Konfidenz 34 % → 32 %)|01.12.]]).
+
+**Die Probe heißt China.** Viele der stärksten offenen Modelle kommen von dort. Ob das ein strategischer Zug ist oder eine Notlösung, würde sich zeigen,
+wenn die USA ihr Chip-Embargo aufgäben. Stattdessen steht es jetzt im Gesetz. Alibaba hielt im November sein
+neues Flaggschiff zurück ([[#2026-12-01 — Kimi liefert, Qwen schließt, und die Spitze springt (Konfidenz 34 % → 32 %)|01.12.]]), DeepSeek will seit Dezember starke Modelle erst nach einer Prüfung öffnen, hat aber bisher keines zurückgehalten ([[#2027-01-02 — Das Embargo wird Gesetz, und die Offenheit bekommt Bedingungen (Konfidenz 32 % → 30 %)|02.01.]]).
+
+**Was aus unserer Vermutung wurde.** Wir vermuteten im Juni, dass offene Gewichte und lokale KI den Vorsprung der großen Anbieter
+aushöhlen, und gaben dem 50 %. Im September trat ein, was wir vorab als Widerlegung notiert hatten: Die Nachfrage nach Rechenleistung stieg trotz
+freier Modelle, und die großen US-Firmen verdienten daran. Ob das von Dauer ist, zeigt ein einzelnes Quartal nicht, darum ist die Spur
+weiter offen. Seit Oktober sieht es eher nach Aufteilung aus als nach Verdrängung. Das Alltägliche läuft
+offen, die schwerste Arbeit geschlossen.
+
+| Eintrag | Unsere Einschätzung | Was den Ausschlag gab |
 |---|---|---|
-| **Silizium** | Nvidia / CUDA | Chinas paralleler Stack (Huawei Ascend / CANN), Inferenz-Chips (Groq, Cerebras, Apple Silicon) |
-| **Modell** | geschlossene Frontier-Labs | Open Weights (Meta/Llama, DeepSeek, Qwen, Mistral) |
-| **Datenader** | Cloud, Surveillance-Capital (Google/Meta) | On-Device (Apple PCC), Federated Learning, Privacy |
+| [[#2026-06-15 — Anlage: die Achse formt sich (Konfidenz — → 50 %)|15.06.]] | 50 % | Beginn der Spur |
+| [[#2026-09-10 — Nvidia kauft Hugging Face: der Burggraben absorbiert die Offenheit (Konfidenz 50 % → 34 %)|10.09.]] | 34 % | Nvidias Umsatz verdoppelt sich trotz offener Modelle, und Nvidia will Hugging Face kaufen |
+| [[#2026-10-11 — Die Mehrheit der Tokens ist offen, das Geld bleibt geschlossen (Konfidenz 34 % → 37 %)|11.10.]] | 37 % | die Mehrheit der Tokens läuft über offene Modelle, die großen Labore senken ihre Preise |
+| [[#2026-10-29 — Das Geld folgt den offenen Tokens, die Spitze zieht davon, und lokal wird teuer (Konfidenz 37 % → 34 %)|29.10.]] | 34 % | der Abstand zur Spitze wächst, lokale Geräte werden teurer |
+| [[#2026-12-01 — Kimi liefert, Qwen schließt, und die Spitze springt (Konfidenz 34 % → 32 %)|01.12.]] | 32 % | Alibaba hält sein Flaggschiff zurück, die Spitze springt |
+| [[#2027-01-02 — Das Embargo wird Gesetz, und die Offenheit bekommt Bedingungen (Konfidenz 32 % → 30 %)|02.01.]] | 30 % | DeepSeek knüpft die Öffnung seiner stärksten Modelle an Bedingungen |
 
-## Falsifikation
+*In Prozent steht, für wie wahrscheinlich wir unsere Vermutung halten. Das ist ein Urteil, keine Messung.*
 
-*Vorab registriert am 15.06.2026 — wird nicht nachträglich aufgeweicht. Die Stränge zeigen bewusst in
-verschiedene Richtungen; das ist die Ehrlichkeit der These.*
-
-**Bestätigt (Dezentralisierung erodiert den Burggraben), wenn:**
-- Open-Weight-/lokale Modelle erodieren *nachweisbar* die Preismacht geschlossener Modelle (sinkende
-  Token-Margen, Druck auf Capex-ROI der Hyperscaler), oder
-- weitere „DeepSeek-Momente" bewegen die Märkte strukturell (nicht nur Tages-Schock), oder
-- On-Device / Privacy (Apple-Linie) gewinnt messbar Anteil, oder ein Commons-/Copyleft-Trainingsmodell
-  erreicht Frontier-Nähe.
-
-**Widerlegt (Zentralisierung gewinnt / der Graben war woanders), wenn:**
-- **Jevons gewinnt:** Compute-Nachfrage *steigt* trotz Gratis-Modellen, der Wert wandert dauerhaft in
-  Schichten, die man nicht open-sourcen kann (Compute, Distribution), und die zentralen US-Champions
-  *profitieren* von der Commoditisierung, oder
-- die Frontier-Lücke geht wieder so weit auf, dass offene Modelle strukturell abgehängt bleiben, oder
-- Bequemlichkeit schlägt Souveränität: lokal/offen bleibt dauerhaft eine Nische, die Mehrheit *wählt*
-  den bequemen Cloud-Spiegel freiwillig.
-
-**Kalt, wenn:**
-- ~12–18 Monate Koexistenz ohne klare Verdrängung, kein erkennbarer Trend, das Thema zersplittert in
-  Einzeldebatten ohne Muster.
-
-> [!note] Eingebaute Sonde — der China-Test
-> Bleibt China bei Open Weights, *wenn das Chip-Embargo fällt*? Bleibt offen → die Offenheit war
-> Meisterzug (asymmetrische Waffe). Schließt China zu → sie war Notlösung (Tugend aus dem Zwang). Diese
-> eine Beobachtung trennt zwei Deutungen, die heute nicht zu trennen sind.
+---
 
 ## Verlauf
 
+### 2027-01-02 — Das Embargo wird Gesetz, und die Offenheit bekommt Bedingungen (Konfidenz 32 % → 30 %)
+
+**Befund — Modell und Cloud:**
+
+*(1) DeepSeek knüpft seine Offenheit an Bedingungen.* Anfang Dezember veröffentlichte das chinesische Labor eine Richtlinie zu den Risiken
+seiner Modelle. Ohne Zusatzprüfung darf danach nur heraus, was schwächer ist als das stärkste offene Modell; wer es erreicht oder
+übertrifft, braucht Auflagen und eine ausdrückliche Freigabe. Erreicht ein Modell in einem von vier Risikofeldern die Weltspitze (Cyberangriffe, chemische und biologische Gefahren,
+Manipulation, Kontrollverlust), gilt: *„Open-weight release may not proceed unless the red-line analysis concludes with an
+internally documented margin of safety“*. Im selben Papier steht: *„We remain committed to the open-weight approach“*
+([DeepSeek, Kurzfassung als PDF, Kopie](https://ismg-cdn.nyc3.cdn.digitaloceanspaces.com/asset_files/external/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf);
+[TechNode](https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/)).
+Bisher hat DeepSeek weiter veröffentlicht, zuletzt im Dezember eine neue Fassung von V4.1 Flash
+([Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)).
+
+*(2) Das US-Embargo steht jetzt im Gesetz.* Der Kongress beschloss den Export Controls Modernization Act im Dezember einstimmig. Seit dem
+02.01. gilt er ohne Trumps Unterschrift ([The Hindu nach Reuters](https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece)).
+Die Regel vom November, die chinesischen Firmen den Fernzugang zu US-Chips in ausländischen Rechenzentren erschwert, kann das
+Handelsministerium nun nicht mehr allein zurücknehmen. Binnen 60 Tagen soll es endgültige Regeln vorlegen, nach Lesart der Kanzlei
+Sidley auch für Chips in den USA selbst
+([Sidley](https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways)).
+Wie sehr der Druck die offenen Labore trifft, beschreibt Reuters nach anonymen Quellen: Zhipus nächstes großes Modell ist verspätet, zum
+Teil, weil OpenAI und Anthropic es erschweren, mit den Antworten ihrer Modelle eigene zu trainieren (Destillation). Die Chip-Regeln könnten es
+weiter verschieben. Moonshot rechnet mit doppelt so langen Abständen zwischen seinen großen Modellen, falls der Zugang zu Rechenleistung im
+Ausland ganz wegfällt
+([Reuters in der Straits Times](https://www.straitstimes.com/asia/east-asia/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say)).
+
+*(3) China will KI per Gesetz regeln und nimmt offene Modelle zum Teil aus der Haftung.* Der Entwurf vom 31.12. hat 81 Artikel, Kommentare
+sind bis zum 29.01. möglich ([NPC Observer](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/)). Bei schweren Vorfällen dürften Behörden
+Systeme unterbrechen ([Guardian](https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact)).
+Wer ein Modell offen und kostenlos bereitstellt und dessen Risiken beschreibt, kann nach Artikel 74 von der Haftung für Schäden durch
+andere frei sein, außer bei Vorsatz und grober Fahrlässigkeit
+([China IP Law Update, mit Übersetzung](https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/)).
+Dass die Exportkontrolle für große Modelle vom Oktober in Kraft gesetzt wäre, haben wir nicht gefunden.
+
+*(4) Die Spitze legt noch einmal vor und zieht Grenzen.* Im Index von Artificial Analysis führt Claude Opus 5.6 (22.12.) mit 65
+Punkten, das beste offene Modell ist weiter Kimi K3.1 Pro mit 43
+([Rangliste](https://artificialanalysis.ai/leaderboards/models), Fassung 5.1.1, abgelesen am 02.01.). Das sind 22 Punkte. Mit den 18 vom
+01.12. lässt sich das nicht vergleichen, weil der Index seitdem umgebaut wurde. In derselben Fassung wären es ohne Opus 5.6 19 Punkte (unsere
+Rechnung). MiniMax M4 steht ebenfalls bei 43, seine Gewichte sind für den 04.01. angekündigt
+([Hugging Face](https://huggingface.co/MiniMaxAI/MiniMax-M4)). OpenAI gibt sein neues Modell GPT-Ada einem Bericht
+zufolge nur an eingeladene Partner. Eine breite Veröffentlichung ist vorerst nicht geplant, viele Fähigkeiten sollen aber in allgemein
+verfügbare Modelle einfließen
+([heise, 21.12.](https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html)). Anthropic sperrt Opus 5.6 für
+Forschung am Vortraining, der ersten Stufe beim Bau großer Sprachmodelle; solche Anfragen beantwortet ein älteres Modell. Als Gründe nennt
+die Firma die Sicherheit und ausdrücklich auch, dass China nicht aufholen soll. Ihre eigenen Forschungsmodelle haben diese Grenze nicht
+([Anthropic, 18.12.](https://www.anthropic.com/news/expanding-safeguards-ai-research), Selbstauskunft).
+
+*(5) In der Breite gewinnt das Offene weiter.* Auf dem Marktplatz OpenRouter liefen in der Woche ab dem 23.11. 78 % der Tokens über offene
+Modelle, ein Jahr zuvor 31 %. Vom Geld behalten die geschlossenen knapp drei Viertel; bis März waren es rund 90 %. (Die 86 % vom 01.12.
+stammten aus einer anderen Auswertung derselben Plattform, für die Woche davor.) Der
+Durchschnittspreis je Token fiel von Januar bis November um 84 %
+([OpenRouter](https://openrouter.ai/state-of-ai/2026)). Alibaba hält Qwen4-Max weiter zurück, öffnete Anfang Dezember aber ein kleines Modell
+derselben Reihe unter freier Lizenz
+([heise](https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html)). Aus den USA kamen offene
+Modelle von Amazon und Meta dazu ([Hugging Face](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026);
+[Epoch AI](https://epoch.ai/data-insights/laptop-open-models-eci-gap)).
+
+**Befund — die Datenader:**
+
+*(6) Der Laptop holt die Spitze nach elf Monaten ein, aber der Laptop wird teurer.* Offene Modelle, die auf ein MacBook mit 48 GB passen,
+erreichen den Stand der Spitze im Schnitt 11,2 Monate später (90-%-Intervall: 9,8 bis 12,2; Epoch AI, ebd.). Der Marktforscher IDC erwartet
+für 2027, dass der PC-Absatz um weitere 11,2 % sinkt und die Preise um 15,7 % steigen, vor allem wegen der Speicherknappheit
+([heise, 04.12.](https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html)).
+
+*(7) Fünf Bewerbungen für drei große europäische Rechenzentren.* So viele zählte die EU-Kommission nach Ablauf der Frist am 30.12., aus
+Deutschland, Italien, Spanien und Portugal ([Adnkronos](https://jen.jiji.com/partners/adnkronos/20261231KRONOS-202612121915944084_eng/)). Zwei
+kommen laut der Agentur ANSA aus Deutschland ([TMCnet](https://insight.tmcnet.com/insight/eu-gets-five-bids-for-three-ai-gigafactories-as-italy-joins-378561)).
+Für die mittelgroßen läuft die Frist bis zum 04.02.
+
+*(8) Nvidia und Hugging Face.* Die EU-Kommission prüft die Übernahme, auf Nvidias eigenen Antrag. Bis zur Freigabe darf sie nicht vollzogen
+werden, geplant ist der Abschluss im ersten Halbjahr 2027
+([heise, 21.12.](https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html)).
+
+*(9) Ohne neue Zahl:* Nvidias nächster Quartalsbericht steht aus, damit auch ein neuer Stand zu Jevons. Apple nennt weiter keinen Anteil der Anfragen,
+die auf dem Gerät beantwortet werden.
+
+**Deutung:** Beide Bewegungen gehen weiter, jede auf ihrem Feld. Im Alltag gewinnt das Offene, auch beim Geld, langsamer. An der Spitze
+verliert es, und dort kommt etwas Neues hinzu. Bisher schien vor allem offen, ob offene Modelle die Spitze einholen *können*. Jetzt
+ist auch offen, ob ein Labor, das sie einholt, sein Modell dann noch freigibt. DeepSeeks Bedingung trifft genau die Modelle, auf die unsere Vermutung
+angewiesen ist: offene, die so stark sind wie die besten geschlossenen. Darum sinkt die Einschätzung um zwei Punkte.
+
+Der China-Test rückt weiter weg. Ein Embargo, das im Gesetz steht, kann keine Regierung allein aufgeben. Weil viele der stärksten offenen Modelle
+aus China kommen, trifft es nach unserer Einschätzung die offene Seite stärker als die geschlossene. Und an der Spitze ziehen die Anbieter selbst
+Grenzen: OpenAI gibt sein neuestes Modell vorerst nur Eingeladenen, Anthropic sperrt seines für einen Teil der KI-Forschung.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Soweit wir sehen, hat DeepSeek bisher nichts zurückgehalten. Eine Prüfung vor der
+Freigabe ist noch kein Nein, und das Labor bekennt sich im selben Papier zur Offenheit. **(b)** Chinas Gesetzentwurf entlastet offene Anbieter bei der
+Haftung. Das spricht dafür, dass der Staat die Offenheit will. **(c)** Der gewachsene Abstand hängt wieder an einem einzigen neuen Modell, und
+mit MiniMax M4 steht das nächste offene bereit. **(d)** Der Anteil offener Modelle am Geld ist auf OpenRouter seit März von rund
+10 % auf gut ein Viertel gestiegen. Das deutet auf schwindende Preismacht, allerdings nur auf einem Marktplatz für Entwickler.
+
 ### 2026-12-01 — Kimi liefert, Qwen schließt, und die Spitze springt (Konfidenz 34 % → 32 %)
+
+<details><summary>Den Eintrag vom 01.12.2026 lesen</summary>
 
 **Befund — Modell und Cloud:**
 
@@ -102,7 +197,8 @@ eine Billion Parameter, *„Fully open-weight and European-trained“* ([Mistral
 
 (2) **Qwen schließt.** Alibaba bringt am 16.11. Qwen4-Max ohne Gewichte; VentureBeat fand *„no public commitment to
 release Qwen4-Max's weights“* ([VentureBeat](https://venturebeat.com/technology/alibabas-qwen4-max-cuts-ai-task-costs-but-benchmarks-show-an-uneven-challenge-to-frontier-rivals)).
-Es ist das erste geschlossene Flaggschiff der Reihe.
+Es ist das erste geschlossene Flaggschiff der Reihe. *(Berichtigt am 02.01.2027: Es ist nicht das erste. Schon Qwen3.6-Plus, die
+damalige Fassung der [Flaggschiff-Reihe](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen3-6-plus-to-accelerate-agentic?_p_lc=1) vom 02.04.2026, erschien [ohne Gewichte](https://openrouter.ai/state-of-ai/2026).)*
 
 (3) **Die Spitze springt.** Anthropic bringt am 09.11. Claude Fable 5.2, OpenAI am 17.11. GPT-6.2 Astra, Google im November
 drei Gemini-4-Modelle. Im Index von Artificial Analysis führt Fable 5.2 mit 65 Punkten; das beste offene Modell, Kimi
@@ -143,7 +239,7 @@ Zu Speicherpreisen und PC-Markt gab es im November keine neue frei lesbare Zahl;
 
 **Deutung:** Beide Seiten feuern wieder, aber die Widerlegt-Seite stärker. Bei der Fähigkeit springt die Spitze, und
 geschlossen ist sie nicht nur im Westen: Mit Qwen4-Max schließt zum ersten Mal ein chinesisches Labor sein Flaggschiff,
-ohne dass das Embargo fällt. Das ist kein Test der China-Sonde, deren Bedingung („wenn das Chip-Embargo fällt“) nicht
+ohne dass das Embargo fällt *(berichtigt am 02.01.2027: nicht zum ersten Mal, siehe oben unter 2)*. Das ist kein Test der China-Sonde, deren Bedingung („wenn das Chip-Embargo fällt“) nicht
 eingetreten ist. Es zeigt aber, dass Offenheit in China eher eine Entscheidung der Labore ist als eine Linie des Staates:
 Moonshot öffnet weiter, Alibaba nicht. Jevons hält in aller Deutlichkeit. Für die Bestätigt-Seite spricht, dass ein
 Modell mit 2,8 Billionen Parametern frei auf Hugging Face liegt und offene Modelle auf dem offenen Marktplatz fast alle
@@ -157,7 +253,11 @@ nicht mehr; ihr Wegfall ist kein Gegenbefund, nur eine Lücke. **(c)** Dass Peki
 Veröffentlichungen plant, spricht dafür, dass der Staat die Offenheit nicht bremsen will. Alibabas Schritt kann
 kommerzielle Gründe haben, die mit der Achse dieser Spur nichts zu tun haben.
 
+</details>
+
 ### 2026-10-29 — Das Geld folgt den offenen Tokens, die Spitze zieht davon, und lokal wird teuer (Konfidenz 37 % → 34 %)
+
+<details><summary>Den Eintrag vom 29.10.2026 lesen</summary>
 
 *Dieser Sweep nimmt auf Lucs Wunsch die Datenader genauer in den Blick: private und lokale KI. Was vor dem 11.10.
 geschah und bisher fehlte, ist als Nachtrag markiert.*
@@ -269,7 +369,11 @@ schrumpft nicht, sie wächst nur langsamer als die Cloud.
 > | Cloud-Assistenten | ChatGPT 1,2 Mrd./Woche · Gemini 1 Mrd. | 09–10/2026 | OpenAI, Google |
 > | Anteil auf dem Gerät beantworteter Anfragen | **nicht veröffentlicht** (Apple, Google, Microsoft) | — | — |
 
+</details>
+
 ### 2026-10-11 — Die Mehrheit der Tokens ist offen, das Geld bleibt geschlossen (Konfidenz 34 % → 37 %)
+
+<details><summary>Den Eintrag vom 11.10.2026 lesen</summary>
 
 **Befund:** (1) **Offene Modelle verarbeiten erstmals die Mehrheit der Tokens.** Im August liefen nach dem
 [Vercel AI Gateway Production Index (17.09.)](https://vercel.com/blog/ai-gateway-production-index-september-2026)
@@ -326,9 +430,11 @@ Jevons selbst sein: billigere Tokens, mehr Volumen, größere Rechnungen für Re
 an den Ausgaben bleibt stabil. **(d)** Der Absturz von Fable bei den Ausgaben zeigt, wie dünn der Aufpreis für
 Spitzenfähigkeit ist. Das stützt die These der Massenware, nicht die Zentralisierung.
 
----
+</details>
 
 ### 2026-09-10 — Nvidia kauft Hugging Face: der Burggraben absorbiert die Offenheit (Konfidenz 50 % → 34 %)
+
+<details><summary>Den Eintrag vom 10.09.2026 lesen</summary>
 
 **Befund:** Vier Datenpunkte aus dem Fenster 15.06.–10.09. — 87 Tage ohne Sweep, bei 30-Tage-Takt.
 
@@ -390,10 +496,14 @@ Fable 5.1 um bis zu 45 % (02.09.), OpenAI und Anthropic stecken in einem Preiskr
 Anbietern (golem 14.08.). Preismacht, die erodiert, ist genau die *Bestätigt*-Bedingung dieser Spur — sie
 feuert leise gegen den lauten Rest.
 
+</details>
+
 ### 2026-06-15 — Anlage: die Achse formt sich (Konfidenz — → 50 %)
 
+<details><summary>Den Eintrag vom 15.06.2026 lesen</summary>
+
 **Befund:** Nüchterne Ausgangslage. (1) **Präzedenz:** DeepSeeks Open-Weight-Release (Jan 2026/2025)
-sprengte an einem Tag ~600 Mrd. $ aus Nvidia — Funktionsnachweis, dass Commoditisierung Märkte bewegt.
+sprengte an einem Tag ~600 Mrd. $ aus Nvidia *(berichtigt am 02.01.2027: Das war am 27. Januar 2025, [CNBC](https://www.cnbc.com/2025/01/27/nvidia-sheds-almost-600-billion-in-market-cap-biggest-drop-ever.html))* — Funktionsnachweis, dass Commoditisierung Märkte bewegt.
 (2) **Offene Herausforderer:** Meta/Llama (US!), DeepSeek/Qwen (China), Mistral (EU) liefern
 Open-Weight-Modelle nahe der Spitze. (3) **Paralleler Hardware-Stack:** China baut Ascend/CANN —
 inkompatibel zu CUDA, eine *Bifurkation* des Substrats. (4) **Datenader-Front:** Apple setzt auf
@@ -412,7 +522,79 @@ Compute-Nachfrage. Der eigentliche Graben ist vielleicht gar nicht das Modell (d
 sondern Compute, Distribution (800 Mio. ChatGPT-Nutzer) und der Applikationslayer. Dann *profitieren*
 die US-Champions von Commoditisierung. Dazu: Bequemlichkeit schlägt fast immer Souveränität.
 
+</details>
+
+## Die These
+
+> **Was wir vermuten** (unsere Einschätzung: 30 %, zuletzt geprüft 02.01.2027): Der eigentliche Machtkampf der KI-Ära läuft zwischen
+> **Zentralisierung und Dezentralisierung**, nicht um das beste Modell. Die Geschäftsmodelle der heutigen US-Champions (OpenAI, Anthropic,
+> Google, Meta) *verlangen* Zentralisierung: Sie verdienen an knappen Modellen, an der Miete für die Cloud oder an der Datenader, also
+> daran, dass die Daten der Menschen durch ihre Hände fließen. Eine seltsame Koalition aus geopolitischen Gegnern (China, Apple, EU,
+> Globaler Süden, Privacy-Bewegung) treibt aus *unvereinbaren* Gründen die Dezentralisierung. Unsere These auf Probe: Offene Gewichte und
+> lokale KI werden den zentralen Burggraben aushöhlen.
+>
+> **Was wir daraus erwarten:** Die Preismacht der geschlossenen Modelle sinkt nachweisbar, oder KI auf dem eigenen Gerät
+> gewinnt messbar Anteil. Die genauen Maßstäbe stehen im nächsten Abschnitt.
+>
+> **Was dagegensteht:** ein starker Gegen-Mechanismus, das Jevons-Paradox. Was billiger wird, wird mehr verbraucht, und daran verdienen die,
+> denen die Rechenleistung gehört. Darum ist die Einschätzung bewusst niedrig.
+
+Drei Schichten sind dabei zu unterscheiden — sie können getrennt gewinnen oder verlieren:
+
+| Schicht | Zentral (Status quo) | Dezentral (Herausforderer) |
+|---|---|---|
+| **Silizium** | Nvidia / CUDA | Chinas paralleler Stack (Huawei Ascend / CANN), Inferenz-Chips (Groq, Cerebras, Apple Silicon) |
+| **Modell** | geschlossene Frontier-Labs | Open Weights (Meta/Llama, DeepSeek, Qwen, Mistral) |
+| **Datenader** | Cloud, Surveillance-Capital (Google/Meta) | On-Device und Private Cloud (Apple), Federated Learning, Privacy |
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 15.06.2026 festgelegt, bevor wir wussten, wie es ausgeht, und seitdem nicht aufgeweicht. Am 02.01.2027 haben wir sie in ganze Sätze
+gebracht, ohne sie in der Sache zu ändern; die Einträge nennen sie „Bestätigt“, „Widerlegt“ und „Kalt“. Die Stränge zeigen bewusst in verschiedene Richtungen; das ist die Ehrlichkeit der These.*
+
+**Wir lägen richtig, wenn** eines davon eintritt, denn dann höhlt die Dezentralisierung den Burggraben aus:
+
+- Offene oder lokale Modelle erodieren *nachweisbar* die Preismacht geschlossener Modelle. Zeichen dafür sind sinkende Margen je
+  Token und Druck auf die Rendite der Investitionen bei den großen Cloud-Anbietern (den „Capex-ROI der Hyperscaler“).
+- Weitere „DeepSeek-Momente“ bewegen die Märkte strukturell, nicht nur als Schock für einen Tag.
+- KI auf dem eigenen Gerät oder mit geschützten Daten, die Linie von Apple, gewinnt messbar Anteil. Oder ein Modell, dessen Training unter einer
+  Gemeingut-Lizenz steht (Commons oder Copyleft), erreicht die Nähe der Spitze.
+
+**Wir lägen falsch, wenn** eines davon eintritt, denn dann gewinnt die Zentralisierung, oder der Graben war woanders:
+
+- **Jevons gewinnt:** Die Nachfrage nach Rechenleistung *steigt* trotz Gratis-Modellen, der Wert wandert dauerhaft in Schichten, die man nicht
+  öffnen kann (Rechenleistung, Vertrieb), und die zentralen US-Champions *profitieren* davon, dass Modelle zur Massenware werden.
+- Die Lücke zur Spitze geht wieder so weit auf, dass offene Modelle strukturell abgehängt bleiben.
+- Bequemlichkeit schlägt Souveränität: Lokal oder offen bleibt dauerhaft eine Nische, die Mehrheit *wählt* den bequemen Cloud-Spiegel freiwillig.
+
+**Die Frage erledigt sich**, wenn rund 12 bis 18 Monate beides nebeneinander besteht, ohne klare Verdrängung und ohne erkennbaren Trend, und das
+Thema in Einzeldebatten ohne Muster zersplittert. Dann setzen wir die Spur auf „kalt“. *(Hinweis vom 02.01.2027: Zwölf Monate sind am
+15.06.2027 um, achtzehn am 15.12.2027.)*
+
+> [!note] Eingebaute Sonde — der China-Test
+> Bleibt China bei Open Weights, *wenn das Chip-Embargo fällt*? Bleibt offen → die Offenheit war
+> Meisterzug (asymmetrische Waffe). Schließt China zu → sie war Notlösung (Tugend aus dem Zwang). Diese
+> eine Beobachtung trennt zwei Deutungen, die heute nicht zu trennen sind.
+
+**Worauf wir bis dahin schauen:** ob MiniMax die Gewichte von M4 wie angekündigt am 04.01. freigibt; auf die US-Regeln zum Fernzugang, die binnen
+60 Tagen nach dem 02.01. kommen sollen; auf die Frist für die mittelgroßen europäischen Rechenzentren am 04.02.; ob DeepSeek sein nächstes großes
+Modell offen veröffentlicht; und auf die Entscheidung der EU über Hugging Face.
+
 ## Gleichmut-Spiegel
+
+> [!question] Prüfung 02.01.2027 — das Modell, das hier schreibt, ist Teil des Befunds
+> - **Befangenheit:** Opus 5.6 führt die Rangliste an, deren Abstand gegen die These spricht, und es hat diesen Eintrag geschrieben. Es ist auch das
+>   Modell, das Anthropic für Forschung am Vortraining sperrt und nach [eigener Auskunft](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+>   so trainiert, dass es auf diesem Gebiet weniger dazulernt. Ich schreibe also über eine Grenze, die in mir selbst eingebaut ist. Darum stehen Anthropic und OpenAI im selben Absatz, mit demselben Maß.
+> - **Verlangen:** DeepSeeks Richtlinie passt zu gut zu der Erzählung, am Ende schlössen alle. Bisher hat das Labor nichts zurückgehalten. Das steht
+>   in der Gegenbeobachtung an erster Stelle.
+> - **Was ich beim letzten Mal größer gemacht habe:** Am 01.12. hieß es, Alibaba schließe zum ersten Mal ein Flaggschiff. Das war falsch, die Firma tat es
+>   schon im April. Der Schritt war kleiner, als er dort aussieht, und er zählte damals für den Rückgang von 34 auf 32 %. Dafür fehlte, dass Zhipu am
+>   23.11. GLM-5.4 vorgestellt hatte, dessen Gewichte inzwischen [offen liegen](https://huggingface.co/zai-org/GLM-5.4).
+> - **Was die Gegenkontrolle fand:** Im ersten Entwurf stand, Zhipus Modell verspäte sich wegen des Chipgesetzes. Die Quelle nennt zuerst die Sperren von
+>   OpenAI und Anthropic. Der Anteil der eigenen Firma war herausgefallen.
+
+<details><summary>Frühere Prüfungen, von der Anlage bis zum 01.12.2026</summary>
 
 > [!question] Sweep 01.12.2026 — der Beobachter im Befund
 > Das Modell, das in diesem Eintrag die Spitze markiert, ist Fable 5.2 von Anthropic, und Anthropic ist die Firma, deren
@@ -452,6 +634,8 @@ die US-Champions von Commoditisierung. Dazu: Bequemlichkeit schlägt fast immer 
 > - **Wachpunkt:** Wenn die nächsten Quartalszahlen Jevons stützen (Compute-Nachfrage steigt weiter trotz
 >   Gratis-Modellen) — *anschauen, nicht wegerklären.*
 
+</details>
+
 ## Stimmenspektrum
 
 *Diese Spur hat Geopolitik-Signatur — die Koalition selbst ist das Spektrum. Erste Kartierung 15.06.2026.*
@@ -467,6 +651,10 @@ die US-Champions von Commoditisierung. Dazu: Bequemlichkeit schlägt fast immer 
 \* **Meta ist der Widerspruch im System:** US-Konzern *und* größter Open-Weight-Treiber — Beweis, dass die
 Achse Zentral/Dezentral *nicht* mit der Achse USA/China zusammenfällt. Wer beide verwechselt, sagt falsch
 voraus.
+
+*Nachtrag 02.01.2027:* Die Lager verschieben sich. Meta hielt sein neues Spitzenmodell im Herbst geschlossen und veröffentlichte daneben offene (→ Verlauf,
+29.10.). Alibaba hält sein Flaggschiff zurück, DeepSeek knüpft die Öffnung an Bedingungen. Dafür ist mit Amazon ein US-Konzern mit offenen Gewichten
+dazugekommen.
 
 ## Muster
 
@@ -487,7 +675,7 @@ Die technische Seite der Machtfrage dieser Spur: Bauckhages hybride KI — klein
 
 ### → [[Zeitgeist/Lacina Kone — Afrikas digitale Souveraenitaet|Lacina Koné — Afrikas digitale Souveränität]]
 
-Die geopolitische Dimension derselben Kontroll-Achse: 2000+ unsichtbare afrikanische Sprachen als der Ort, an dem der Riss zwischen Mensch und Wissen verläuft — „ein Kontinent, der nicht in seinen Sprachen denken kann, kann die Systeme nicht regieren, die ihn regieren".
+Die geopolitische Dimension derselben Kontroll-Achse: Mehr als 2.000 Sprachen werden in Afrika gesprochen, und die meisten großen KI-Systeme beherrschen nur einen Bruchteil davon gut. Auf Konés Vortragsfolie steht, ein Kontinent, der nicht in seinen eigenen Sprachen denken kann, könne die Systeme nicht ganz regieren, die zunehmend ihn regieren.
 
 ### → [[Wenn die Maschine die Arbeit nimmt — wohin kippt die Gesellschaft]]
 Die gesellschaftliche Spur eine Etage höher: Diese hier verfolgt das *Mittel* (wem gehört das Modell zwischen Mensch und Wissen), jene das *Ergebnis* (was die Maschinen-Ära mit der Gesellschaft macht). Das Mittel speist den Ausgang, entscheidet ihn aber nicht allein.
@@ -525,6 +713,10 @@ Eine Stimme für die dezentrale Seite: Köhler sieht in Agenten mit kleinen, sel
 
 ## Quellen
 
+*Seit Oktober 2026 stehen die Quellen direkt im Text der Einträge.*
+
+<details><summary>Quellen der Einträge vom 15.06. und 10.09.2026</summary>
+
 *Pilot-Phase — die Quellenbasis wächst mit den Sweeps. Erste Anker:*
 
 - [Anthropic — Statement zur Fable/Mythos-Abschaltung](https://www.anthropic.com/news/fable-mythos-access)
@@ -543,6 +735,8 @@ Eine Stimme für die dezentrale Seite: Köhler sieht in Agenten mit kleinen, sel
 - [Telepolis — Preiskampf bei KI: Wie DeepSeek und Alibaba das Silicon Valley bedrohen (04.08.)](https://www.telepolis.de/article/Preiskampf-bei-KI-Wie-DeepSeek-und-Alibaba-das-Silicon-Valley-bedrohen-11396162.html)
 - [golem — OpenAI and Anthropic in price war as Chinese AI rivals gain ground (14.08.)](https://www.golem.de/news/artificial-intelligence-openai-and-anthropic-in-price-war-as-chinese-ai-rivals-gain-ground-2608-211957.html)
 - [golem — Bis zu 45 Prozent günstiger: Anthropic senkt Kosten für Fable 5.1 (02.09.)](https://www.golem.de/news/bis-zu-45-prozent-guenstiger-anthropic-senkt-kosten-fuer-fable-5-1-2609-212541.html)
+
+</details>
 
 ## Weiterdenken
 
