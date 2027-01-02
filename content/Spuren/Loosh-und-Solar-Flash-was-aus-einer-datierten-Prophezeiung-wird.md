@@ -791,8 +791,8 @@ gezählt ab dem 01.08.2026, laufen bis zum 01.02.2027.*
 ## Das behauptete Weltbild
 
 *Grundlage der Spur: was am 11. März 2026 im
-[Ursprungsvideo](https://www.youtube.com/watch?v=0skaq7E8jcE) tatsächlich behauptet wurde — ein ca.
-35-minütiges KI-Pamphlet, das mindestens acht Verschwörungsnarrative zu einem pseudophysikalischen System
+[Ursprungsvideo](https://www.youtube.com/watch?v=0skaq7E8jcE) tatsächlich behauptet wurde — ein gut
+einstündiges KI-Pamphlet, das mindestens acht Verschwörungsnarrative zu einem pseudophysikalischen System
 fusioniert, das sich selbst „Lazarus-Physik" nennt.*
 
 > [!info] Wer spricht?
@@ -850,8 +850,8 @@ Plasmaentladungen des Firmaments), instabile Zeitwahrnehmung, Manipulation der *
 Eine hochentwickelte Vorzivilisation baute prachtvolle Städte mit Kuppeln als Energieantennen. Die
 Administratoren löschten sie alle 150–200 Jahre durch **Bodenverflüssigung** und bevölkerten die leeren
 Städte mit gedächtnislosen „Waisenkindern" neu, die glaubten, sie selbst hätten Kathedralen mit
-Handkarren gebaut. Die halb versunkenen Untergeschosse historischer Gebäude in Berlin, Paris und New York
-seien Tatortfotos dieses Resets.
+Handkarren gebaut. Die halb versunkenen Untergeschosse historischer Gebäude in Berlin, Moskau, New York
+oder San Francisco ([▶ 19:10](https://www.youtube.com/watch?v=0skaq7E8jcE&t=1150)) seien Spuren dieses Resets, ein Kellergeschoss sein „Tatortfoto“ ([▶ 22:14](https://www.youtube.com/watch?v=0skaq7E8jcE&t=1334)).
 
 Moderne Geisterstädte (China, Iran, Afrika) sind in dieser Lesart keine Fehlinvestitionen, sondern
 **energetische Vorhaltung** — biometrische Prozessoren mit Graphenoxid-Schnittstellen, die nach dem
@@ -953,15 +953,19 @@ Subkultur, die sich von klassischem New Age unterscheidet:
 Die Genealogie der Ideen reicht von **Robert Monroe** (*Far Journeys*, 1985, Ursprung des Loosh-Begriffs)
 über **David Icke** (Archonten als Energie-Ernter) und die Online-Systematisierer der 2000er — **Wes
 Penre**, **Tom Montalk**, **Lisa Renee** — bis zur Flat-Earth-Community und, seit etwa 2016, der Tartaria-Community, und von dort
-in die Trainingsdaten der Sprachmodelle. Der Ersteller hat Monroe mit hoher Wahrscheinlichkeit nie im
-Original gelesen; die Quelle ist das mehrfach destillierte Internet-Kondensat.
+in die Trainingsdaten der Sprachmodelle. Ob der Ersteller Monroe selbst gelesen hat, wissen wir
+nicht; im Video fällt der Name nicht. Das Bild von der Ernte steht jedenfalls schon bei Monroe ([[#Faktencheck|Faktencheck]]).
 
 **Psychologische Funktion** (unsere Lesart, [[#Faktencheck|nicht eindeutig belegt]])**:** Das Video gibt jemandem, der sich allein fühlt, das Gefühl,
 exklusives Wissen zu besitzen, erklärt alle Lebensprobleme durch ein externes, omnipotentes System und bietet
-Handlungsanweisung ohne sozialen Kontakt (Frequenz kalibrieren, Gleichmut üben). Das Datum erzeugt
-dringende Relevanz. Adressiert werden echte Gefühle: Entfremdung, Kontrollverlust, Sinnsuche. Die
-Rhetorik des Einstiegs ist bemerkenswert — *„Du sitzt da mit zitternden Händen… Du bist nicht verrückt.
-Du bist nur endlich wach."* — ein Muster, das Isolation bestätigt und gleichzeitig
+Handlungsanweisungen, die man allein befolgen kann (Frequenz kalibrieren, Gleichmut üben). Der Partner kommt vor, aber als einer, der nicht versteht:
+*„Wenn dein Partner dich nicht versteht, wenn die Welt dich als Spinner abtut, ich stehe hier“* ([▶ 0:48](https://www.youtube.com/watch?v=0skaq7E8jcE&t=48)).
+Am Ende heißt es, man könne niemanden retten, dessen Seele sich für die Materie entschieden habe
+([▶ 62:02](https://www.youtube.com/watch?v=0skaq7E8jcE&t=3722)). Die eigene Liebe sei trotzdem nicht vergeudet, vielleicht halte man die Frequenz für jene, die es selbst nicht können. Und es sei
+in Ordnung, die Hand des Partners zu halten und zu wissen, dass sich die Atome der beiden „bald in unterschiedlichen Oktaven bewegen könnten“
+([▶ 62:47](https://www.youtube.com/watch?v=0skaq7E8jcE&t=3767)). Das Datum erzeugt dringende Relevanz. Adressiert werden echte Gefühle: Entfremdung, Kontrollverlust, Sinnsuche. Die
+Rhetorik des Einstiegs ist bemerkenswert — *„Du sitzt da und schaust mit zitternden Händen dieses Video an […] Du bist nicht verrückt.
+Du bist nur endlich wach“* ([▶ 0:01](https://www.youtube.com/watch?v=0skaq7E8jcE&t=1)) — ein Muster, das Isolation bestätigt und gleichzeitig
 Zugehörigkeit anbietet.
 
 ---
@@ -1066,6 +1070,7 @@ Zugehörigkeit anbietet.
 > - **Anasazi:** Wir schrieben selbst von ihrem „Verschwinden“. Die Zahl von 7 Millionen Maya haben wir durch das Ergebnis der Volkszählung in Guatemala ersetzt.
 > - **Anwerbung:** Die Wirkung solcher Videos nannten wir „gut belegt“. Das ist sie nicht.
 > - **Urteile:** Bei der Schumann-Resonanz und beim Graphenoxid steht statt „Falsch“ nun „Ohne Beleg“, beim Verschwinden der Völker statt „Vereinfacht“ nun „Falsch“.
+> - **Außerhalb des Faktenchecks:** Das Ursprungsvideo dauert gut eine Stunde, nicht 35 Minuten. Paris nennt es nicht, dafür Moskau und San Francisco. Dass der Ersteller Monroe nie im Original gelesen habe, war eine Vermutung ohne Beleg. Den Satz mit den „zitternden Händen“ hatten wir nicht wörtlich wiedergegeben, und die Anweisungen „ohne sozialen Kontakt“ genannt, obwohl das Video den Partner anspricht.
 
 ---
 
