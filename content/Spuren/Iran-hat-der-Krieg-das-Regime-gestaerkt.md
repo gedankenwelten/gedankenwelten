@@ -12,11 +12,12 @@ tags:
   - völkerrecht
   - krieg
   - year-2026
+  - year-2027
 status: offen
 konfidenz: 60%
 review-takt: 21-tage
 eroeffnet: 2026-06-19
-aktualisiert: 2026-12-29
+aktualisiert: 2027-01-02
 presseschau_aktualisiert: 2026-09-12
 description: "Man wollte eine atomar strebende Terror-Macht zerschlagen, nicht den Menschen helfen — die Spur prüft, ob der Krieg sein Ziel verfehlte und das Regime als Nebenwirkung sogar festigte."
 raetsel: "Einer schlug auf den Riss im Krug. Hält er seitdem, oder klingt er nur härter?"
@@ -38,17 +39,105 @@ raetsel: "Einer schlug auf den Riss im Krug. Hält er seitdem, oder klingt er nu
 > Im Februar 2026 töteten US- und israelische Luftschläge den iranischen Obersten Führer Ali Khamenei. Das
 > Ziel des Krieges war, eine **atomar strebende, terror-stützende Macht zu zerschlagen** — Irans Bombe und
 > Urananreicherung *und* den Staat, der Hisbollah, Hamas und Huthis stützt (was als „Achse des Bösen"
-> gerahmt wird). *Nicht* das Wohl der iranischen Menschen, das nie das Motiv war. Wenige Monate später
-> regiert Khameneis Sohn **Mojtaba**, härter als der Vater. Diese **Spur** verfolgt *nicht* die Schuldfrage,
+> gerahmt wird). *Nicht* das Wohl der iranischen Menschen, das nie das Motiv war. Im März
+> ging das Amt an seinen Sohn **Mojtaba**. Am 2. Januar 2027 griffen beide
+> Länder erneut gemeinsam an. Diese **Spur** verfolgt *nicht* die Schuldfrage,
 > sondern eine **These über die Wirkung**: Hat der Krieg sein *eigenes* Ziel verfehlt — und als Nebenwirkung
 > das innerlich wankende Regime **gefestigt** statt zerschlagen? Ein Schlag, der schweißt statt zu brechen.
 
-*Stand 29.12.2026 · unsere Einschätzung: 60 %, unverändert seit dem 08.11. · Was wir vermuten und woran wir merken, ob
+*Stand 02.01.2027, 15:10 Uhr MEZ · neuer Angriff der USA und Israels, ob Mojtaba Khamenei lebt, ist umstritten · unsere
+Einschätzung: 60 %, unverändert seit dem 08.11. · Was wir vermuten und woran wir merken, ob
 wir falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 ---
 
 ## Verlauf
+
+### 2027-01-02 — Ein neuer Angriff, Mojtaba Khameneis Schicksal umstritten (Konfidenz 60 % → 60 %)
+
+*Stand 02.01., 15:10 Uhr MEZ. Die Angriffe laufen noch, die Zahlen ändern sich stündlich. Trumps
+Pressekonferenz vom Nachmittag ist noch nicht enthalten. Fast alles hier sind Angaben der
+Kriegsparteien, und Iran ist nach der Messgruppe NetBlocks fast ganz vom Internet getrennt (beim Exilsender
+[Iran International](https://www.iranintl.com/en/202701020730)).*
+
+**Befund:** *(1) Der Angriff.* In der Nacht zum 02.01. griffen die USA und Israel Iran an, zum ersten Mal seit Monaten wieder
+gemeinsam; im Juli hatten die USA die Angriffe ohne Israel wieder aufgenommen. Israels Ministerpräsident Eisenkot nennt als
+Ziel, Irans atomare und militärische Fähigkeiten auf lange Sicht zu schwächen
+([Al Jazeera](https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far)). Washington wirft Iran
+vor, seit November die Entwicklung von Chemiewaffen zu beschleunigen
+([Tagesschau](https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html)); die Revolutionsgarden nennen das Lügen
+([Deutschlandfunk](https://www.deutschlandfunk.de/irans-praesident-droht-usa-und-israel-mit-vernichtender-antwort-100.html)).
+Beschlossen wurde der Angriff nach Angaben der israelischen Regierung schon beim Treffen mit Trump im Dezember ([Tagesschau, 14:55 Uhr](https://www.tagesschau.de/newsticker/liveblog-iran-106.html)).
+Nach diesem Treffen hatte Trump gesagt, unmittelbar sei nichts geplant.
+
+*(2) Mojtaba Khamenei.* Israels Armee bestätigt, dass er Ziel eines Angriffs war, nach amerikanischen und israelischen
+Medien in Maschhad. Ob er tot ist, sagt sie nicht; der Regierungssprecher nennt es *„too early“* ([The
+Hindu](https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece)).
+Trump sprach von einer Wahrscheinlichkeit von *„50-50, maybe 70-30“*, dass er und der Chef der Revolutionsgarden, Ahmad
+Vahidi, getötet wurden ([Al Jazeera](https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far)). Der israelische Sender Kanal 12 meldet beide unter Berufung auf israelische Quellen als tot
+([TASS](https://tass.com/world/2244423)). Vahidi meldete sich am Mittag telefonisch im Staatsfernsehen und wies den Tod
+Khameneis zurück ([Tagesschau, 14:12 Uhr](https://www.tagesschau.de/newsticker/liveblog-iran-106.html)). Außenminister Araghchi sagte CNN: *„I am confident that he is fine and you
+will see soon“* ([Guardian](https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)). Von Khamenei selbst gibt es weder Bild noch Aufnahme, unabhängig geprüft ist keine dieser Angaben.
+
+*(3) Die Toten.* Irans Gesundheitsministerium zählte bis 10:15 Uhr MEZ 97 Tote und 389 Verletzte, nicht aufgeschlüsselt
+nach Zivilisten und Militär; das jüngste Opfer war 18 Monate alt ([DW](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504)). Später meldete ein Vizegouverneur mindestens 27 getötete Arbeiter und Ingenieure
+in einer Fahrzeugfabrik westlich von Teheran ([Guardian](https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)). Iranische Stellen bestätigen den Tod von Saeed Jalili, der
+Khamenei im Obersten Nationalen Sicherheitsrat vertrat, und von Ali Bagheri Kani, dem stellvertretenden Sekretär des Rats
+([Al Jazeera](https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes)).
+Mit Jalili starben nach iranischen Medien seine Frau Fatemeh Sajjadi und sein Sohn Sajjad. Getötet wurde
+nach dem Staatsfernsehen auch Majid Ebnolreza, 2026 monatelang geschäftsführender Verteidigungsminister, mit seiner Frau
+([Guardian](https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)). Iran schlug mit Raketen und Drohnen gegen Israel und die Golfstaaten zurück; auch die US-Botschaft in Riad wurde
+getroffen. Dabei kamen in Saudi-Arabien zwölf Menschen um und in Katar drei, wo die Behörden keinen
+Verantwortlichen nannten ([Tagesschau](https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html)), in Kuwait drei ([DW](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504)) und in Dubai einer ([Iran International](https://www.iranintl.com/en/202701029854)), nach den
+Behörden überall durch Trümmer bei der Abwehr. In Israel fanden wir bis zum Nachmittag keinen Todesfall gemeldet, ein 64-Jähriger in Jerusalem wurde schwer
+verletzt ([Tagesschau, 09:17 Uhr](https://www.tagesschau.de/newsticker/liveblog-iran-106.html)). Der Irak meldet 42 Tote, darunter Zivilisten; wer dort angriff, hat Bagdad nicht gesagt
+([Iran International](https://www.iranintl.com/en/202701026091)).
+
+*(4) Die Atomanlagen.* Iran meldete der IAEO Angriffe auf Fordo und Isfahan, Israel griff nach eigenen Angaben Natans an
+([Tagesschau](https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html)). Die israelische Armee begründet das damit, dass Iran daran gearbeitet habe, die Anlage wieder
+aufzubauen und erneut anzureichern ([DW](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504)). Einen Beleg dafür haben wir nicht gefunden, und wie groß die Schäden sind, weiß noch niemand
+von außen.
+
+*(5) Auf der Straße.* In Teheran demonstrierten Hunderte gegen den Angriff, das Staatsfernsehen zeigte es als nationale Einheit
+([Al Jazeera](https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran)).
+Der Sicherheitsrat hatte dazu aufgerufen; die Generalstaatsanwaltschaft drohte zugleich allen mit Verfolgung, die gegen die Regierung
+demonstrieren oder Einschläge filmen ([Iran International](https://www.iranintl.com/en/202701020730)). Demselben Sender schrieben Menschen aus Iran
+von Angst und leeren Konten, aus Pakdascht bei Teheran auch von Jubel über die Angriffe
+([Iran International](https://www.iranintl.com/en/202701026539)).
+
+**Deutung:** Eingetreten ist keine der festgelegten Bedingungen. Auch wenn sich Mojtaba Khameneis Tod bestätigt, wäre das
+für sich noch kein Sturz: Nach dem Tod seines Vaters blieb das System bestehen, und nach drei anonymen Quellen von Reuters läge die
+Macht dann beim Sicherheitsrat um Mohsen Rezaei, auch wenn die Verfassung zunächst ein Dreiergremium vorsieht ([Guardian](https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)). Umgekehrt belegt sein Überleben keine Stärke. Dass
+wieder angegriffen wurde, lässt sich in beide Richtungen lesen: dass der Krieg seit
+Februar seine Ziele nicht erreicht hat, oder dass er das Land so geschwächt hat, dass ein zweiter Schlag leichter wurde. Beides
+kann zugleich stimmen. Der Angriff selbst entscheidet das nicht. Für die
+Frage dieser Spur zählt, was danach kommt: wer regiert, ob sich die Menschen hinter der Führung sammeln und was vom Atomprogramm
+übrig ist. Darum bleibt die Einschätzung, wo sie war.
+
+Der Historiker [[DenkerVita/Torsten Heinrich|Torsten Heinrich]] liest es in den ersten Stunden so: Früher habe im Iran
+gegen die Bombe gesprochen, dass sie amerikanische Angriffe auslösen würde. *„Aber die kamen und haben das Land nicht
+gebrochen“*, darum gebe es jetzt eher einen Grund, nach ihr zu greifen
+([▶ 6:10](https://www.youtube.com/watch?v=ZrdCR7CpUXU&t=370)). Taktische Siege ergäben nicht zwingend einen strategischen, und ein milderer Nachfolger
+sei möglich, wegen der Macht der Revolutionsgarden aber wenig wahrscheinlich
+([▶ 18:25](https://www.youtube.com/watch?v=ZrdCR7CpUXU&t=1105)). Ähnlich erwartet der Sicherheitsforscher Andreas Krieg
+vom King's College London, dass weitere getötete Führungsleute den Einfluss der Revolutionsgarden eher stärken könnten
+([Al Jazeera](https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials)). Beides sind Erwartungen, keine Befunde.
+
+**Gegenbeobachtung (Pflicht):** **(1)** Binnen Stunden verlor der Sicherheitsrat zwei führende Mitglieder, und Israels Armee sagt,
+sie fliege frei über Iran ([Iran International](https://www.iranintl.com/en/202701029854)). Das spricht für ein verwundbares Regime. **(2)** Ali
+Vaez von der International Crisis Group erwartet, dass Iran mit seinen Verbündeten im Irak und im Libanon deutlich mehr an militärischem Hebel verliert als an politischem
+Einfluss ([Al Jazeera](https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point)).
+Die Hisbollah verurteilte den Angriff, die irakische Miliz Kataib Hisbollah hatte über ihren Eintritt noch nicht entschieden
+([DW](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504)). Katar und Pakistan, beide Vermittler,
+verurteilen Irans Gegenschläge auf die Nachbarn; Pakistan bedauert zugleich die neuen Kämpfe ([WAM](https://www.wam.ae/en/article/cekb0zs-qatar-condemns-iranian-attacks-warns-against), [Al Jazeera](https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran)). **(3)** Den Meldungen beider Seiten ist zu misstrauen. Auch Ali Khameneis Tod bestritt Teheran zuerst
+([Guardian](https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)), und Kanal 12 meldete im März den amtierenden Verteidigungsminister Ebnolreza als tot, der das Amt noch monatelang führte und erst jetzt getötet wurde
+([Iran International](https://www.iranintl.com/en/202701025316)). **(4)** Aufgerufene Kundgebungen unter Strafandrohung zeigen
+weder Zustimmung noch ihr Fehlen. **(5)** Fällt das Regime unter diesem zweiten Schlag, ist unsere Vermutung nach den
+festgelegten Bedingungen geschwächt oder widerlegt. Sie unterscheiden nicht, welcher Angriff es war.
+
+**Nächste Station:** ein Lebenszeichen Khameneis oder eine Bestätigung seines Todes · was die IAEO über die Anlagen sagen kann ·
+der neue US-Kongress ab dem 03.01. · der 8. und 9.01., Jahrestag der Nächte mit den meisten Toten · Review 19.01., früher,
+sobald Gesichertes vorliegt.
 
 ### 2026-12-29 — Ein ausgeschlagener Rang, kaum noch Öl, ein Jahr danach (Konfidenz 60 % → 60 %)
 
@@ -745,6 +834,15 @@ oder wenn Iran seine regionalen Allianzen rekonstituiert.
 > Vermutung und darf nicht hinter dem ruhigen Jahrestag verschwinden, der sie stützt. Aus Afrika kommt diesmal eine Stimme, aus
 > Lateinamerika nach einer kurzen Suche wieder keine.
 
+> [!question] Sweep 02.01.2027 — schreiben, bevor man es weiß
+> Am ersten Tag eines Angriffs will jede Nachricht schon eine Antwort sein. Stirbt der Führer, läse es sich wie der Anfang vom
+> Ende; überlebt er, wie der Beweis, dass Bomben nichts brechen. Die zweite Lesart passt zu unserer Vermutung, darum gilt ihr der
+> schärfere Blick. Heinrichs Satz vom Land, das die früheren Angriffe nicht gebrochen haben, steht aus demselben Grund als Stimme da und nicht im Befund.
+> Auch die Hunderte in Teheran hätten gut als Sammlung hinter der Führung gepasst; aufgerufen hatte der Staat. Die
+> Gegenseite ist ebenso verlockend: Zwei getötete Führungsleute an einem Morgen sehen nach Zerfall aus. Zu Kriegsbeginn sah es
+> ähnlich aus, und das System blieb. Gelesen sind Liveblogs und Agenturen, viele Angaben nur aus zweiter Hand. Was davon morgen nicht mehr
+> stimmt, berichtigen wir hier mit Datum. Aus Afrika und Lateinamerika haben wir zum Angriff noch keine Stimme gefunden.
+
 ## Stimmenspektrum
 
 *Wie blickt die Welt gleichzeitig aus verschiedenen Winkeln auf den 17.06.2026 — nicht nur die Default-Quellen. Jede Stimme mit Provenienz, keine Diskreditierung.*
@@ -793,6 +891,18 @@ oder wenn Iran seine regionalen Allianzen rekonstituiert.
 | **Region — Israel** | Gadi Eisenkot: Regimewechsel als Kriegsziel war ein *„strategic mistake“* ([BBC](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o)) | die Bombe verhindern, nicht das Regime stürzen | Kriegspartei, seit 10.12. im Amt, Nachfolger Netanjahus |
 | **Globaler Süden — Westafrika** | *Premium Times*: Die Militärregierungen im Sahel seien für Teheran attraktive Partner, weil ihr Verhältnis zum Westen gespannt ist ([allAfrica](https://allafrica.com/stories/202612170164.html)) | Iran sucht einen Weg aus der Isolation | nigerianische Zeitung |
 | **Globaler Süden — Indien** | Das Außenministerium verurteilt *„in the strongest terms“* den Angriff auf ein Frachtschiff in der Straße von Hormus, bei dem ein indischer Seemann starb ([Al Jazeera, 29.12.](https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz)) | freie Durchfahrt, ohne einen Täter zu nennen | hat seit November eine Ausnahme für die Durchfahrt (Tiefen-Sweep 08.11.) |
+
+**Sweep 02.01.2027** — erste Reaktionen auf den Angriff:
+
+| Ring | Stimme | Lesart | Provenienz |
+|---|---|---|---|
+| **Iran — staatsnah** | Präsident Pezeshkian: *„the will of the Iranian nation is unbreakable“* ([Al Jazeera](https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian)) | der Angriff werde scheitern wie die früheren | Kriegspartei |
+| **Region — Israel** | Gadi Eisenkot über Irans Aufrüstung: *„Das ist eine Situation, die wir nicht hinnehmen dürfen“* ([Tagesschau](https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html)) | Abwehr einer atomaren und militärischen Bedrohung | Kriegspartei |
+| **Region — Oman** | Außenminister al-Busaidi: *„There are no military solutions“* ([DW](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504)) | Zurückhaltung | Nachbar an der Straße von Hormus |
+| **Region — Katar** | Außenministerium: verurteilt Irans Angriffe auf sieben Staaten der Region und beruft sich auf das Recht zur Selbstverteidigung ([WAM](https://www.wam.ae/en/article/cekb0zs-qatar-condemns-iranian-attacks-warns-against)) | Iran verletze die Souveränität der Nachbarn | Vermittler, selbst getroffen; WAM ist die Staatsagentur der Emirate |
+| **Mächte — China** | Außenministerium: *„China opposes and condemns the attack“* ([The Hindu](https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece)) | nur Verhandlungen | Vetomacht mit eigenem Energieinteresse |
+| **Globaler Süden — Malaysia** | Premierminister Anwar Ibrahim: Die Angriffe verletzten Irans Souveränität und die UN-Charta, der berichtete Anschlag auf Khamenei sei *„equally deplorable“* ([CNA](https://www.channelnewsasia.com/world/regional-governments-reaction-us-israeli-strikes-iran-6746566)) | sofortiges Ende der Angriffe, zurück an den Verhandlungstisch | mehrheitlich muslimisches Land, nicht am Krieg beteiligt |
+| **Globaler Süden — Indien** | Premierminister Modi: Die Angriffe gefährdeten Frieden und Stabilität der ganzen Region ([DW](https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504)) | Zurückhaltung auf allen Seiten, Schutz der Zivilisten | verurteilt keine Seite; ein Inder starb in Dubai |
 
 ## Verbindungen
 
