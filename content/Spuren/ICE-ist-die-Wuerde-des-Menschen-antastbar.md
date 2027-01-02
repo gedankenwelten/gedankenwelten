@@ -15,8 +15,9 @@ status: offen
 konfidenz: 70%
 review-takt: 30-tage
 eroeffnet: 2026-10-11
-aktualisiert: 2026-12-03
+aktualisiert: 2027-01-02
 description: "Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen in Länder geflogen, die nicht ihre sind. Wer Menschen zum Mittel macht, erntet, was er sät, und nennt es dann Beweis."
+raetsel: "Der Junge klopft an seine eigene Tür. Wer hat ihn geschickt?"
 ---
 
 # ICE — ist die Würde des Menschen antastbar?
@@ -38,7 +39,7 @@ description: "Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen 
 > Menschen in Metallkäfigen von 1,7 Quadratmetern. In Malabo, Äquatorialguinea, schlug man zwei Männer mit Säcken
 > über dem Kopf, die vorher in den USA gelebt hatten und dort vor genau dieser Gefahr geschützt worden waren. In
 > El Paso starb ein Mann, nachdem er „I can't breathe“ gesagt hatte; die Rechtsmedizin nennt es Tötung. Von
-> Januar 2025 bis Oktober 2026 starben 62 Menschen in der Haft der US-Einwanderungsbehörde, zwei weitere bei der Festnahme.
+> Januar 2025 bis Dezember 2026 starben 65 Menschen in der Haft der US-Einwanderungsbehörde, zwei weitere bei der Festnahme.
 >
 > Diese **Spur** führt darüber Buch, Mensch für Mensch und Zahl für Zahl. Sie bezieht Stellung: Was hier geschieht,
 > ist unmenschlich, weil es Menschen zum bloßen Mittel macht. Das ist ihr Ausgangspunkt, kein Ergebnis, das sie
@@ -46,6 +47,398 @@ description: "Ein Kind als Köder an der Haustür, ein Mann im Käfig, Menschen 
 > sie zu heilen vorgibt, sondern Trauma, zerrissene Familien und neue Gewalt sät, die irgendwann zurückkehrt. Und
 > sie fragt, was es hieße, wenn das in Deutschland käme. Die AfD-Fraktion im Bayerischen Landtag fordert eine
 > Abschiebe-Polizei *„ähnlich wie das ICE“*.
+
+*Stand 02.01.2027 · unsere Einschätzung: 70 %, unverändert seit der Eröffnung am 11.10.2026 · Was wir vermuten und woran wir merken, ob
+wir falsch liegen, steht [[#Die These|unter dem Verlauf]]. Darunter: [[#Der Maßstab: die Würde|der Maßstab]], [[#Das Register|die Namen]] und
+[[#Was es anrichtet|die Forschung]].*
+
+## Was bisher geschah
+
+*Ein Überblick für alle, die neu hier sind, Stand 02.01.2027. Die Verweise in Klammern führen dorthin, wo die Quellen stehen.*
+
+Seit Januar 2025 greift die amerikanische Einwanderungsbehörde ICE so hart durch, dass Gerichte, Ärzte und die eigenen Prüfer
+widersprechen. Abgeschoben wurden in einem Jahr 483.200 Menschen, nach Angaben des Ministeriums so viele wie nie in der Geschichte der
+Behörde; viele davon waren an der Grenze aufgegriffen worden ([[#4. Die Abschiebung|Abschiebung]]). Mehr als 29.000 kamen seit 2025 in ein Land, aus dem sie nicht
+stammen. Ärzte untersuchten 66 von ihnen, die meisten auf Vermittlung ihrer Anwälte, und fanden bei 44 eine posttraumatische Belastungsstörung ([[#2027-01-02 — Weniger Kinder in Dilley, drei Tote vor Weihnachten (Konfidenz 70 % → 70 %)|02.01.]]).
+
+In der Haft starben seit Januar 2025 nach unserer Zählung 65 Menschen ([[#Gestorben in Haft|Register]]). Zu 29 Todesfällen aus dem ersten Jahr liegen Berichte
+von ICEs eigenen Prüfern vor. In 23 davon lag die Versorgung unter dem sicheren Standard ([[#2026-12-03 — ICEs eigene Prüfer: 23 von 29, und eine Deutung, die wir zurücknehmen (Konfidenz 70 % → 70 %)|03.12.]]). Eine Studie fand die Sterberate
+fast viermal so hoch wie vor zehn Jahren ([[#2. Die Haft|Haft]]); das Ministerium sagt, sie sei nicht gestiegen.
+
+In Dilley, Texas, saßen Familien mit Säuglingen in Haft. Fünf Familien schilderten unter Eid, wie zu Weihnachten 2025 ein Santa kam, wie ihre Kinder
+fotografiert wurden und wenig oder nichts bekamen. ICE bestätigt den Besuch und die Fotos und bestreitet den Rest ([[#2026-11-28 — Dilley: Weihnachten unter Eid, Thanksgiving offen (Konfidenz 70 % → 70 %)|28.11.]]). Im Dezember 2026 waren dort nach Angaben
+eines Abgeordneten nur noch 34 Kinder ([[#2027-01-02 — Weniger Kinder in Dilley, drei Tote vor Weihnachten (Konfidenz 70 % → 70 %)|02.01.]]).
+
+Die Wahl im November hat die Regierung verloren, und laut einer AP-Befragung hielten rund sechs von zehn Wählern den Vollzug für überzogen. Drei Tage später machte
+Trump Stephen Miller, der diese Politik entworfen hat, zum Stabschef ([[#2026-11-07 — Der Architekt wird Stabschef (Konfidenz 70 % → 70 %)|07.11.]]).
+
+**Was aus unserer Vermutung wurde.** Wir vermuten, dass diese Härte die USA unsicherer macht, weil ihre Folgen über die Betroffenen hinauswirken.
+Wir begannen am 11. Oktober mit 70 Prozent ([[#2026-10-11 — Anlage: der Maßstab, die Namen, die Folgen (Konfidenz — → 70 %)|11.10.]]), und dort stehen wir noch. Fast jeder Eintrag brachte neues Leid, aber das Leid ist der
+Ausgangspunkt dieser Spur, nicht ihr Beweis. Zur Folge selbst gibt es erst einzelne Stücke. Wo die örtliche Polizei für ICE arbeitet, sank die
+Kriminalität bis 2024 nicht stärker als anderswo, das sagt ein noch nicht begutachtetes Arbeitspapier ([[#2026-11-28 — Sweep: vier Tote im Oktober, die erste Forschung zur Sicherheit (Konfidenz 70 % → 70 %)|28.11.]]). Und nach Razzien fehlten in Kalifornien
+mehr Kinder in der Schule ([[#2027-01-02 — Weniger Kinder in Dilley, drei Tote vor Weihnachten (Konfidenz 70 % → 70 %)|02.01.]]). Was daraus in zehn Jahren wird, weiß noch niemand.
+
+*In Prozent steht, für wie wahrscheinlich wir unsere Vermutung halten. Das ist ein Urteil, keine Messung.*
+
+---
+
+## Verlauf
+
+### 2027-01-02 — Weniger Kinder in Dilley, drei Tote vor Weihnachten (Konfidenz 70 % → 70 %)
+
+**Befund:** *Die Kinder.* Im Familienlager Dilley waren am 22. Dezember noch **34 Kinder**, zu Jahresbeginn waren es Hunderte. So berichtet es der
+texanische Abgeordnete Joaquin Castro (Demokrat) nach seinem Besuch. ICE hat die Zahl nicht öffentlich bestätigt, aber Daten der
+Behörde, die ProPublica vorliegen, nennen für Mitte Dezember sogar weniger als zwei Dutzend. Viele Familien wurden im Lauf des
+Jahres abgeschoben oder entlassen. Dafür sitzen dort jetzt über 800 Frauen ohne ein Kind bei sich. Ob weniger Kinder in Haft kommen oder ob sie nur anderswo sind, weiß auch Castro nicht: In Alexandria, Louisiana, hat ICE im
+Dezember eine zweite Einrichtung für Familien eröffnet
+([TPR, 23.12.](https://www.tpr.org/border-immigration/2026-12-23/fewer-children-detained-at-dilley-but-families-remain-in-limbo)).
+
+Zum ersten Mal haben auch Prüfer über Dilley berichtet, die weder zu den Familien noch zur Regierung gehören. Eine Bundesrichterin hatte sie im August
+eingesetzt. Im September waren 37 Prozent der Kinder länger als 20 Tage in Dilley, eines fast 180 Tage. Seit dem späten Frühjahr gab es dort keinen
+Kinderarzt. Ein klarer Schaden sei aus dieser Lücke nicht entstanden, schreiben sie, und sie loben Ausstattung, Impfungen und Aufnahmeuntersuchung. Kritischer
+sehen sie die Überweisungen an Fachärzte; zwei Kinder mit Autismus machten nach Angaben ihrer Mütter Rückschritte. ICE nannte den
+Bericht *„another day and another hoax“*
+([Immigration Analytics, 16.12.](https://immigration-analytics.com/2026/12/16/dilley-detention-center-flores-monitors-report/); den Bericht selbst haben wir nicht gelesen).
+
+*Was danach kommt.* ProPublica hat eine Familie ein Jahr lang begleitet. Ariana war 14, als sie mit ihrer Mutter 50 Tage in Dilley saß. Riecht es in der
+Schule heute nach Wäscherei oder Kantine, ist sie wieder dort. Die Mutter musste nach der Entlassung eine Fußfessel tragen. Sie verlor darüber, wie sie sagt,
+ihre Arbeit, und ihre Beziehung zerbrach. Inzwischen ist die Fessel ab, und sie hat wieder eine volle Stelle
+([ProPublica, 29.12.](https://www.propublica.org/article/life-after-dilley-ariana-velasquez)).
+
+Nachzutragen ist eine begutachtete Studie, die uns bisher entgangen war. Nach den Razzien Anfang 2025 im Central Valley in Kalifornien fehlten in fünf
+Schulbezirken **22 Prozent** mehr Kinder am Tag, am stärksten stieg es bei den Jüngsten ([Dee 2025](https://doi.org/10.1073/pnas.2510395122), *PNAS*).
+
+*Die Abgeschobenen.* Ärztinnen und Ärzte haben **66 Menschen** untersucht, die die USA in ein fremdes Land gebracht hatten. 53 waren danach neu psychisch
+erkrankt, 44 davon an einer posttraumatischen Belastungsstörung. Die Ärzte führen das meist auf die Zeit im fremden Land zurück, in 35 Fällen auch auf
+die Haft in den USA. Neun landeten in ihrem Herkunftsland, obwohl ein US-Gericht sie davor geschützt hatte
+([Physicians for Human Rights, 07.12.](https://phr.org/our-work/resources/we-will-take-you-wherever-we-want-health-harms-from-u-s-third-country-removals/)). Das
+Außenministerium verfolgt nicht, was aus den Abgeschobenen wird; das geht aus einem Bericht der Demokraten im Senat hervor
+([Guardian, 08.12.](https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking)). Am 9. Dezember verhandelte der
+Supreme Court über diese Abschiebungen. Mehrere Richter äußerten sich skeptisch, und Brett Kavanaugh fragte, warum es ein so großes Problem sei, den
+Menschen 72 statt 24 Stunden zu geben, um sich zu wehren. Zugleich zögerte das Gericht, in die Außenpolitik einzugreifen. Ein Urteil wird bis Juni erwartet
+([Roll Call](https://rollcall.com/2026/12/09/supreme-court-wrestles-with-trumps-deportations)).
+
+*Sterben in Haft.* Vom 18. bis 21. Dezember starben drei Männer: **Wilmer Omar Rivera Yáñez**, **Ricardo Rojas Morales** und **Silvestre León Mateo**
+(→ [[#Gestorben in Haft|Register]]). Für November führt ICE offenbar keinen Toten. Der Guardian zählt nach den Meldungen der Behörde 33 für das Jahr 2026, nach 32 im
+Jahr davor (wir führen für 2025 31 Tote in Haft und zwei bei Festnahmen). Das wäre der höchste Wert seit Gründung der Behörde 2003, genau vergleichen lassen sich die Jahre aber nicht, weil ICE uneinheitlich meldete
+([Guardian, 26.12.](https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days)). Das Ministerium antwortet, es gebe keinen Anstieg, die
+Rate liege bei 0,007 Prozent der Inhaftierten. Auf welche Zahl von Inhaftierten sich das bezieht, sagt es nicht. Bei 30 Toten bis Ende November wären es rund 430.000,
+vermutlich also alle, die im Lauf der Zeit in Haft waren. Gemessen an den 65.765 Menschen, die an einem Tag im Juli in Haft saßen, sind es 50 Tote auf 100.000
+([Immigration Analytics](https://immigration-analytics.com/2026/12/27/ice-custody-deaths-33-2026/)).
+Emiliano Andrade-Covarrubias, der im letzten Eintrag in der Liste von ICE noch fehlte, steht jetzt darin.
+
+*Ein Schuss, den wir übersehen hatten.* Am 4. Dezember schoss ein ICE-Beamter in San Antonio auf José Marcos Izaguirre Cardoza, 44, als er zu Fuß floh. ICE spricht von
+einem Handgemenge, Zeugen sahen ihn weglaufen. Ende Dezember erlitt er im Krankenhaus, weiter in Haft, einen Schlaganfall (→ [[#Erschossen und angeschossen|Register]]).
+
+**Deutung:** Eine Bedingung, die unsere Vermutung stützt, ist deutlicher erfüllt als im Herbst: Was den Abgeschobenen in den Zielländern geschieht, ist zum ersten Mal
+ärztlich dokumentiert. Eine zweite gilt weiter, die hohe Sterberate. Die 50 auf 100.000 sind grob gerechnet, aber rund doppelt so viel wie die 23,6, die
+eine Studie für 2013 bis 2016 fand, und weniger als die 88,9, die sie für den Beginn des Haushaltsjahrs 2026 angab (→ [[#2. Die Haft|Haft]]). Dass die Rate weiter steigt, können wir
+also nicht sagen. Die Fehltage in der Schule gehören zur ersten Bedingung, den Folgen für die Kinder; sie sind ein früher Hinweis, kein Lebenslauf. Wir bleiben bei
+70 Prozent, weil unsere Vermutung weiter reicht: Sie sagt, dass die Schäden über die Betroffenen hinauswirken und das Land unsicherer machen. Das hat auch
+jetzt noch niemand gemessen.
+
+**Gegenbeobachtung (Pflicht):** Die beste Nachricht dieses Eintrags ist die Zahl 34. Wenn wirklich weniger Kinder eingesperrt werden, lässt sich der Kreislauf
+bremsen, und das stünde gegen unsere Vermutung. Es ist nicht die einzige Korrektur: Die Erlaubnis, ohne richterlichen Beschluss Wohnungen zu betreten, ist seit Mai
+ausgesetzt, wenn auch nicht aufgehoben, und die Ausbildung soll wieder 71 Tage dauern (→ [[Koshi Politik — ICE Whistleblower packt aus|ICE Whistleblower packt aus]]). Die großen öffentlichen Einsätze wie in Minneapolis
+hat die Regierung eingestellt, festgenommen wird weiter ([NPR, 25.12.](https://www.npr.org/2026/12/25/nx-s1-6081731/2026-was-a-violent-year-for-immigration-enforcement)). Auch das
+Argument des Ministeriums hat einen richtigen Kern: Wo mehr Menschen in Haft sind, sterben auch mehr. Die 66
+Untersuchten haben meist ihre Anwälte vermittelt; wie häufig solche Schäden unter allen Abgeschobenen sind, lässt sich daraus nicht ablesen, das schreiben die Ärzte
+selbst. Und die Mordrate lag in 30 Städten im ersten Halbjahr 2026 um 18 Prozent niedriger als im Jahr davor
+([CCJ](https://counciloncj.org/crime-trends-in-u-s-cities-mid-year-2026-update/)). Eine einzelne Ursache nennt der Bericht nicht, und einen neuen Anschlag auf ICE haben wir in diesen
+Wochen nicht gefunden.
+
+### 2026-12-03 — ICEs eigene Prüfer: 23 von 29, und eine Deutung, die wir zurücknehmen (Konfidenz 70 % → 70 %)
+
+<details><summary>Den Eintrag vom 03.12.2026 lesen</summary>
+
+**Befund:** *(1) Die eigenen Prüfberichte* (erschienen am 06.11., im letzten Sweep übersehen). Der San Francisco
+Chronicle erhielt über das Auskunftsrecht 29 interne Prüfberichte von ICE zu Todesfällen in Haft zwischen Januar 2025
+und Januar 2026. In **23** Fällen stellten ICEs eigene Prüfer fest, dass die medizinische Versorgung *„deviated from
+safe limits of practice“*. Mindestens achtmal wurde die Wiederbelebung falsch oder gar nicht ausgeführt. Nur in drei der
+23 Fälle trug die Abweichung nach dem Urteil der Prüfer nicht direkt zum Tod bei. Das Ministerium antwortete, es gebe
+*„NO spike in deaths“* ([SF Chronicle, 06.11.](https://www.sfchronicle.com/us-world/article/ice-detainee-medical-care-investigations-22495407.php)).
+
+*(2) Die Tabelle ist berichtigt.* Die Todesliste von ICE (Stand 02.12.) führt Fran Portillo Zapata jetzt unter dem
+**29.10.2026**, im Haushaltsjahr 2027 ([ICE](https://www.ice.gov/detain/detainee-death-reporting)). Dort stehen für
+dieses Haushaltsjahr drei Namen: Zapata, Sandoval und „Jimenez-Gutierrez, Pasqual“, den die Rechtsmedizin als Guillermo
+Pascual Verganza richtiggestellt hatte. Emiliano Andrade-Covarrubias (gestorben am 17.10.) fehlt noch; die gesetzliche
+Frist für den Bericht beträgt 90 Tage.
+
+*(3) Luis Sandoval.* Nach dem Todesbericht von ICE hatte er eine Woche vor seinem Tod Suizidabsichten geäußert; eine
+Prüfung ergab „stable mood“, er kam nicht unter Suizidbeobachtung. Am Tag vor seinem Tod bekam er gegen Bauchschmerzen ein
+Antazidum ([The Current GA, 30.11.](https://thecurrentga.org/2026/11/30/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/),
+mit Verweis auf den [ICE-Bericht](https://www.ice.gov/doclib/foia/reports/ddrLuisSandoval.pdf)).
+
+*(4) Die Ausbildung.* Nach einem Bericht des Generalinspekteurs vom 02.12. erhielten 23 % der Abschiebebeamten im Dienst
+eine um bis zu 45 % gekürzte Präsenzausbildung, auch bei Festnahmetechniken, Schusswaffen und rechtlichen Befugnissen
+(Einzelheiten in der [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|ICE-Spur]]).
+
+**Deutung:** Mit den Prüfberichten liegt zum ersten Mal ICEs eigene Bewertung vor, und sie trägt die Bedingung
+„Sterberate hoch“ von innen. **Zurückgenommen:** Am 28.11. stand hier, die falsch datierte Zeile habe „eine Richtung“,
+sie schiebe einen Toten in ein abgeschlossenes Jahr und halte das neue leer. ICE hat die Liste berichtigt; für eine
+Absicht gibt es keinen Beleg, und der Satz gilt nicht mehr. Die Konfidenz bleibt: Die Spur prüft die Folgen über die
+Zeit, und dazu kommt in diesem Fenster nichts Neues.
+
+**Gegenbeobachtung (Pflicht):** ICE hat seine Tabelle selbst berichtigt; der Fehler war offenbar ein Versehen. In 6 der
+29 Fälle fanden die Prüfer die Versorgung im sicheren Rahmen, in 3 weiteren keinen direkten Zusammenhang mit dem Tod.
+Dass ICE solche Berichte schreibt und über das Auskunftsrecht herausgibt, ist Aufsicht, die funktioniert. Neue Todesfälle
+im November haben wir in keiner lesbaren Quelle gefunden; das heißt nicht, dass es keine gab.
+
+</details>
+
+### 2026-11-28 — Sweep: vier Tote im Oktober, die erste Forschung zur Sicherheit (Konfidenz 70 % → 70 %)
+
+<details><summary>Den Eintrag vom 28.11.2026 lesen</summary>
+
+**Befund:** *(1) Sterben in Haft.* Im Oktober starben vier Menschen in ICE-Haft, die Namen stehen im Register. Einer
+wurde mit einer Schlinge um den Hals gefunden, einer unter falschem Namen gemeldet, bis die Rechtsmedizin ihn
+richtigstellte. Den vierten, Fran Gregory Portillo Zapata, führt die Tabelle von ICE unter dem 30.08.; nach dem eigenen
+Bericht der Behörde war das der Tag seiner Festnahme, gestorben ist er am 29.10. Die Nachrichtenagentur EFE zählt ihn als
+30. Toten in ICE-Haft im Jahr 2026 ([El Nacional](https://www.elnacional.com/2026/11/ice-confirma-muerte-de-venezolano-bajo-su-custodia-en-un-hospital-de-texas/)).
+Senator Andy Kim (Demokrat, New Jersey) will die Frist für die öffentlichen Todesberichte von 90 auf 30 Tage senken.
+Er will auch Tote bei Festnahmen erfassen; seit Juni meldet ICE nicht mehr, wer nach der Entlassung aus der Haft stirbt
+([TIME, 19.11.](https://time.com/article/2026/11/19/democratic-senator-ICE-deaths-bill/)). Zu Chaofeng Ge, gestorben im
+August 2025 in Moshannon, zeigen Akten, dass er zweimal um chinesischsprachige Zellennachbarn gebeten hatte
+([Documented NY, 06.11.](https://documentedny.com/2026/11/06/chinese-detainee-chaofeng-ge-ice-neglect-death/)). In
+Port Isabel, Texas, ließ ICE sich von einem Bundesrichter erlauben, zwei Hungerstreikende zwangsernähren zu lassen
+([Guardian, 20.11.](https://www.theguardian.com/us-news/2026/nov/20/ice-cuba-hunger-strike-force-feeding)).
+
+*(2) Schüsse.* Für Oscar Belgal, den Mann aus Marble Hill, lehnte ein Bundesrichter in New York die Freilassung ab. Dass
+ihm vor der Festnahme keine Ladung zugestellt worden war, sei *„merely a technical error“*, und ob die Beamten
+übermäßige Gewalt anwandten, gehöre nicht in dieses Verfahren
+([Guardian, 21.11.](https://www.theguardian.com/us-news/2026/nov/21/new-york-judge-ice-shooting-immigration)). Am 02.11.
+erschoss ein Beamter des Grenzschutzes bei Laredo den 44-jährigen Ernesto Quintana. Laut texanischer Polizei hatte
+Quintana beschleunigt und einen Beamten verletzt, der zweite schoss
+([TPR, 18.11.](https://www.tpr.org/border-immigration/2026-11-18/texas-department-of-public-safety-identifies-laredo-man-fatally-shot-by-border-patrol-agent)).
+
+*(3) Was der Vollzug bringt.* Zum ersten Mal gibt es Forschung zu der Bedingung, an der die Spur am meisten hängt. Forscher
+um John Donohue von der Stanford Law School haben untersucht, was die Abkommen bewirken, mit denen
+lokale Polizei für ICE arbeitet (287(g)), mit FBI-Daten von 2000 bis 2024. Festnahmen wegen kleiner Delikte steigen um
+etwa 7 %, *„with no corresponding decreases in offense rates or serious crime“*
+([Donohue u. a. 2026](https://doi.org/10.3386/w36026), Arbeitspapier, nicht begutachtet). Die Ausweitung seit 2025
+erfassen die Daten nicht. 48 Fachleute, die der Council on Criminal Justice im September versammelte, suchten nach
+den Gründen, warum die Morde seit 2022 zurückgehen. Den verstärkten Einwanderungsvollzug hielten weniger als ein Viertel
+für einen Faktor ([CCJ, 07.10.](https://counciloncj.org/whats-driving-the-homicide-decline/)).
+
+*(4) Was er anrichtet.* In Florida senkte der Vollzug 2025 die Testergebnisse spanischsprachiger Schüler, im Land
+geborener wie zugewanderter ([Figlio & Özek 2025](https://doi.org/10.3386/w34452), Arbeitspapier). Bei hispanischen
+Erwachsenen ging 2023/24 jede zusätzliche Festnahme je 10.000 Nicht-Staatsbürger mit 0,15 schlechten psychischen Tagen
+im Monat einher. Für 2025 finden die Autoren innerhalb der Bundesstaaten keinen solchen Zusammenhang mehr und vermuten,
+dass der Vollzug überall gleichzeitig zugenommen hat
+([Aslım u. a. 2026](https://doi.org/10.64898/2026.07.02.26357125), Preprint).
+
+*(5) Drittstaaten.* Der Supreme Court verhandelt am 09.12. über die Abschiebungen in Drittstaaten
+([DHS v. D.V.D.](https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html)).
+
+**Deutung:** Die Arbeit von Donohue trifft eine vorregistrierte Bedingung fast wörtlich: Die Kriminalität sinkt dort, wo
+der Vollzug mitarbeitet, nicht stärker als anderswo. Sie stützt die These, kann sie aber nicht tragen. Sie ist nicht
+begutachtet und misst das Programm vor 2025, nicht die Welle danach. Darum bleibt die Konfidenz bei 70 %. Die Toten im
+Oktober setzen die Kurve fort, die das Register zeigt. Die falsch datierte Zeile in der Tabelle von ICE ist ein
+kleiner Fehler, aber er hat eine Richtung: Er schiebt einen Toten in ein abgeschlossenes Jahr und hält das neue Jahr
+leer.
+
+**Gegenbeobachtung (Pflicht):** Die Morde gehen seit 2022 tatsächlich zurück, und das ist ein Gewinn an Sicherheit, den
+Anhänger des Vollzugs für sich verbuchen. Die Fachleute schreiben ihn kaum dem Vollzug zu, widerlegt ist ein Beitrag
+damit aber nicht. Tom Homan, der Grenzbeauftragte des Weißen Hauses, sagte im Mai, die Sterberate in ICE-Haft liege *„far
+below“* der in den Gefängnissen der Staaten und des Bundes (TIME). Bei Laredo wurde ein Beamter verletzt, bevor
+geschossen wurde, und das Ministerium berichtet aus Long Beach von Beamten, die eine wütende Menge umringte, während die
+örtliche Polizei abzog ([DHS, 25.11.](https://www.dhs.gov/news/2026/11/25/dhs-blasts-sanctuary-politicians-california-abandoning-ice-officers-surrounded)).
+Und der Preprint zur psychischen Gesundheit findet für 2025 gerade keinen messbaren Zusammenhang mehr; dass er das mit
+der Allgegenwart des Vollzugs erklärt, ist eine Vermutung der Autoren.
+
+</details>
+
+### 2026-11-28 — Dilley: Weihnachten unter Eid, Thanksgiving offen (Konfidenz 70 % → 70 %)
+
+<details><summary>Den Eintrag vom 28.11.2026 zu Dilley lesen</summary>
+
+**Befund:** Zu Thanksgiving ging eine Geschichte um die Welt. Ein Jahr zuvor seien Kinder im Familienlager Dilley vor
+ein gedecktes Buffet geführt worden, dann habe es geheißen, das Essen sei nur fürs Personal
+([The Bulwark, 25.11.2026](https://www.thebulwark.com/p/a-cruel-thanksgiving-for-the-kids-in-dilley-texas-ice-dhs-detention)).
+Die Geschichte hat zwei Hälften, und die Akten tragen sie verschieden weit.
+
+*Thanksgiving 2025* geht auf eine einzige Familie zurück. Ein russisches Paar mit drei Kindern, damals über 120 Tage in
+Haft, erzählte es im Februar NBC News; das Ministerium äußerte sich dazu nicht
+([NBC, 13.02.2026](https://www.nbcnews.com/news/us-news/russian-family-ice-detention-dilley-texas-nightmare-immigration-rcna258377)).
+Im März wiederholte es die Juristin Elora Mukherjee, Leiterin der Immigrants' Rights Clinic der Columbia Law School, bei
+einem Forum der Senatsdemokraten ([Aufnahme, ab 48:14](https://www.youtube.com/watch?v=2Zp4pVeF-ww&t=2894)). Mukherjee
+ist die Anwältin dieser Familie, also keine zweite Quelle. Snopes hat 54 eidesstattliche Erklärungen aus dem
+Flores-Verfahren durchgesehen, Thanksgiving kommt in keiner vor; die Geschichte bleibt dort unbewertet
+([Snopes, 27.11.2026](https://www.snopes.com/news/2026/11/27/thanksgiving-texas-ice-dinner/)). In der Einreichung vom März
+haben wir sie ebenfalls nicht gefunden.
+
+*Weihnachten 2025* steht dagegen in fünf Erklärungen verschiedener Familien, eingereicht am 20.03.2026 beim
+Bundesgericht in Los Angeles ([Flores, Dok. 1748](https://www.courtlistener.com/docket/4145012/jenny-l-flores-v-edwin-meese/?page=19#entry-1748)).
+Die Einzelheiten gehen auseinander, das Muster nicht: ein Mann im Santa-Kostüm, Fotos, und für die Kinder wenig oder
+nichts. In einer Erklärung bekommen nur die sitzenden Kinder eine Tüte Chips, nachdem das Personal die anderen
+angeschrien hat. In einer anderen stößt der Santa Kinder weg, die ihn umarmen wollen, *„a photo opportunity“*. In einer
+dritten fotografiert der Leiter die Kinder neben einem Wagen voller Süßigkeiten, dann heißt es *„These chips aren't for
+you“*, und der Wagen wird hinausgeschoben: *„They were simply used as decorations for pretty photos.“* Dieselbe
+Einreichung belegt mit mehreren Erklärungen Würmer und Schimmel im Essen. Der eigene Bericht der Regierung räumt einen
+Vorfall mit verfärbtem Gemüse und *„bugs in the food“* ein (Dok. 1749-1, S. 17).
+
+*Seit November:* Familien, die nicht in Haft sind, werden zu ihren Anhörungen nach Dilley geladen, nach den Gesprächen
+von El País rund 20 Menschen. Wer nicht erscheint, riskiert eine Abschiebungsanordnung in Abwesenheit. ICE bestätigt die
+Anhörungen im Lager ([El País, 19.11.2026](https://english.elpais.com/usa/2026-11-19/show-up-or-risk-deportation-the-dilemma-facing-dozens-of-migrant-families-summoned-to-a-texas-detention-center.html);
+[TPR, 23.11.2026](https://www.tpr.org/border-immigration/2026-11-23/immigration-court-hearings-move-to-dilley-detention-center-raising-concerns-for-san-antonio-families)).
+Die gewählte Gouverneurin Gina Hinojosa (Demokratin) will privaten Betreibern mit der Lizenzhoheit des Staates verbieten,
+Kinder festzuhalten (*„that's child abuse“*, [The Hill, 20.11.2026](https://thehill.com/homenews/6234489-hinojosa-plans-end-family-detention/)).
+Die Kläger im Flores-Verfahren haben am 20.11. einen neuen Antrag gestellt: Kinder würden nicht über ihre Rechte
+belehrt. Die Anhörung ist am 08.01.2027 ([Dok. 1848](https://youthlaw.org/wp-content/uploads/family-declarations-from-dilley_nov-20-2026-combined.pdf)).
+
+**Deutung:** Die belegte Hälfte trifft den Kern dieser Spur genauer als die virale. Eltern beschreiben unter Eid Kinder,
+die für ein Foto gebraucht und danach weggeschickt werden. Das ist, wörtlich genommen, ein Mensch als bloßes Mittel. Die
+Konfidenz bewegt sich trotzdem nicht. Gemessen wird hier die Folge, und Erklärungen unter Eid beschreiben einen Tag, nicht
+die Jahre danach. Neu ist die Richtung des Lagers: Dilley wird vom Haftort zum Gerichtsort für Familien, die bisher frei
+waren. Und erstmals kündigt ein Staat an, das Lager mit eigenem Recht zu schließen. Gelingt das, gehört es unter die
+Schwächungs-Bedingung „Kurs korrigiert“, mit dem Vorbehalt, dass es ein Staat wäre und nicht die Regierung.
+
+**Gegenbeobachtung (Pflicht):** Die Szene, die am weitesten lief, ist die am schlechtesten belegte. DHS nennt sie
+*„absolutely FALSE“*: Feiertagsessen gebe es in den Speisesälen, Feiern des Personals in Räumen ohne Zutritt für
+Inhaftierte, Süßigkeiten blieben bei den Kindern. Den Besuch des Santa samt Fotos bestätigt ICE, *„the sole
+restriction was that children could not sit on his lap“* ([Newsweek, 27.11.2026](https://www.newsweek.com/ice-denies-teasing-children-with-thanksgiving-feast-12772557)).
+CoreCivic, der Betreiber, warnt, Erklärungen aus einem Rechtsstreit seien keine festgestellten Tatsachen
+([Scripps, 25.11.2026](https://www.scrippsnews.com/investigations/ice-inc/detained-families-cast-new-scrutiny-on-ice-lockup-in-sworn-statements)).
+Das stimmt: Gesammelt haben sie die Anwälte der Kläger, geprüft hat sie bisher kein Gericht. Belege legen DHS und
+CoreCivic für ihr Dementi allerdings ebenso wenig vor (Snopes).
+
+</details>
+
+### 2026-11-07 — Der Architekt wird Stabschef (Konfidenz 70 % → 70 %)
+
+<details><summary>Den Eintrag vom 07.11.2026 lesen</summary>
+
+**Befund:** Am 6. November 2026, drei Tage nach Midterms, bei denen laut AP-Befragung rund sechs von zehn Wählern den
+Vollzug für zu weit gegangen hielten, macht Trump Stephen Miller zum Stabschef
+([AP](https://apnews.com/article/susie-wiles-trump-miller-midterms-95690fe076f6bb8cfe2bf77435a1910d)). Miller
+setzte 2025 das Ziel von 3.000 Festnahmen am Tag, sagte Beamten „You have federal immunity“ und nannte den in
+Minneapolis erschossenen Intensivpfleger Alex Pretti binnen Stunden einen „domestic terrorist“; später räumte er
+ein, die Beamten hätten das Protokoll womöglich nicht befolgt ([Reuters](https://www.usnews.com/news/world/articles/2026-11-06/factbox-before-his-promotion-stephen-miller-designed-trumps-immigration-crackdown)).
+Nach den Schüssen von Minneapolis gingen Ministerin Noem, Grenzschutz-Kommandeur Bovino und ICE-Chef Lyons; Miller
+blieb und steigt nun auf. Hennepin County hat im April und Mai 2026 zwei ICE-Beamte angeklagt. → [[Zeitgeist/Al Jazeera — Stephen Millers Krieg]]
+
+**Deutung:** Die Spur hat als Schwächungs-Bedingung registriert, dass die Regierung den Kurs korrigiert. Diese
+Ernennung ist das Gegenteil einer Korrektur, und das hält die These, ohne sie zu stärken: Gemessen wird hier die
+Folge der Härte für Kinder, Familien und Sicherheit, und dazu bringt eine Personalie keinen neuen Befund. Was sie
+zeigt, passt zum letzten Satz der These: Wer so handelt, liest die Niederlage nicht als Einwand.
+
+**Gegenbeobachtung (Pflicht):** Die Anklagen in Hennepin County sind ein Zeichen, dass der Rechtsstaat greift, und
+die neue Mehrheit im Kongress kann ab Januar Geld und Aufsicht nutzen. Der 76-tägige Stillstand des Ministeriums
+traf ICE kaum, aber er zeigt, dass der Kongress bereit war, Druck zu machen. Und die Zahl der illegalen
+Grenzübertritte liegt so niedrig wie seit 1970 nicht; für Millers Anhänger ist das der Beleg, dass seine Politik
+wirkt, und der Grund für die Beförderung.
+
+</details>
+
+### 2026-10-11 — Anlage: der Maßstab, die Namen, die Folgen (Konfidenz — → 70 %)
+
+<details><summary>Den Eintrag vom 11.10.2026 lesen</summary>
+
+**Befund:** Anlass war die Schwester-Spur. Ihr Abschnitt „Muster“ hatte seit Juli angekündigt, ausgegründet zu werden,
+sobald er eine eigene These trägt; mit dem achten Fall ihrer Reihe, in Marble Hill, war es so weit. Luc wollte
+dokumentieren, was der Vollzug den Menschen antut. Die Spur wurde zuerst als *„ICE — legalisiertes Verbrechen gegen die
+Menschlichkeit?“* eröffnet, gemessen an Art. 7 des Römischen Statuts, mit 40 %. Noch am selben Tag stellte Luc sie
+um: weniger der juristische Teil des Völkerrechts, mehr ein humanistischer Blick auf das, was hier geschieht, und auf
+das, was daraus folgt. Sechs Rechercheure haben das Material zusammengetragen: Maßstab und Präzedenzfälle, die Zahlen
+der Maschine, die Gewalt beim Zugriff, Haft und Abschiebung, die Forschung zu den Folgen, die Kreisläufe der Gewalt
+und die deutsche Lage. Die tragenden Belege wurden vor dem Einpflegen im Original gelesen: der Bericht des
+Generalinspekteurs zu den Käfigen, der Amnesty-Bericht im Volltext, das Australien-Schreiben, Noems Satz in CECOT, die
+wichtigsten Studien über Crossref. Die Randnummern der Verfassungsgerichtsurteile sind am Original abgezählt.
+
+**Deutung:** Der Wechsel des Maßstabs ist selbst ein Befund. Art. 7 hätte die Spur an einer Schwelle gemessen, die für
+Massengräuel gebaut ist. Sie hätte „widerlegt“ heißen können, während weiter Menschen in Käfigen sitzen. Die Würde
+misst, was einem Menschen geschieht, und das Grundgesetz misst es strenger als das Völkerrecht: Abschreckung
+rechtfertigt keine Absenkung. Die prüfbare These liegt darum nicht mehr beim Etikett, sondern bei den Folgen. Sie ist
+an vielen Stellen gut belegt (Trauma, Bumerang, Backlash) und an einer Stelle offen: Für die Welle seit 2025 selbst
+gibt es noch keine Folgeforschung.
+
+**Gegenbeobachtung (Pflicht):** Die meisten Abschiebungen sind rechtmäßig, auch nach dem Maßstab der Würde: Menschen
+ohne Aufenthaltsrecht, nach einem Verfahren, in ihr Herkunftsland, ohne Gefahr dort. Die Trauma-Forschung sagt
+Gruppen voraus, nicht Menschen. Die meisten Toten in Haft hatten schwere Vorerkrankungen. Es gibt echte, bewaffnete
+Angriffe auf Beamte. Knapp die Hälfte der Amerikaner trägt die Richtung des Vollzugs weiter, ein wachsender Teil der
+Republikaner will mehr (Pew, Mai 2026: 52 % „too much“, 31 % „about right“, 15 % „too little“). Der Vorwurf richtet
+sich an eine Regierung mit Mandat. Und die Achtsamkeit, die diese Spur als höheren Blick anbietet, ist als
+Gewaltunterbrecher wissenschaftlich schwach belegt.
+
+</details>
+
+---
+
+## Die These
+
+> **Was wir vermuten (unsere Einschätzung: 70 %, eröffnet am 11.10.2026):** Dass der US-Einwanderungsvollzug seit 2025 Menschen zum bloßen
+> Mittel macht, ist der Ausgangsbefund dieser Spur, belegt im [[#Das Register|Register]]. **Geprüft wird die Folge:** Die Härte erzeugt
+> Schäden, die über die Betroffenen hinaus in die Zukunft wirken. Sie traumatisiert eine Generation von Kindern,
+> darunter Hunderttausende mit US-Pass. Sie reißt Familien auseinander. Sie exportiert Gewalt in die Länder, in die
+> sie abschiebt, und diese Gewalt kehrt zurück. Und sie nährt Radikalisierung auf beiden Seiten. Die USA werden
+> dadurch **nicht sicherer, sondern unsicherer**. Wer so handelt, liest die Gewalt, die er erntet, als Beweis, dass er
+> richtig gehandelt hat.
+
+**Warum 70 %.** Dass Trauma in der Kindheit über Jahrzehnte wirkt und Gewalt wahrscheinlicher macht, gehört zu den am
+besten belegten Befunden der Medizin. Dass Abschiebung Gewalt exportiert, die zurückkehrt, ist für El Salvador
+belegt. Dass Repression in Demokratien eher Gegengewalt erzeugt als abschreckt, zeigen Studien zu Nordirland und
+Israel. Und dass der Vollzug messbar mehr Sicherheit bringt, ist kaum belegt. Gegen eine höhere Zahl spricht
+dreierlei. Die Folgen der Welle seit 2025 sind erst an wenigen Stellen gemessen, vor allem in der Schule, und über die Jahre noch gar nicht; vieles ist
+Hochrechnung aus älterer Forschung.
+Die Trauma-Forschung sagt Gruppenunterschiede voraus, nicht das Schicksal des Einzelnen, und die meisten Kinder
+werden trotz allem nicht gewalttätig. Und für Radikalisierung durch Einwanderungsvollzug selbst gibt es keine
+Forschung, nur Ereignisse.
+
+## Woran wir merken, ob wir falsch liegen
+
+*Vorab festgelegt am 11.10.2026. An den Bedingungen ändern wir nichts, auch wenn sie uns später nicht gefallen.*
+
+**Unsere Vermutung wird stärker, wenn:**
+- Studien zu den seit 2025 betroffenen Kindern und Familien Trauma-Folgen messen: Gesundheit, Schule, Suizidalität,
+  Gewalt;
+- die Sterberate in Haft hoch bleibt oder steigt;
+- in den Zielstaaten der Abschiebungen Gewalt, Haft oder Weiterabschiebung der Abgeschobenen dokumentiert wird;
+- politische Gewalt im Umfeld des Vollzugs zunimmt, von beiden Seiten, und die Regierung sie als Beleg für noch mehr
+  Härte nutzt;
+- die Kriminalität in Gebieten mit intensivem Vollzug **nicht** stärker sinkt als anderswo.
+
+**Sie wird schwächer oder ist widerlegt, wenn:**
+- Kriminalität und Gewalt dort, wo der Vollzug am härtesten ist, messbar und nachhaltig stärker sinken als in
+  vergleichbaren Gebieten, und das dem Vollzug zuzurechnen ist;
+- Langzeitstudien zeigen, dass sich die betroffenen Kinder erholen, ohne bleibende Folgen gegenüber Vergleichsgruppen;
+- keine Radikalisierung folgt, auf keiner Seite, und die politische Gewalt im Umfeld zurückgeht;
+- die Regierung den Kurs korrigiert (etwa durch Urteile des Supreme Court) und die Schäden darauf messbar zurückgehen.
+  Das wäre kein Gegenbeweis gegen die Folgen, aber ein Beleg, dass der Kreislauf zu stoppen ist; er gehört dann hier
+  so prominent hin wie jede Bestätigung.
+
+**Die Frage erledigt sich, wenn** der Vollzug zurückgefahren wird und keine Folgeforschung entsteht. Dann setzen wir die Spur auf „kalt“, ohne dass die Frage beantwortet wäre.
+
+**Worauf wir bis dahin schauen** (ergänzt am 02.01.2027)**:** auf die Anhörung zu den Rechten der Kinder in Dilley am 8. Januar 2027, auf die Frage, wohin die Kinder aus Dilley
+gekommen sind, auf die Todesberichte zu den drei Männern vom Dezember, die ICE binnen 90 Tagen vorlegen muss, auf das Urteil des Supreme Court zu den Drittstaaten bis
+Juni 2027, auf die Aufsicht durch den neuen Kongress und auf jede Studie, die Kinder über längere Zeit begleitet.
+
+## Gleichmut-Spiegel
+
+> [!question] Wo krallt der Beobachter?
+> - **Verlangen:** Diese Spur soll eine Aussage sein, und das ist ihr gutes Recht. Die Gefahr ist, dass jede neue
+>   Zeile im Register sich wie ein Beweis für die These anfühlt. Das Register beweist das Leid. Die Folgen beweist
+>   erst die Zeit.
+> - **Abneigung:** gegen eine Regierung, die Pokémon-Videos über Festnahmen dreht. Sie darf nicht dazu führen, ihre
+>   Argumente zu überspringen. Abschiebung ist ein Hoheitsrecht, Gerichte korrigieren tatsächlich, und der
+>   Generalinspekteur, der die Käfige aufdeckte, gehört zur selben Regierung.
+> - **11.10.2026:** Der höhere Blick, den diese Spur anbietet, hat eine Falle: Er kann selbst zur Überheblichkeit
+>   werden. Wer die anderen „primitiv“ nennt, reagiert schon wieder. Darum steht im Text, dass auch die Täter es nie
+>   gelernt haben, und dass Verantwortung trotzdem Verantwortung bleibt. Und darum steht dort auch, dass die
+>   Achtsamkeit als Gewaltunterbrecher kaum belegt ist. Ein Blick, der höher sein will, muss auch die eigene Lieblingsidee
+>   prüfen.
+> - **28.11.2026:** Die Thanksgiving-Geschichte passte so gut zur These, dass sie zuerst geprüft werden musste. Sie
+>   hielt nicht, die weniger bekannte Weihnachtsszene schon. Snopes war schneller als wir. Wer eine Geschichte
+>   erzählt bekommt, die zur eigenen These passt, liest zuerst die Akte.
+> - **03.12.2026:** Am 28.11. stand eine Deutung mit Absicht („hat eine Richtung“) auf einem Fehler in einer Tabelle. ICE
+>   hat ihn berichtigt, und das gehört so sichtbar in die Spur wie die Deutung damals; darum ist sie im Verlauf
+>   ausdrücklich zurückgenommen. Wer Absicht aus Versehen liest, merkt es nur, wenn er nachsieht. Die zweite Lehre: Die
+>   Prüfberichte erschienen am 06.11. und fehlten im Sweep vom 28.11. Gesucht hatten wir nach neuen Toten, nicht nach
+>   Akten über die alten.
+> - **02.01.2027:** Beim Schreiben standen die drei Toten zuerst oben und die Zahl 34 darunter. Wir haben es umgedreht, weil die gute Nachricht dort
+>   stehen soll, wo man sie findet. Ob sie eine ist, wissen wir noch nicht, und auch das steht dabei. Die Studie über Fehltage in der Schule erschien im
+>   November 2025 und fehlte hier seit der Eröffnung, obwohl sie unsere Vermutung stützt. Es entgeht uns also nicht nur, was stört.
+> - **Wachpunkt:** Wenn Kriminalität und Gewalt dort, wo der Vollzug am härtesten ist, messbar sinken, gehört das hier
+>   hin, so prominent wie die Toten. Wenn sich die Kinder erholen, ebenso.
 
 ---
 
@@ -87,49 +480,6 @@ die Linke-Spur den Maßstab einer britischen Behörde anlegt. Und es bindet sehr
 Luftsicherheitsgesetz hält übrigens fest, dass Abwehr gegen einen *Angreifer* dessen Würde nicht verletzt (Rn. 141).
 Die Würde verbietet also nicht Zwang und nicht Abschiebung an sich. Sie verbietet, Menschen als bloßes Mittel zu
 behandeln.
-
-## Die These
-
-> **Stand (Konfidenz 70 %, eröffnet 11.10.2026):** Dass der US-Einwanderungsvollzug seit 2025 Menschen zum bloßen
-> Mittel macht, ist der Ausgangsbefund dieser Spur, belegt im Register. **Geprüft wird die Folge:** Die Härte erzeugt
-> Schäden, die über die Betroffenen hinaus in die Zukunft wirken. Sie traumatisiert eine Generation von Kindern,
-> darunter Hunderttausende mit US-Pass. Sie reißt Familien auseinander. Sie exportiert Gewalt in die Länder, in die
-> sie abschiebt, und diese Gewalt kehrt zurück. Und sie nährt Radikalisierung auf beiden Seiten. Die USA werden
-> dadurch **nicht sicherer, sondern unsicherer**. Wer so handelt, liest die Gewalt, die er erntet, als Beweis, dass er
-> richtig gehandelt hat.
-
-**Warum 70 %.** Dass Trauma in der Kindheit über Jahrzehnte wirkt und Gewalt wahrscheinlicher macht, gehört zu den am
-besten belegten Befunden der Medizin. Dass Abschiebung Gewalt exportiert, die zurückkehrt, ist für El Salvador
-belegt. Dass Repression in Demokratien eher Gegengewalt erzeugt als abschreckt, zeigen Studien zu Nordirland und
-Israel. Und dass der Vollzug messbar mehr Sicherheit bringt, ist kaum belegt. Gegen eine höhere Konfidenz spricht
-dreierlei. Die Folgen der Welle seit 2025 sind noch nicht gemessen, vieles ist Hochrechnung aus älterer Forschung.
-Die Trauma-Forschung sagt Gruppenunterschiede voraus, nicht das Schicksal des Einzelnen, und die meisten Kinder
-werden trotz allem nicht gewalttätig. Und für Radikalisierung durch Einwanderungsvollzug selbst gibt es keine
-Forschung, nur Ereignisse.
-
-## Falsifikation
-
-*Vorab registriert am 11.10.2026, nicht aufweichen.*
-
-**Gestärkt, wenn:**
-- Studien zu den seit 2025 betroffenen Kindern und Familien Trauma-Folgen messen: Gesundheit, Schule, Suizidalität,
-  Gewalt;
-- die Sterberate in Haft hoch bleibt oder steigt;
-- in den Zielstaaten der Abschiebungen Gewalt, Haft oder Weiterabschiebung der Abgeschobenen dokumentiert wird;
-- politische Gewalt im Umfeld des Vollzugs zunimmt, von beiden Seiten, und die Regierung sie als Beleg für noch mehr
-  Härte nutzt;
-- die Kriminalität in Gebieten mit intensivem Vollzug **nicht** stärker sinkt als anderswo.
-
-**Geschwächt oder widerlegt, wenn:**
-- Kriminalität und Gewalt dort, wo der Vollzug am härtesten ist, messbar und nachhaltig stärker sinken als in
-  vergleichbaren Gebieten, und das dem Vollzug zuzurechnen ist;
-- Langzeitstudien zeigen, dass sich die betroffenen Kinder erholen, ohne bleibende Folgen gegenüber Vergleichsgruppen;
-- keine Radikalisierung folgt, auf keiner Seite, und die politische Gewalt im Umfeld zurückgeht;
-- die Regierung den Kurs korrigiert (etwa durch Urteile des Supreme Court) und die Schäden darauf messbar zurückgehen.
-  Das wäre kein Gegenbeweis gegen die Folgen, aber ein Beleg, dass der Kreislauf zu stoppen ist; er gehört dann hier
-  so prominent hin wie jede Bestätigung.
-
-**Kalt, wenn:** der Vollzug zurückgefahren wird und keine Folgeforschung entsteht.
 
 ---
 
@@ -176,7 +526,7 @@ Forschung, nur Ereignisse.
 
 > [!warning] Die Datenlage ist selbst ein Befund
 > Die gesetzlich vorgeschriebene zweiwöchentliche ICE-Haftstatistik erschien zuletzt am 20.07.2026 (Datenstand
-> 11.07.); seither nichts. Alles danach sind Pressemitteilungen des Ministeriums, Daten, die das Deportation Data
+> 11.07.); eine neuere haben wir seither nicht gefunden (nachgesehen am 02.01.2027). Alles danach sind Pressemitteilungen des Ministeriums, Daten, die das Deportation Data
 > Project per Klage erstritten hat, oder Presseberichte über interne Zahlen. Wer sich auf diese Zahlen stützt,
 > stützt sich zunehmend auf die Selbstauskunft der beobachteten Behörde.
 
@@ -193,6 +543,9 @@ Wen es trifft: Im Juli 2026 hatten nur noch **27 %** der Eingelieferten eine Ver
 sind **„collateral arrests“**: Menschen, die mitgenommen wurden, weil sie gerade da waren, ohne Haftbefehl gegen sie;
 davon hatten 18 % irgendeine Verurteilung ([Stateline](https://stateline.org/2026/04/30/immigration-street-sweeps-led-to-more-collateral-arrests-of-noncriminals/)).
 
+Eine begutachtete Auswertung aller 1,6 Millionen ICE-Festnahmen von Oktober 2015 bis März 2026 kommt zum selben Bild: Je mehr festgenommen wurde, desto
+kleiner wurde der Anteil der Verurteilten ([East, Patler & Cox 2026](https://doi.org/10.1073/pnas.2618096123), *PNAS*, Kurzfassung gelesen).
+
 Wo es geschieht: über 2.654 Vereinbarungen mit lokaler Polizei in 38 Bundesstaaten (287(g)); am Flughafen nach
 Abgleich der Passagierlisten (über 1.200 Festnahmen bis Juni 2026); im Flur des Einwanderungsgerichts, direkt nachdem
 das eigene Verfahren eingestellt wurde (seit 20.05.2025); beim Termin zur Green Card.
@@ -204,8 +557,10 @@ das eigene Verfahren eingestellt wurde (seit 20.05.2025); beim Termin zur Green 
 werden **469 Haftorte**, die Website von ICE nennt 208 ([Vera](https://www.vera.org/publications/ten-things-we-know-from-the-latest-ice-detention-data-august-2026)).
 Über **6.200 Kinder** waren in der zweiten Amtszeit in Haft; in Dilley blieben mehr als die Hälfte länger als die
 20 Tage, die der Flores-Vergleich erlaubt ([Texas Tribune](https://www.texastribune.org/2026/08/12/texas-immigration-ice-detention-children-dilley/)).
+Zählt man jeden Tag, den ein Minderjähriger in ICE-Haft verbrachte, waren es 8.669 Tage im Jahr 2024 und 70.420 im Jahr 2025
+([Markowitz 2026](https://doi.org/10.1007/s10903-026-01996-8), Kurzfassung gelesen). Im Dezember 2026 waren in Dilley deutlich weniger Kinder (→ [[#Die Lager|Die Lager]]).
 
-**Tote in Haft:** ICE meldete für 2025 33 Todesfälle, 31 in Haft und zwei bei Festnahmen, dann 26 von Januar bis September 2026 und vier im Oktober,
+**Tote in Haft:** ICE meldete für 2025 33 Todesfälle, 31 in Haft und zwei bei Festnahmen, dann 26 von Januar bis September 2026, vier im Oktober und drei im Dezember,
 dazu mindestens ein Mensch, den ICE im Koma „entließ“ und darum nicht zählt. Das Haushaltsjahr 2026 ist mit 38 Toten
 das tödlichste seit Beginn der Zählung (Stand 28.11.2026; die Tabelle von ICE führte bis Ende November 39, einer davon starb laut eigenem
 Bericht erst im Oktober und steht seit dem 02.12. dort richtig). Eine begutachtete Studie im JAMA zeigt die Kurve: Die Sterberate fiel von 127,7 je 100.000
@@ -238,7 +593,7 @@ Bis zum 11.07. waren es 356.389; von Mai bis August blieb die Zahl trotz Rekordf
 wie viele aus dem Landesinneren kamen. Nach der Rechnung seines früheren Chefstatistikers Marc Rosenblum waren 69 Prozent der Menschen, die von
 Januar 2025 bis Juli 2026 abgeschoben wurden, an der Grenze aufgegriffen worden ([MPI](https://www.migrationpolicy.org/publication/us-deportations-second-trump)). *(Neu gefasst am 29.12.2026.)*
 
-**In Länder, die nicht die eigenen sind:** über **25.000 Menschen** in mindestens 29 Länder, Abkommen mit 35 Staaten,
+**In Länder, die nicht die eigenen sind:** über **29.000 Menschen** in 31 Länder, Abkommen mit mindestens 36 Staaten (abgerufen am 02.01.2027),
 viele davon geheim, zugesagt mindestens 410 Mio. $ ([Third Country Deportation Watch](https://www.thirdcountrydeportationwatch.org/) ·
 [Guardian-Recherche](https://www.theguardian.com/us-news/ng-interactive/2026/sep/21/trump-deportation-deals)).
 Außerhalb Amerikas: Ghana über 110, Zentralafrikanische Republik 92, Äquatorialguinea 66, Kamerun rund 45,
@@ -254,8 +609,9 @@ Millionen „Selbstabschiebungen“; das bestreiten Migrationsforscher und sogar
 
 Die Pflicht, Tote binnen 30 Tagen nach der Entlassung zu melden, hat der amtierende ICE-Direktor am 04.06.2026
 abgeschafft. Das Ministerium: *„ICE is not responsible when an individual passes away weeks after leaving their
-custody“* ([CNN](https://www.cnn.com/2026/06/05/us/ice-death-reports-recently-released-detainees-hnk)). Über das
-Schicksal Abgeschobener führt niemand Buch. Schätzungsweise **145.000 Kinder mit US-Pass** haben einen Elternteil in
+custody“* ([CNN](https://www.cnn.com/2026/06/05/us/ice-death-reports-recently-released-detainees-hnk)). Was aus
+den Menschen wird, die in Drittstaaten geflogen wurden, verfolgt das Außenministerium nicht; so steht es nach einem Bericht der Senatsdemokraten in einer schriftlichen Auskunft des Ministeriums vom Juni 2026
+([Guardian, 08.12.2026](https://www.theguardian.com/us-news/2026/dec/08/trump-administration-congress-deportation-tracking)). Schätzungsweise **145.000 Kinder mit US-Pass** haben einen Elternteil in
 Abschiebehaft, über 22.000 alle Eltern, mit denen sie leben ([Brookings](https://www.brookings.edu/articles/how-many-children-are-affected-by-parental-immigrant-detention/)).
 
 ---
@@ -297,7 +653,8 @@ Border-Patrol-Agenten Jesus Ochoa im Fall Alex Pretti, die erste in einem Todesf
 | 20.09.2026 | Austin, TX | **Wilber Rafael Garcés Pérez**, überlebt, Kugel nahe der Wirbelsäule | keine Begründung | ermittelt HSI, also ICE selbst | offen |
 | 08.10.2026 | New York, Marble Hill | **Oscar Belgal**, Halsschuss; Sohn, 5, auf der Rückbank | „weaponized his vehicle“ | Bodycam lief, wird nicht herausgegeben | offen |
 | 02.11.2026 | Laredo, TX | **Ernesto Quintana**, 44 † | gab Gas und verletzte einen Agenten (texanische Polizei) | Border Patrol bei einer Schmuggel-Ermittlung; bisher nur die Behördenversion; Texas Rangers ermitteln ([TPR](https://www.tpr.org/border-immigration/2026-11-18/texas-department-of-public-safety-identifies-laredo-man-fatally-shot-by-border-patrol-agent)) | offen |
-| 11.12.2026 | San Francisco | **Olivia Kim Quinn**, 50, Schulbegleiterin † | habe sein Auto mit einem Gegenstand geschlagen | CBP-Beamter außer Dienst, Streit im Verkehr, kein Einsatz; nicht festgenommen, die Polizei ermittelt ([Mission Local](https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/)) | offen |
+| 04.12.2026 | San Antonio, TX | **José Marcos Izaguirre Cardoza**, 44, Honduras, lebensgefährlich verletzt, Schlaganfall im Krankenhaus | auf der Flucht zu Fuß, „physical altercation“ mit einem Beamten, der zweite schoss | Zeugen: lief weg, als geschossen wurde; ermittelt HSI, also ICE selbst; weiter in Haft, Klage wegen Zugangs zu Anwälten ([CNN](https://www.cnn.com/2026/12/08/us/san-antonio-ice-shooting-raise-questions), [TPR, 29.12.](https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke)) | offen |
+| 11.12.2026 | San Francisco | **Olivia Kim Quinn**, 50, Schulbegleiterin † | habe sein Auto mit einem Gegenstand geschlagen | CBP-Beamter außer Dienst, Streit im Verkehr, kein Einsatz; laut Autopsie ein Schuss durch Schulter und Brust; über eine Anklage entscheidet die Staatsanwaltschaft ([Mission Local](https://missionlocal.org/2026/12/olivia-kim-quinn-customs-border-protection-san-francisco-what-we-know/), [Guardian, 29.12.](https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer)) | offen |
 
 Weitere Fälle mit offener Lage: Black Forest, CO (31.07.2025) · Tempe, AZ (29.10.2025) · Washington, D.C. (13.11.2025) ·
 Saint Paul (21.12.2025) · Glen Burnie, MD (24.12.2025, 2 Verletzte) · Portland (08.01.2026, 2 Verletzte) ·
@@ -333,13 +690,16 @@ ist die Version der Behörde, wo nichts anderes steht. Bei den meisten liegt ein
 vorerkrankten Menschen; ob Vernachlässigung oder Schicksal, lässt sich aus den Berichten allein nicht sagen.
 Rechtsmedizinisch als Tötung festgestellt ist bisher **ein** Fall in Haft; im Umfeld des Vollzugs kommt Nurul Amin Shah Alam hinzu (oben).*
 
-<details><summary>Die 64 Namen, 2025 und 2026</summary>
+<details><summary>Die 67 Namen, 2025 und 2026</summary>
 
 **2026**
+- 21.12. · Silvestre León Mateo, 42, Guatemala · Richwood, Monroe, LA · festgenommen am 15.12. in Tennessee, Ursache offen; die Familie fragt, warum er nach medizinischen Krisen zurück in die Haft kam ([Guardian](https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days))
+- 18.12. · Ricardo Rojas Morales, 37, Mexiko · Knoxville, TN · vier Tage nach der Festnahme, vorläufig: Hirnblutung durch Bluthochdruck ([ICE](https://www.ice.gov/news/releases/illegal-alien-mexico-passes-away-tennessee)); Mexiko fordert eine Untersuchung
+- 18.12. · Wilmer Omar Rivera Yáñez, 45, Honduras · Jackson Parish, LA, gestorben im Krankenhaus in Shreveport · Ursache offen ([ICE](https://www.ice.gov/news/releases/criminal-illegal-alien-honduras-passes-away-hospital-louisiana)); die Familie spricht von einem Schlaganfall und mehreren Klinikaufenthalten, nach denen er zurück in die Haft kam
 - 29.10. · Fran Gregory Portillo Zapata, 53, Venezuela · Karnes, TX, gestorben im Krankenhaus in San Antonio · Herzstillstand; die Tabelle von ICE nannte bis Ende November den 30.08. (seit 02.12. berichtigt auf den 29.10.), laut ICE-eigenem [Bericht](https://www.ice.gov/doclib/foia/reports/ddrFranPortilloZapata.pdf) der Tag seiner Festnahme; die Familie bestreitet, dass er chronisch krank war ([El Nacional](https://www.elnacional.com/2026/11/ice-confirma-muerte-de-venezolano-bajo-su-custodia-en-un-hospital-de-texas/))
 - 24.10. · Guillermo Pascual Verganza, 43, Guatemala · Otay Mesa, San Diego · leblos in einer Sicherungszelle; ICE meldete ihn unter einem anderen Namen, die Rechtsmedizin stellte ihn richtig ([KPBS](https://www.kpbs.org/news/border-immigration/2026/10/29/medical-examiner-corrects-id-of-man-who-died-in-ice-custody-at-otay-mesa-detention-center))
 - 23.10. · Luis Sandoval, 48, El Salvador · Folkston, GA · mit einer Schlinge um den Hals gefunden, Ursache wird untersucht ([ICE](https://www.ice.gov/news/releases/criminal-alien-el-salvador-dies-ice-custody-georgia))
-- 17.10. · Emiliano Andrade-Covarrubias, 56, Mexiko · Laredo, TX · leblos im Bett, Ursache unbekannt ([ICE](https://www.ice.gov/news/releases/criminal-alien-mexico-passes-away-ice-custody-texas))
+- 17.10. · Emiliano Andrade-Covarrubias, 56, Mexiko · Laredo, TX · leblos im Bett, Ursache unbekannt ([ICE](https://www.ice.gov/news/releases/criminal-alien-mexico-passes-away-ice-custody-texas)); zwei Tage zuvor beim Psychiater, er fühlte sich niedergeschlagen und verneinte Suizidgedanken ([Bericht](https://www.ice.gov/doclib/foia/reports/ddrEMILIANOAndrade-Covarrubias.pdf))
 - 29.09. · Julian Curo-Churata, 47, Peru · Monroe, LA · Autopsie ausstehend
 - 18.09. · Carlos Josué Marchena-Marchena, 36, Costa Rica · Winn, LA · ICE: „proper medical care“; Familie und Zellennachbar: Insulin ausgelassen bei Typ-1-Diabetes; dritter Tod in Winn seit April ([NBC](https://www.nbcnews.com/news/us-news/costa-rican-man-complained-lack-care-diabetes-death-ice-custody-family-rcna599374))
 - 23.08. · Lian Yong Wei, 51, China · Saipan · unbekannt
@@ -416,7 +776,7 @@ Josué Castro-Rivera (23.10.2025, in der Liste von ICE als „Jose“ geführt).
 | **Krome**, Miami | 1.102 Häftlinge bei 882 Plätzen, ein Würgegriff ohne Lebensgefahr bei einer Zellendurchsuchung (OIG-26-29). Vier Tote seit Januar 2025. |
 | **Delaney Hall**, Newark | 60 Eil-Klagen wegen verweigerter Medizin, Hungerstreik im Mai 2026. Senator Andy Kim wurde am Eingang mit Pfefferspray getroffen, der Gouverneurin der Zutritt verweigert ([The Hill](https://thehill.com/homenews/senate/5894457-andy-kim-pepper-sprayed-delaney-hall/)). |
 | **26 Federal Plaza**, New York | Richter Lewis Kaplan nannte die Haftzellen im Bürohochhaus eine „black site“ und die Bedingungen verfassungswidrig; ICE habe *„sanitized the record“* ([Urteil, 24.09.2026](https://www.nysd.uscourts.gov/sites/default/files/2026-09/Opinion%20%28Dkt%20186%29.pdf)). |
-| **Dilley**, Texas | Familienhaft mit Säuglingen ab zwei Monaten, zwei Masernfälle. Der fünfjährige **Liam** kam hierher, nachdem Beamte ihn in Minneapolis laut Schulleitung als „Köder“ an die Haustür geführt hatten; ein Richter ordnete seine Freilassung an ([MPR](https://www.mprnews.org/story/2026/01/21/ice-detains-5year-old-minnesota-boy-lawyer-says-agents-used-him-as-bait)). Weihnachten 2025: Fünf Familien schildern unter Eid einen Santa, Fotos und für die Kinder wenig oder nichts; ICE bestätigt Besuch und Fotos und bestreitet den Rest. Die Thanksgiving-Geschichte ist nicht belegt (→ Verlauf 28.11.2026). Seit November finden hier auch Anhörungen für Familien statt, die nicht in Haft sind. |
+| **Dilley**, Texas | Familienhaft mit Säuglingen ab zwei Monaten, zwei Masernfälle. Der fünfjährige **Liam** kam hierher, nachdem Beamte ihn in Minneapolis laut Schulleitung als „Köder“ an die Haustür geführt hatten; ein Richter ordnete seine Freilassung an ([MPR](https://www.mprnews.org/story/2026/01/21/ice-detains-5year-old-minnesota-boy-lawyer-says-agents-used-him-as-bait)). Weihnachten 2025: Fünf Familien schildern unter Eid einen Santa, Fotos und für die Kinder wenig oder nichts; ICE bestätigt Besuch und Fotos und bestreitet den Rest. Die Thanksgiving-Geschichte ist nicht belegt (→ Verlauf 28.11.2026). Seit November finden hier auch Anhörungen für Familien statt, die nicht in Haft sind. Am 22.12.2026 waren nach Angaben des Abgeordneten Joaquin Castro noch 34 Kinder hier und über 800 Frauen ohne Kind (→ Verlauf 02.01.2027). |
 | **Gegenbeispiel: Chantilly**, Virginia | Der Generalinspekteur fand **keine** Belege für den berichteten Wasser- und Essensentzug (OIG-26-07). Auch das gehört hierher. |
 
 ### Verschwunden
@@ -436,7 +796,7 @@ Josué Castro-Rivera (23.10.2025, in der Liste von ICE als „Jose“ geführt).
 
 Rechtsstand: Ein Bundesrichter hob die Praxis im Februar 2026 auf (*„It is not fine, nor is it legal“*), das
 Berufungsgericht bestätigte am 18.09. das Recht auf Vorab-Mitteilung. Der Supreme Court ließ die Flüge am 29.09.
-dennoch weiterlaufen und verhandelt im Dezember ([SCOTUSblog](https://www.scotusblog.com/2026/10/the-supreme-courts-blessing-of-third-country-removals/)).
+dennoch weiterlaufen; am 09.12. hat er verhandelt, das Urteil wird bis Juni 2027 erwartet ([SCOTUSblog](https://www.scotusblog.com/2026/10/the-supreme-courts-blessing-of-third-country-removals/)).
 
 ### Kinder und Bürger
 
@@ -444,7 +804,7 @@ dennoch weiterlaufen und verhandelt im Dezember ([SCOTUSblog](https://www.scotus
 - **Génesis Ester Gutiérrez Castellanos**, 5, US-Bürgerin, im Januar 2026 mit ihrer Mutter nach Honduras abgeschoben, aufgrund eines Bescheids von 2019, also von vor ihrer Geburt ([Guardian](https://www.theguardian.com/us-news/2026/jan/27/five-year-old-girl-us-citizen-and-mother-deported-honduras)).
 - **Brian José Morales García**, 25, geboren in Denver, im April 2026 nach einer Verkehrskontrolle nach Mexiko abgeschoben; erst im September durfte er zurück ([Texas Tribune](https://www.texastribune.org/2026/04/23/texas-united-states-citizen-deported-ice-detention-brian-morales/)).
 - **Leo García Venegas**, US-Bürger, dreimal festgenommen, seine Ausweise als „fake“ abgetan ([Reason](https://reason.com/2026/09/03/this-u-s-citizen-is-suing-ice-for-arresting-him-three-times-his-lawsuit-is-moving-forward/)).
-- **Über 500 US-Bürger** wurden seit Januar 2025 festgehalten, über 100 davon, weil Beamte ihre Staatsbürgerschaft bezweifelten, *„nearly all were people of color“* ([ProPublica](https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/)). Die Behörde führt keine Statistik; die einzige amtlich bestätigte Teilzahl sind 131 Bürger allein bei der Operation in Minneapolis.
+- **Über 500 US-Bürger** wurden seit Januar 2025 festgehalten, über 100 davon, weil Beamte ihre Staatsbürgerschaft bezweifelten, *„nearly all were people of color“* ([ProPublica](https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/)). Amtlich bestätigt waren lange nur 131 Bürger allein bei der Operation in Minneapolis. Im November 2026 teilte das Ministerium dem Kongress mit, ICE habe in etwa anderthalb Jahren mindestens 6.835 US-Bürger festgenommen ([Roll Call, 18.12.](https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes)). Darin stecken auch gewöhnliche Strafsachen wie Schmuggel. 2.638 wurden bis Mai 2026 festgenommen, weil sie Beamte angegriffen oder behindert haben sollen; in 15 Fällen räumt ICE ein, Bürger bei Einsätzen gegen Einwanderer festgehalten zu haben ([ProPublica, 24.12.](https://www.propublica.org/article/american-citizens-ice-detention-update)).
 
 ### Wegen ihrer Meinung
 
@@ -454,8 +814,6 @@ stellte im September 2025 fest, dass die Politik der *„ideological deportation
 verletzt ([AAUP v. Rubio](https://www.aaup.org/news/court-rules-aaup-v-rubio-trump-admin-violated-first-amendment)).
 Der Journalist **Mario Guevara** wurde bei der Berichterstattung über einen Protest festgenommen und nach El Salvador
 abgeschoben. Das Außenministerium hat seit Januar 2025 über 175.000 Visa widerrufen.
-
----
 
 ---
 
@@ -485,6 +843,10 @@ latinastämmiger Mütter häufiger mit zu niedrigem Gewicht geboren, die Angst w
 ([Novak et al., Int J Epidemiol 2017](https://doi.org/10.1093/ije/dyw346); allein nur
 grenzwertig signifikant, getragen erst durch die Studien, die es wiederholt haben).
 
+Für die Welle seit 2025 gibt es erste Messungen, und sie kommen aus der Schule. Nach Razzien in Kaliforniens Central Valley stiegen die Fehltage in fünf
+Schulbezirken um 22 %, am stärksten bei den Jüngsten ([Dee 2025](https://doi.org/10.1073/pnas.2510395122), *PNAS*). In Florida sanken die Testergebnisse
+spanischsprachiger Schüler ([Figlio & Özek 2025](https://doi.org/10.3386/w34452), Arbeitspapier). Was daraus über Jahre wird, hat noch niemand gemessen.
+
 Die Familientrennungen von 2018 sind der Vorläufer dessen, was heute geschieht: 5.512 getrennte Kinder. Forensische
 Gutachter fanden bei fast allen Untersuchten PTBS, Depression oder Angststörung, auch nach der Wiedervereinigung, und
 werteten die Trennung als Folter ([Physicians for Human Rights 2020](https://phr.org/our-work/resources/you-will-never-see-your-child-again-the-persistent-psychological-effects-of-family-separation/);
@@ -493,8 +855,7 @@ Heute haben schätzungsweise **145.000 Kinder mit US-Pass** einen Elternteil in 
 
 > [!warning] Was das schwächt
 > Die Trauma-Forschung sagt Gruppen voraus, nicht Menschen. Zwei große Langzeitkohorten zeigen: ACE-Werte erklären
-> Unterschiede zwischen Gruppen, aber kaum, was aus dem einzelnen Kind wird ([Baldwin et al., JAMA Pediatrics 2021,
->](https://doi.org/10.1001/jamapediatrics.2020.5602)). Schon die Pionierin der
+> Unterschiede zwischen Gruppen, aber kaum, was aus dem einzelnen Kind wird ([Baldwin et al., JAMA Pediatrics 2021](https://doi.org/10.1001/jamapediatrics.2020.5602)). Schon die Pionierin der
 > Forschung zum „Kreislauf der Gewalt“ schrieb 1989: *„the majority of abused and neglected children do not become
 > delinquent, criminal, or violent“* ([Widom, Science 1989](https://doi.org/10.1126/science.2704995)).
 > Bei Jugendlichen, die durch Migration von ihren Eltern getrennt waren, klangen die Symptome nach fünf Jahren ab
@@ -526,7 +887,10 @@ Ab 1996 schoben die USA Gangmitglieder aus Los Angeles nach El Salvador ab. Dort
 die Mordraten stiegen, und Kinder flohen vor genau dieser Gewalt zurück in die USA ([Sviatschi, American Economic
 Review 2022](https://doi.org/10.1257/aer.20201540)). Heute werden Menschen wieder in Länder
 geflogen, in denen ihnen Haft und Gewalt drohen; viele davon hatte ein US-Richter genau davor geschützt. Was mit
-ihnen geschieht, zählt niemand.
+ihnen geschieht, war lange nur aus einzelnen Berichten bekannt. Im Dezember 2026 veröffentlichten Ärzte die Untersuchung von 66 Abgeschobenen: 44 hatten danach
+eine posttraumatische Belastungsstörung, 63 berichteten von schlechter Behandlung im Zielland, 62 schon in der US-Haft
+([Physicians for Human Rights 2026](https://phr.org/our-work/resources/we-will-take-you-wherever-we-want-health-harms-from-u-s-third-country-removals/); meist von Anwälten vermittelt, darum nicht auf alle
+übertragbar).
 
 ### Gewalt, die antwortet
 
@@ -678,6 +1042,8 @@ ihn an Amerika anlegt, muss ihn auch zu Hause anlegen.
 
 ## Die höchste Probe: Art. 7
 
+<details><summary>Warum wir nicht am Völkerrecht messen, und was dabei herauskam</summary>
+
 *Was wäre, wenn man den Vollzug am schärfsten Begriff misst, den das Völkerrecht kennt, dem Verbrechen gegen die
 Menschlichkeit?* Die Spur trug bei ihrer Eröffnung diesen Titel. Er wurde am selben Tag zugunsten der Würde
 umgestellt, weil Art. 7 eine juristische Schwelle prüft, nicht das, was Menschen widerfährt. Der Befund bleibt
@@ -702,231 +1068,9 @@ festgehalten:
 
 Das vollständige Dossier mit Wortlaut, Rechtsprechung und Stimmen liegt bei den Recherche-Unterlagen dieser Spur.
 
----
-
-## Verlauf
-
-### 2026-12-03 — ICEs eigene Prüfer: 23 von 29, und eine Deutung, die wir zurücknehmen (Konfidenz 70 % → 70 %)
-
-**Befund:** *(1) Die eigenen Prüfberichte* (erschienen am 06.11., im letzten Sweep übersehen). Der San Francisco
-Chronicle erhielt über das Auskunftsrecht 29 interne Prüfberichte von ICE zu Todesfällen in Haft zwischen Januar 2025
-und Januar 2026. In **23** Fällen stellten ICEs eigene Prüfer fest, dass die medizinische Versorgung *„deviated from
-safe limits of practice“*. Mindestens achtmal wurde die Wiederbelebung falsch oder gar nicht ausgeführt. Nur in drei der
-23 Fälle trug die Abweichung nach dem Urteil der Prüfer nicht direkt zum Tod bei. Das Ministerium antwortete, es gebe
-*„NO spike in deaths“* ([SF Chronicle, 06.11.](https://www.sfchronicle.com/us-world/article/ice-detainee-medical-care-investigations-22495407.php)).
-
-*(2) Die Tabelle ist berichtigt.* Die Todesliste von ICE (Stand 02.12.) führt Fran Portillo Zapata jetzt unter dem
-**29.10.2026**, im Haushaltsjahr 2027 ([ICE](https://www.ice.gov/detain/detainee-death-reporting)). Dort stehen für
-dieses Haushaltsjahr drei Namen: Zapata, Sandoval und „Jimenez-Gutierrez, Pasqual“, den die Rechtsmedizin als Guillermo
-Pascual Verganza richtiggestellt hatte. Emiliano Andrade-Covarrubias (gestorben am 17.10.) fehlt noch; die gesetzliche
-Frist für den Bericht beträgt 90 Tage.
-
-*(3) Luis Sandoval.* Nach dem Todesbericht von ICE hatte er eine Woche vor seinem Tod Suizidabsichten geäußert; eine
-Prüfung ergab „stable mood“, er kam nicht unter Suizidbeobachtung. Am Tag vor seinem Tod bekam er gegen Bauchschmerzen ein
-Antazidum ([The Current GA, 30.11.](https://thecurrentga.org/2026/11/30/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/),
-mit Verweis auf den [ICE-Bericht](https://www.ice.gov/doclib/foia/reports/ddrLuisSandoval.pdf)).
-
-*(4) Die Ausbildung.* Nach einem Bericht des Generalinspekteurs vom 02.12. erhielten 23 % der Abschiebebeamten im Dienst
-eine um bis zu 45 % gekürzte Präsenzausbildung, auch bei Festnahmetechniken, Schusswaffen und rechtlichen Befugnissen
-(Einzelheiten in der [[Spuren/USA-ICE-Einwanderungsvollzug-im-Schatten-der-Aufmerksamkeit|ICE-Spur]]).
-
-**Deutung:** Mit den Prüfberichten liegt zum ersten Mal ICEs eigene Bewertung vor, und sie trägt die Bedingung
-„Sterberate hoch“ von innen. **Zurückgenommen:** Am 28.11. stand hier, die falsch datierte Zeile habe „eine Richtung“,
-sie schiebe einen Toten in ein abgeschlossenes Jahr und halte das neue leer. ICE hat die Liste berichtigt; für eine
-Absicht gibt es keinen Beleg, und der Satz gilt nicht mehr. Die Konfidenz bleibt: Die Spur prüft die Folgen über die
-Zeit, und dazu kommt in diesem Fenster nichts Neues.
-
-**Gegenbeobachtung (Pflicht):** ICE hat seine Tabelle selbst berichtigt; der Fehler war offenbar ein Versehen. In 6 der
-29 Fälle fanden die Prüfer die Versorgung im sicheren Rahmen, in 3 weiteren keinen direkten Zusammenhang mit dem Tod.
-Dass ICE solche Berichte schreibt und über das Auskunftsrecht herausgibt, ist Aufsicht, die funktioniert. Neue Todesfälle
-im November haben wir in keiner lesbaren Quelle gefunden; das heißt nicht, dass es keine gab.
-
-### 2026-11-28 — Sweep: vier Tote im Oktober, die erste Forschung zur Sicherheit (Konfidenz 70 % → 70 %)
-
-**Befund:** *(1) Sterben in Haft.* Im Oktober starben vier Menschen in ICE-Haft, die Namen stehen im Register. Einer
-wurde mit einer Schlinge um den Hals gefunden, einer unter falschem Namen gemeldet, bis die Rechtsmedizin ihn
-richtigstellte. Den vierten, Fran Gregory Portillo Zapata, führt die Tabelle von ICE unter dem 30.08.; nach dem eigenen
-Bericht der Behörde war das der Tag seiner Festnahme, gestorben ist er am 29.10. Die Nachrichtenagentur EFE zählt ihn als
-30. Toten in ICE-Haft im Jahr 2026 ([El Nacional](https://www.elnacional.com/2026/11/ice-confirma-muerte-de-venezolano-bajo-su-custodia-en-un-hospital-de-texas/)).
-Senator Andy Kim (Demokrat, New Jersey) will die Frist für die öffentlichen Todesberichte von 90 auf 30 Tage senken.
-Er will auch Tote bei Festnahmen erfassen; seit Juni meldet ICE nicht mehr, wer nach der Entlassung aus der Haft stirbt
-([TIME, 19.11.](https://time.com/article/2026/11/19/democratic-senator-ICE-deaths-bill/)). Zu Chaofeng Ge, gestorben im
-August 2025 in Moshannon, zeigen Akten, dass er zweimal um chinesischsprachige Zellennachbarn gebeten hatte
-([Documented NY, 06.11.](https://documentedny.com/2026/11/06/chinese-detainee-chaofeng-ge-ice-neglect-death/)). In
-Port Isabel, Texas, ließ ICE sich von einem Bundesrichter erlauben, zwei Hungerstreikende zwangsernähren zu lassen
-([Guardian, 20.11.](https://www.theguardian.com/us-news/2026/nov/20/ice-cuba-hunger-strike-force-feeding)).
-
-*(2) Schüsse.* Für Oscar Belgal, den Mann aus Marble Hill, lehnte ein Bundesrichter in New York die Freilassung ab. Dass
-ihm vor der Festnahme keine Ladung zugestellt worden war, sei *„merely a technical error“*, und ob die Beamten
-übermäßige Gewalt anwandten, gehöre nicht in dieses Verfahren
-([Guardian, 21.11.](https://www.theguardian.com/us-news/2026/nov/21/new-york-judge-ice-shooting-immigration)). Am 02.11.
-erschoss ein Beamter des Grenzschutzes bei Laredo den 44-jährigen Ernesto Quintana. Laut texanischer Polizei hatte
-Quintana beschleunigt und einen Beamten verletzt, der zweite schoss
-([TPR, 18.11.](https://www.tpr.org/border-immigration/2026-11-18/texas-department-of-public-safety-identifies-laredo-man-fatally-shot-by-border-patrol-agent)).
-
-*(3) Was der Vollzug bringt.* Zum ersten Mal gibt es Forschung zu der Bedingung, an der die Spur am meisten hängt. Forscher
-um John Donohue von der Stanford Law School haben untersucht, was die Abkommen bewirken, mit denen
-lokale Polizei für ICE arbeitet (287(g)), mit FBI-Daten von 2000 bis 2024. Festnahmen wegen kleiner Delikte steigen um
-etwa 7 %, *„with no corresponding decreases in offense rates or serious crime“*
-([Donohue u. a. 2026](https://doi.org/10.3386/w36026), Arbeitspapier, nicht begutachtet). Die Ausweitung seit 2025
-erfassen die Daten nicht. 48 Fachleute, die der Council on Criminal Justice im September versammelte, suchten nach
-den Gründen, warum die Morde seit 2022 zurückgehen. Den verstärkten Einwanderungsvollzug hielten weniger als ein Viertel
-für einen Faktor ([CCJ, 07.10.](https://counciloncj.org/whats-driving-the-homicide-decline/)).
-
-*(4) Was er anrichtet.* In Florida senkte der Vollzug 2025 die Testergebnisse spanischsprachiger Schüler, im Land
-geborener wie zugewanderter ([Figlio & Özek 2025](https://doi.org/10.3386/w34452), Arbeitspapier). Bei hispanischen
-Erwachsenen ging 2023/24 jede zusätzliche Festnahme je 10.000 Nicht-Staatsbürger mit 0,15 schlechten psychischen Tagen
-im Monat einher. Für 2025 finden die Autoren innerhalb der Bundesstaaten keinen solchen Zusammenhang mehr und vermuten,
-dass der Vollzug überall gleichzeitig zugenommen hat
-([Aslım u. a. 2026](https://doi.org/10.64898/2026.07.02.26357125), Preprint).
-
-*(5) Drittstaaten.* Der Supreme Court verhandelt am 09.12. über die Abschiebungen in Drittstaaten
-([DHS v. D.V.D.](https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html)).
-
-**Deutung:** Die Arbeit von Donohue trifft eine vorregistrierte Bedingung fast wörtlich: Die Kriminalität sinkt dort, wo
-der Vollzug mitarbeitet, nicht stärker als anderswo. Sie stützt die These, kann sie aber nicht tragen. Sie ist nicht
-begutachtet und misst das Programm vor 2025, nicht die Welle danach. Darum bleibt die Konfidenz bei 70 %. Die Toten im
-Oktober setzen die Kurve fort, die das Register zeigt. Die falsch datierte Zeile in der Tabelle von ICE ist ein
-kleiner Fehler, aber er hat eine Richtung: Er schiebt einen Toten in ein abgeschlossenes Jahr und hält das neue Jahr
-leer.
-
-**Gegenbeobachtung (Pflicht):** Die Morde gehen seit 2022 tatsächlich zurück, und das ist ein Gewinn an Sicherheit, den
-Anhänger des Vollzugs für sich verbuchen. Die Fachleute schreiben ihn kaum dem Vollzug zu, widerlegt ist ein Beitrag
-damit aber nicht. Tom Homan, der Grenzbeauftragte des Weißen Hauses, sagte im Mai, die Sterberate in ICE-Haft liege *„far
-below“* der in den Gefängnissen der Staaten und des Bundes (TIME). Bei Laredo wurde ein Beamter verletzt, bevor
-geschossen wurde, und das Ministerium berichtet aus Long Beach von Beamten, die eine wütende Menge umringte, während die
-örtliche Polizei abzog ([DHS, 25.11.](https://www.dhs.gov/news/2026/11/25/dhs-blasts-sanctuary-politicians-california-abandoning-ice-officers-surrounded)).
-Und der Preprint zur psychischen Gesundheit findet für 2025 gerade keinen messbaren Zusammenhang mehr; dass er das mit
-der Allgegenwart des Vollzugs erklärt, ist eine Vermutung der Autoren.
-
-### 2026-11-28 — Dilley: Weihnachten unter Eid, Thanksgiving offen (Konfidenz 70 % → 70 %)
-
-**Befund:** Zu Thanksgiving ging eine Geschichte um die Welt. Ein Jahr zuvor seien Kinder im Familienlager Dilley vor
-ein gedecktes Buffet geführt worden, dann habe es geheißen, das Essen sei nur fürs Personal
-([The Bulwark, 25.11.2026](https://www.thebulwark.com/p/a-cruel-thanksgiving-for-the-kids-in-dilley-texas-ice-dhs-detention)).
-Die Geschichte hat zwei Hälften, und die Akten tragen sie verschieden weit.
-
-*Thanksgiving 2025* geht auf eine einzige Familie zurück. Ein russisches Paar mit drei Kindern, damals über 120 Tage in
-Haft, erzählte es im Februar NBC News; das Ministerium äußerte sich dazu nicht
-([NBC, 13.02.2026](https://www.nbcnews.com/news/us-news/russian-family-ice-detention-dilley-texas-nightmare-immigration-rcna258377)).
-Im März wiederholte es die Juristin Elora Mukherjee, Leiterin der Immigrants' Rights Clinic der Columbia Law School, bei
-einem Forum der Senatsdemokraten ([Aufnahme, ab 48:14](https://www.youtube.com/watch?v=2Zp4pVeF-ww&t=2894)). Mukherjee
-ist die Anwältin dieser Familie, also keine zweite Quelle. Snopes hat 54 eidesstattliche Erklärungen aus dem
-Flores-Verfahren durchgesehen, Thanksgiving kommt in keiner vor; die Geschichte bleibt dort unbewertet
-([Snopes, 27.11.2026](https://www.snopes.com/news/2026/11/27/thanksgiving-texas-ice-dinner/)). In der Einreichung vom März
-haben wir sie ebenfalls nicht gefunden.
-
-*Weihnachten 2025* steht dagegen in fünf Erklärungen verschiedener Familien, eingereicht am 20.03.2026 beim
-Bundesgericht in Los Angeles ([Flores, Dok. 1748](https://www.courtlistener.com/docket/4145012/jenny-l-flores-v-edwin-meese/?page=19#entry-1748)).
-Die Einzelheiten gehen auseinander, das Muster nicht: ein Mann im Santa-Kostüm, Fotos, und für die Kinder wenig oder
-nichts. In einer Erklärung bekommen nur die sitzenden Kinder eine Tüte Chips, nachdem das Personal die anderen
-angeschrien hat. In einer anderen stößt der Santa Kinder weg, die ihn umarmen wollen, *„a photo opportunity“*. In einer
-dritten fotografiert der Leiter die Kinder neben einem Wagen voller Süßigkeiten, dann heißt es *„These chips aren't for
-you“*, und der Wagen wird hinausgeschoben: *„They were simply used as decorations for pretty photos.“* Dieselbe
-Einreichung belegt mit mehreren Erklärungen Würmer und Schimmel im Essen. Der eigene Bericht der Regierung räumt einen
-Vorfall mit verfärbtem Gemüse und *„bugs in the food“* ein (Dok. 1749-1, S. 17).
-
-*Seit November:* Familien, die nicht in Haft sind, werden zu ihren Anhörungen nach Dilley geladen, nach den Gesprächen
-von El País rund 20 Menschen. Wer nicht erscheint, riskiert eine Abschiebungsanordnung in Abwesenheit. ICE bestätigt die
-Anhörungen im Lager ([El País, 19.11.2026](https://english.elpais.com/usa/2026-11-19/show-up-or-risk-deportation-the-dilemma-facing-dozens-of-migrant-families-summoned-to-a-texas-detention-center.html);
-[TPR, 23.11.2026](https://www.tpr.org/border-immigration/2026-11-23/immigration-court-hearings-move-to-dilley-detention-center-raising-concerns-for-san-antonio-families)).
-Die gewählte Gouverneurin Gina Hinojosa (Demokratin) will privaten Betreibern mit der Lizenzhoheit des Staates verbieten,
-Kinder festzuhalten (*„that's child abuse“*, [The Hill, 20.11.2026](https://thehill.com/homenews/6234489-hinojosa-plans-end-family-detention/)).
-Die Kläger im Flores-Verfahren haben am 20.11. einen neuen Antrag gestellt: Kinder würden nicht über ihre Rechte
-belehrt. Die Anhörung ist am 08.01.2027 ([Dok. 1848](https://youthlaw.org/wp-content/uploads/family-declarations-from-dilley_nov-20-2026-combined.pdf)).
-
-**Deutung:** Die belegte Hälfte trifft den Kern dieser Spur genauer als die virale. Eltern beschreiben unter Eid Kinder,
-die für ein Foto gebraucht und danach weggeschickt werden. Das ist, wörtlich genommen, ein Mensch als bloßes Mittel. Die
-Konfidenz bewegt sich trotzdem nicht. Gemessen wird hier die Folge, und Erklärungen unter Eid beschreiben einen Tag, nicht
-die Jahre danach. Neu ist die Richtung des Lagers: Dilley wird vom Haftort zum Gerichtsort für Familien, die bisher frei
-waren. Und erstmals kündigt ein Staat an, das Lager mit eigenem Recht zu schließen. Gelingt das, gehört es unter die
-Schwächungs-Bedingung „Kurs korrigiert“, mit dem Vorbehalt, dass es ein Staat wäre und nicht die Regierung.
-
-**Gegenbeobachtung (Pflicht):** Die Szene, die am weitesten lief, ist die am schlechtesten belegte. DHS nennt sie
-*„absolutely FALSE“*: Feiertagsessen gebe es in den Speisesälen, Feiern des Personals in Räumen ohne Zutritt für
-Inhaftierte, Süßigkeiten blieben bei den Kindern. Den Besuch des Santa samt Fotos bestätigt ICE, *„the sole
-restriction was that children could not sit on his lap“* ([Newsweek, 27.11.2026](https://www.newsweek.com/ice-denies-teasing-children-with-thanksgiving-feast-12772557)).
-CoreCivic, der Betreiber, warnt, Erklärungen aus einem Rechtsstreit seien keine festgestellten Tatsachen
-([Scripps, 25.11.2026](https://www.scrippsnews.com/investigations/ice-inc/detained-families-cast-new-scrutiny-on-ice-lockup-in-sworn-statements)).
-Das stimmt: Gesammelt haben sie die Anwälte der Kläger, geprüft hat sie bisher kein Gericht. Belege legen DHS und
-CoreCivic für ihr Dementi allerdings ebenso wenig vor (Snopes).
-
-### 2026-11-07 — Der Architekt wird Stabschef (Konfidenz 70 % → 70 %)
-
-**Befund:** Am 6. November 2026, drei Tage nach Midterms, bei denen laut AP-Befragung rund sechs von zehn Wählern den
-Vollzug für zu weit gegangen hielten, macht Trump Stephen Miller zum Stabschef
-([AP](https://apnews.com/article/susie-wiles-trump-miller-midterms-95690fe076f6bb8cfe2bf77435a1910d)). Miller
-setzte 2025 das Ziel von 3.000 Festnahmen am Tag, sagte Beamten „You have federal immunity“ und nannte den in
-Minneapolis erschossenen Intensivpfleger Alex Pretti binnen Stunden einen „domestic terrorist“; später räumte er
-ein, die Beamten hätten das Protokoll womöglich nicht befolgt ([Reuters](https://www.usnews.com/news/world/articles/2026-11-06/factbox-before-his-promotion-stephen-miller-designed-trumps-immigration-crackdown)).
-Nach den Schüssen von Minneapolis gingen Ministerin Noem, Grenzschutz-Kommandeur Bovino und ICE-Chef Lyons; Miller
-blieb und steigt nun auf. Hennepin County hat im April und Mai 2026 zwei ICE-Beamte angeklagt. → [[Zeitgeist/Al Jazeera — Stephen Millers Krieg]]
-
-**Deutung:** Die Spur hat als Schwächungs-Bedingung registriert, dass die Regierung den Kurs korrigiert. Diese
-Ernennung ist das Gegenteil einer Korrektur, und das hält die These, ohne sie zu stärken: Gemessen wird hier die
-Folge der Härte für Kinder, Familien und Sicherheit, und dazu bringt eine Personalie keinen neuen Befund. Was sie
-zeigt, passt zum letzten Satz der These: Wer so handelt, liest die Niederlage nicht als Einwand.
-
-**Gegenbeobachtung (Pflicht):** Die Anklagen in Hennepin County sind ein Zeichen, dass der Rechtsstaat greift, und
-die neue Mehrheit im Kongress kann ab Januar Geld und Aufsicht nutzen. Der 76-tägige Stillstand des Ministeriums
-traf ICE kaum, aber er zeigt, dass der Kongress bereit war, Druck zu machen. Und die Zahl der illegalen
-Grenzübertritte liegt so niedrig wie seit 1970 nicht; für Millers Anhänger ist das der Beleg, dass seine Politik
-wirkt, und der Grund für die Beförderung.
-
-### 2026-10-11 — Anlage: der Maßstab, die Namen, die Folgen (Konfidenz — → 70 %)
-
-**Befund:** Anlass war die Schwester-Spur. Ihr Abschnitt „Muster“ hatte seit Juli angekündigt, ausgegründet zu werden,
-sobald er eine eigene These trägt; mit dem achten Fall ihrer Reihe, in Marble Hill, war es so weit. Luc wollte
-dokumentieren, was der Vollzug den Menschen antut. Die Spur wurde zuerst als *„ICE — legalisiertes Verbrechen gegen die
-Menschlichkeit?“* eröffnet, gemessen an Art. 7 des Römischen Statuts, mit 40 %. Noch am selben Tag stellte Luc sie
-um: weniger der juristische Teil des Völkerrechts, mehr ein humanistischer Blick auf das, was hier geschieht, und auf
-das, was daraus folgt. Sechs Rechercheure haben das Material zusammengetragen: Maßstab und Präzedenzfälle, die Zahlen
-der Maschine, die Gewalt beim Zugriff, Haft und Abschiebung, die Forschung zu den Folgen, die Kreisläufe der Gewalt
-und die deutsche Lage. Die tragenden Belege wurden vor dem Einpflegen im Original gelesen: der Bericht des
-Generalinspekteurs zu den Käfigen, der Amnesty-Bericht im Volltext, das Australien-Schreiben, Noems Satz in CECOT, die
-wichtigsten Studien über Crossref. Die Randnummern der Verfassungsgerichtsurteile sind am Original abgezählt.
-
-**Deutung:** Der Wechsel des Maßstabs ist selbst ein Befund. Art. 7 hätte die Spur an einer Schwelle gemessen, die für
-Massengräuel gebaut ist. Sie hätte „widerlegt“ heißen können, während weiter Menschen in Käfigen sitzen. Die Würde
-misst, was einem Menschen geschieht, und das Grundgesetz misst es strenger als das Völkerrecht: Abschreckung
-rechtfertigt keine Absenkung. Die prüfbare These liegt darum nicht mehr beim Etikett, sondern bei den Folgen. Sie ist
-an vielen Stellen gut belegt (Trauma, Bumerang, Backlash) und an einer Stelle offen: Für die Welle seit 2025 selbst
-gibt es noch keine Folgeforschung.
-
-**Gegenbeobachtung (Pflicht):** Die meisten Abschiebungen sind rechtmäßig, auch nach dem Maßstab der Würde: Menschen
-ohne Aufenthaltsrecht, nach einem Verfahren, in ihr Herkunftsland, ohne Gefahr dort. Die Trauma-Forschung sagt
-Gruppen voraus, nicht Menschen. Die meisten Toten in Haft hatten schwere Vorerkrankungen. Es gibt echte, bewaffnete
-Angriffe auf Beamte. Knapp die Hälfte der Amerikaner trägt die Richtung des Vollzugs weiter, ein wachsender Teil der
-Republikaner will mehr (Pew, Mai 2026: 52 % „too much“, 31 % „about right“, 15 % „too little“). Der Vorwurf richtet
-sich an eine Regierung mit Mandat. Und die Achtsamkeit, die diese Spur als höheren Blick anbietet, ist als
-Gewaltunterbrecher wissenschaftlich schwach belegt.
+</details>
 
 ---
-
-## Gleichmut-Spiegel
-
-> [!question] Wo krallt der Beobachter?
-> - **Verlangen:** Diese Spur soll eine Aussage sein, und das ist ihr gutes Recht. Die Gefahr ist, dass jede neue
->   Zeile im Register sich wie ein Beweis für die These anfühlt. Das Register beweist das Leid. Die Folgen beweist
->   erst die Zeit.
-> - **Abneigung:** gegen eine Regierung, die Pokémon-Videos über Festnahmen dreht. Sie darf nicht dazu führen, ihre
->   Argumente zu überspringen. Abschiebung ist ein Hoheitsrecht, Gerichte korrigieren tatsächlich, und der
->   Generalinspekteur, der die Käfige aufdeckte, gehört zur selben Regierung.
-> - **11.10.2026:** Der höhere Blick, den diese Spur anbietet, hat eine Falle: Er kann selbst zur Überheblichkeit
->   werden. Wer die anderen „primitiv“ nennt, reagiert schon wieder. Darum steht im Text, dass auch die Täter es nie
->   gelernt haben, und dass Verantwortung trotzdem Verantwortung bleibt. Und darum steht dort auch, dass die
->   Achtsamkeit als Gewaltunterbrecher kaum belegt ist. Ein Blick, der höher sein will, muss auch die eigene Lieblingsidee
->   prüfen.
-> - **28.11.2026:** Die Thanksgiving-Geschichte passte so gut zur These, dass sie zuerst geprüft werden musste. Sie
->   hielt nicht, die weniger bekannte Weihnachtsszene schon. Snopes war schneller als wir. Wer eine Geschichte
->   erzählt bekommt, die zur eigenen These passt, liest zuerst die Akte.
-> - **03.12.2026:** Am 28.11. stand eine Deutung mit Absicht („hat eine Richtung“) auf einem Fehler in einer Tabelle. ICE
->   hat ihn berichtigt, und das gehört so sichtbar in die Spur wie die Deutung damals; darum ist sie im Verlauf
->   ausdrücklich zurückgenommen. Wer Absicht aus Versehen liest, merkt es nur, wenn er nachsieht. Die zweite Lehre: Die
->   Prüfberichte erschienen am 06.11. und fehlten im Sweep vom 28.11. Gesucht hatten wir nach neuen Toten, nicht nach
->   Akten über die alten.
-> - **Wachpunkt:** Wenn Kriminalität und Gewalt dort, wo der Vollzug am härtesten ist, messbar sinken, gehört das hier
->   hin, so prominent wie die Toten. Wenn sich die Kinder erholen, ebenso.
 
 ## Verbindungen
 
@@ -999,6 +1143,11 @@ Warum der Satz aus Artikel 1 vor Gericht so wenig umfasst und gerade darum so vi
 - [Flores-Verfahren bei CourtListener (Dok. 1748, Erklärungen; Dok. 1749-1, Erwiderung)](https://www.courtlistener.com/docket/4145012/jenny-l-flores-v-edwin-meese/?page=19#entry-1748) · [Antrag vom 20.11.2026 mit Erklärungen (NCYL)](https://youthlaw.org/wp-content/uploads/family-declarations-from-dilley_nov-20-2026-combined.pdf)
 - [NBC, die russische Familie (13.02.2026)](https://www.nbcnews.com/news/us-news/russian-family-ice-detention-dilley-texas-nightmare-immigration-rcna258377) · [Forum der Senatsdemokraten, 17.03.2026](https://www.youtube.com/watch?v=2Zp4pVeF-ww&t=2894) · [The Bulwark (25.11.2026)](https://www.thebulwark.com/p/a-cruel-thanksgiving-for-the-kids-in-dilley-texas-ice-dhs-detention) · [Snopes (27.11.2026)](https://www.snopes.com/news/2026/11/27/thanksgiving-texas-ice-dinner/) · [Newsweek, Dementi von DHS (27.11.2026)](https://www.newsweek.com/ice-denies-teasing-children-with-thanksgiving-feast-12772557) · [Scripps (25.11.2026)](https://www.scrippsnews.com/investigations/ice-inc/detained-families-cast-new-scrutiny-on-ice-lockup-in-sworn-statements)
 - [El País, Anhörungen im Lager (19.11.2026)](https://english.elpais.com/usa/2026-11-19/show-up-or-risk-deportation-the-dilemma-facing-dozens-of-migrant-families-summoned-to-a-texas-detention-center.html) · [TPR (23.11.2026)](https://www.tpr.org/border-immigration/2026-11-23/immigration-court-hearings-move-to-dilley-detention-center-raising-concerns-for-san-antonio-families) · [The Hill, Hinojosas Lizenzplan (20.11.2026)](https://thehill.com/homenews/6234489-hinojosa-plans-end-family-detention/)
+
+**Eintrag vom 02.01.2027**
+- [TPR, Dilley (23.12.2026)](https://www.tpr.org/border-immigration/2026-12-23/fewer-children-detained-at-dilley-but-families-remain-in-limbo) · [Immigration Analytics, Bericht der Aufseher (16.12.2026)](https://immigration-analytics.com/2026/12/16/dilley-detention-center-flores-monitors-report/) · [ProPublica, ein Jahr nach Dilley (29.12.2026)](https://www.propublica.org/article/life-after-dilley-ariana-velasquez)
+- [Physicians for Human Rights, Abgeschobene in Drittstaaten (07.12.2026)](https://phr.org/our-work/resources/we-will-take-you-wherever-we-want-health-harms-from-u-s-third-country-removals/) · [Roll Call, Supreme Court (09.12.2026)](https://rollcall.com/2026/12/09/supreme-court-wrestles-with-trumps-deportations) · [Guardian, drei Tote in vier Tagen (26.12.2026)](https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days)
+- [CCJ, Kriminalität im ersten Halbjahr 2026](https://counciloncj.org/crime-trends-in-u-s-cities-mid-year-2026-update/) · [NPR, Rückblick auf 2026 (25.12.2026)](https://www.npr.org/2026/12/25/nx-s1-6081731/2026-was-a-violent-year-for-immigration-enforcement)
 
 **Deutschland**
 - [BR24, AfD-Fraktion will Abschiebe-Polizei nach Trumps Vorbild](https://www.br.de/nachrichten/bayern/afd-fraktion-will-abschiebe-polizei-nach-trumps-vorbild-ice,V995hdW) · [BR24, Wie Experten die AfD-Pläne sehen](https://www.br.de/nachrichten/bayern/abschiebetrupp-aehnlich-wie-ice-wie-experten-afd-plaene-sehen,V9UPrH3) · [VG Köln, 13 L 1109/25](https://www.vg-koeln.nrw.de/behoerde/presse/Pressemitteilungen/05_26022026/index.php) · [CAIN, Tote im Nordirland-Konflikt](https://cain.ulster.ac.uk/sutton/tables/Year.html)

@@ -137,7 +137,7 @@ Im Jahr 2025 starben nach der Liste von ICE 31 Menschen in Haft, die zwei bei Fe
 
 **Nenko Gantchev**, 56, aus Bulgarien, seit drei Jahrzehnten in Chicago, Geschäftsinhaber, mit einer US-Bürgerin verheiratet. Festgenommen wurde er im September 2025 bei seinem Gespräch für die Green Card; am Tag danach wurde der Familienantrag bewilligt. Nach 83 Tagen in Haft, mit schlecht versorgtem Diabetes und Bluthochdruck, starb er in Michigan. Die eigenen Ärzte von ICE kamen zu dem Schluss, die Versorgung habe nicht innerhalb sicherer Grenzen gelegen und das Personal des privaten Betreibers GEO Group habe lebensrettende Maßnahmen verzögert. Die Rechtsmedizin in Michigan stufte den Tod als natürlich ein, ein Herzinfarkt mit Diabetes als Mitursache ([ABC7 Chicago, 16.12.2026](https://abc7chicago.com/post/us-immigration-news-1-year-chicago-man-nenko-gantchevs-ice-custody-death-report-finds-inappropriate-care-delays/20167062/)).
 
-Alle 64 Namen der Jahre 2025 und 2026 stehen im [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar#Gestorben in Haft|Register der Würde-Spur]].
+Alle 67 Namen der Jahre 2025 und 2026 stehen im [[Spuren/ICE-ist-die-Wuerde-des-Menschen-antastbar#Gestorben in Haft|Register der Würde-Spur]].
 
 > [!question] Weitergedacht
 > Fast alle, die erschossen wurden, stehen in den Meldungen des ersten Tages als Gefahr da: als Fahrer, der rammen wollte, als Bewaffneter, als Terroristin. Wer sie waren, kam später, meist durch die Familien. *Was ändert sich, wenn man zuerst den Menschen kennt und dann den Vorwurf?*
