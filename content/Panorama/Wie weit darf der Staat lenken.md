@@ -229,6 +229,10 @@ Der ARTE-Film über Gefühle am Finanzmarkt stellt dieselbe Frage an die Börse:
 
 Lenkung im Großen: der Staat als Eigentümer von Hütten und Netzen und als Regierung, die bestimmt, wer ein Unternehmen führt.
 
+### → [[Geistesblitz/ARTE — Die Bewegungskrise#Jemand hat gefragt|Die Bewegungskrise]]
+
+Ein dritter Weg zwischen Schubs und Vorschrift: In Erlangen planten Frauen in schwierigen Lebenslagen ihre Bewegungsangebote selbst mit. Wie stark das wirkt, ist nur aus Befragungen bekannt, und es hielt sich nicht überall.
+
 ---
 
 ## Weiterdenken

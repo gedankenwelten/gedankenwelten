@@ -347,6 +347,10 @@ Anderl schreibt selbst, um herauszufinden, was sie denkt. Der Medienwissenschaft
 
 Der Satz vom Schreiben, um herauszufinden, was man denkt, an Sontag selbst: Dreißig Jahre nach ihrer berühmten These über die Bilder fragt sie im nächsten Buch, ob sie überhaupt stimmt.
 
+### → [[Geistesblitz/ARTE — Die Bewegungskrise#Ausruhen ist alt|Die Bewegungskrise]]
+
+Anderl sagt, Energie zu sparen sei einmal ein Vorteil gewesen. Der Evolutionsbiologe David Raichlen hat dazu bei Jägern und Sammlern gemessen: Ausruhen ist alt, der Stuhl ist neu.
+
 ---
 
 ## Weiterdenken

@@ -321,6 +321,10 @@ Die Archäologin Linda Manzanilla nennt es dort einen Mythos, dass Jäger und Sa
 
 Gibt es eine menschliche Natur, auf die man sich berufen kann? 1971 sagt Chomsky ja, und Foucault lacht: Jedes Bild vom wahren Menschen sei der eigenen Gesellschaft entliehen. Die erste Natur hätte Chomsky gefallen, die Warnung vor der „Kulturblindheit“ Foucault. So lesen wir es.
 
+### → [[Geistesblitz/ARTE — Die Bewegungskrise#Ausruhen ist alt|Die Bewegungskrise]]
+
+Ein Stück der ersten Natur, am Muskel gemessen: Die Hadza ruhen etwa so lange wie wir, oft aber in der Hocke. David Raichlen schließt daraus, dass unser Körper auf Pausen eingestellt ist, in denen die Muskeln leise weiterarbeiten.
+
 ---
 
 ## Weiterdenken

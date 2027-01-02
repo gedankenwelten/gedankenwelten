@@ -293,6 +293,10 @@ Zieglers Grenzfälle der Freiheit, Tempolimit und Impfpflicht, stellen dieselbe 
 
 Böhme erklärt, warum Willensstärke kein fester Charakterzug ist: Der Präfrontalkortex braucht Zeit, um gegen die schnelle Reaktion anzukommen, und eine Umgebung voller Reize nimmt ihm genau diese Zeit. Das ist die neuronale Seite von Roosens Satz, Aufklärung setze Ressourcen voraus, die mit jeder Verlockung knapper werden.
 
+### → [[Geistesblitz/ARTE — Die Bewegungskrise|Die Bewegungskrise]]
+
+Roosens Satz, dass die Umwelt mehr entscheidet als der Vorsatz, gilt auch für die Bewegung: Von denen, die sich vornehmen, aktiv zu sein, schafft es nur gut die Hälfte.
+
 ---
 
 ## Weiterdenken

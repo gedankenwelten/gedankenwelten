@@ -117,6 +117,10 @@ Parteipolitisch tritt Scobel in den Notes nicht auf. Er hat aber über Politik g
 - [[DenkerVita/Leo XIV|Leo XIV.]] — der Papst, dessen KI-Enzyklika Scobel solide findet und in fast allem schon bekannt; ihm fehlt darin eine eigene Theologie der KI.
 - [[DenkerVita/Matthieu Ricard|Matthieu Ricard]] — Mitautor der Gamma-Studie von 2004, mit der Scobels zweite Welle der Meditationsforschung beginnt.
 
+### → [[DenkerVita/Alfred Ruetten|Alfred Rütten]]
+
+Scobel fragt, wie aus einem Problem der Strukturen ein Fehler des Einzelnen wird. Rütten hat in Erlangen ausprobiert, wie Einzelne solche Strukturen verändern.
+
 ---
 
 ## Gedankenwelten-Notes

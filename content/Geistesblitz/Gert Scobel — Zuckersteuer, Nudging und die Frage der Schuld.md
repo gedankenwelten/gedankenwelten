@@ -343,6 +343,10 @@ Christoph Möllers sagt in einem Satz, was Scobels dritter Denkfehler ausführt:
 
 Die stärkste Gegenstimme kommt aus Scobels eigener Sendung. Im Gespräch mit der Neurowissenschaftlerin zieht er schon die Parallele zum Fußabdruck, und Böhme hält dagegen: Regulierung ja, aber der Einzelne kann nicht warten, bis die Politik handelt, und wer im Kleinen etwas ändert, gewinnt Selbstachtung zurück. Die Langzeitdaten der Nachbesprechung stützen eher sie als die zugespitzte Fassung des Essays.
 
+### → [[Geistesblitz/ARTE — Die Bewegungskrise#Mit jeder Station ein Jahr|Die Bewegungskrise]]
+
+Dieselbe Frage nach der Schuld, diesmal bei der Bewegung. Ein Hausarzt in Neukölln hält die Arztpraxis für den falschen Ort, um Menschen über ihren Lebenswandel aufzuklären. In Erlangen hat man die Frauen gefragt, was ihnen fehlt, und sie haben die Antwort mitgebaut.
+
 ---
 
 ## Weiterdenken

@@ -48,6 +48,10 @@ Die Gedankenwelten (luc)
 
 ### Geistesblitz
 
+> **02.01.** — [[Geistesblitz/ARTE — Die Bewegungskrise|Die Bewegungskrise]]
+>
+> Dass Bewegung guttut, weiß fast jeder. Warum wir trotzdem sitzen, zeigt ein ARTE-Film an einem Hausarzt in Neukölln und an Frauen in Erlangen, die jemand gefragt hat, was ihnen fehlt.
+
 > **02.01.** — [[Geistesblitz/Brian Little — Gegen die eigene Art|Brian Little — Gegen die eigene Art]]
 >
 > Ein Professor reißt den Saal mit und sitzt danach mit hochgezogenen Füßen in der Toilettenkabine. Brian Little erzählt, was Menschen dazu bringt, gegen ihre eigene Art zu handeln.
@@ -64,11 +68,7 @@ Die Gedankenwelten (luc)
 >
 > Wir wollen, dass man uns vertraut, und bauen doch überall Kontrollen ein. Der Philosoph Martin Hartmann fragt, wohin das Vertrauen wandert, wenn es uns zu verletzlich macht.
 
-> **31.12.2026** — [[Geistesblitz/Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]
->
-> Allmenden tragen sich nicht von selbst: Alle profitieren, wenige tragen die Infrastruktur. Warum das offene Netz keine bessere Technik braucht, sondern zivilgesellschaftliche Power — und Schönheit.
-
-> → *19 weitere in* [[Geistesblitz]]
+> → *20 weitere in* [[Geistesblitz]]
 
 ### Spuren
 

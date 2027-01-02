@@ -191,6 +191,10 @@ ansetzt.
 ### → [[Panorama/Warum waehlen Menschen Autoritaere|Warum wählen Menschen Autoritäre?]]
 Prinz' Befund von den besetzten Gasthöfen und Stammtischen ist eine Antwort auf diese Frage, von unten gesehen.
 
+### → [[Geistesblitz/ARTE — Die Bewegungskrise#Mit jeder Station ein Jahr|Die Bewegungskrise]]
+
+Im Neuköllner Rollbergkiez gibt es einen Bolzplatz, und trotzdem kommt an vier Tagen in der Woche jemand mit einer Tasche voller Sportgeräte und spricht die Kinder an. Der Raum war da. Gefehlt hat einer, der kommt.
+
 ---
 
 ## Weiterdenken

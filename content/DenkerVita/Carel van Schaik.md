@@ -104,6 +104,10 @@ Er ist korrespondierendes Mitglied der Königlich Niederländischen Akademie der
 - **[[DenkerVita/Hartmut Rosa|Hartmut Rosa]]** — Rosa bringen im Gespräch die Moderatorin und Kai Michel ins Spiel: das „aggressive Weltverhältnis“ und die Vereinzelung der Spätmoderne. Michel setzt „neue Lagerfeuer“ dagegen, van Schaik eine Demokratie, die extreme Ungleichheit zurücknimmt. Zwei Wege zur selben Entwurzelung, der eine soziologisch, der andere evolutionär.
 - **[[DenkerVita/Susan Neiman|Susan Neiman]]** — Eine unerwartete Verbündete: Neiman misstraut der Evolutionspsychologie als Rechtfertigung des Eigennutzes, doch van Schaiks aus Ethnografie und Archäologie gelesenes kooperatives Menschenbild teilt ihren Verdacht gegen das Bild vom Menschen als Raubtier eher, als dass es ihn bestreitet. Gestritten wird über die Methode, kaum über das Ergebnis.
 
+### → [[DenkerVita/David Raichlen|David Raichlen]]
+
+Beide schauen auf Jäger und Sammler, um uns zu verstehen. Van Schaik sucht das Ethos, Raichlen misst Muskeln und Wege, und er warnt davor, daraus ein Rezept zu machen.
+
 ---
 
 ## Gedankenwelten-Notes

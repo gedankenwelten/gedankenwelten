@@ -94,6 +94,10 @@ Er führt Roosens Befunde von 2021 in die deutsche Softdrink-Abgabe von 2026 wei
 ### → [[DenkerVita/Achim Truger|Achim Truger]]
 Seine Lenkungssteuer, die bei Erfolg ihre Einnahmen verliert und nach sozialer Kompensation verlangt, ist Roosens Zuckersteuer im größeren fiskalischen Rahmen.
 
+### → [[DenkerVita/Alfred Ruetten|Alfred Rütten]]
+
+Beide halten wenig von Aufklärung allein. Roosen setzt bei Preisen und Rezepten an, Rütten bei den Menschen vor Ort, die ihre Angebote selbst mitplanen.
+
 ## Gedankenwelten-Notes
 
 - [[Jutta Roosen — Wie wirksam sind Zuckersteuer und Co]]

@@ -107,6 +107,10 @@ Enders hat den Darm und sein Mikrobiom als mitdenkendes Organ ins Gespräch gebr
 ### → [[DenkerVita/Jutta Roosen|Jutta Roosen]]
 Dieselben Forderungen — Kennzeichnung, Werbegrenzen, echtes Essen in Schulen — aus der Konsumökonomie geprüft: klein, aber gerichtet.
 
+### → [[DenkerVita/David Raichlen|David Raichlen]]
+
+Raichlen hat die Energiemessungen bei den Hadza mitgeschrieben, auf die van Tulleken sich beruft. Er selbst fragt weiter, wie Menschen ruhen und was das Sitzen mit ihnen macht.
+
 ## Gedankenwelten-Notes
 
 - [[Chris van Tulleken — Ultra-verarbeitete Lebensmittel]]

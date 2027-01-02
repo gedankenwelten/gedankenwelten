@@ -6,6 +6,16 @@ tags:
   - links
 ---
 
+## ARTE — Die Bewegungskrise
+
+| | |
+|---|---|
+| **Film** | [Die Bewegungskrise – Wie wir vom Sofa runterkommen](https://www.youtube.com/watch?v=j7f1gnWYr2o) (Kirsten Esch, ZDF/ARTE, D 2022, 92 Min., online bis 30.03.2027) |
+| **Forschung** | [Feil u. a. 2023](https://doi.org/10.1136/bjsports-2022-106640) · [Raichlen u. a. 2020](https://doi.org/10.1073/pnas.1911868117) · [Beenackers u. a. 2012](https://doi.org/10.1186/1479-5868-9-116) · [Coenen u. a. 2018](https://doi.org/10.1136/bjsports-2017-098540) · [Strain u. a. 2024](https://doi.org/10.1016/s2214-109x%2824%2900150-5) · [Courneya u. a. 2025](https://doi.org/10.1056/NEJMoa2502760) · [Abu-Omar u. a. 2026](https://doi.org/10.1007/s00103-026-04318-3) |
+| **Notiz** | [[Geistesblitz/ARTE — Die Bewegungskrise]] |
+| **Viten** | [[DenkerVita/David Raichlen]] · [[DenkerVita/Bente Klarlund Pedersen]] · [[DenkerVita/Alfred Ruetten]] |
+| **Transkript** | `Gedankenwelten/Transkripte/ARTE_Bewegungskrise_j7f1gnWYr2o_Transkript.txt` |
+
 ## Tobias Litterst — Blind sein (Welttag der Brailleschrift)
 
 | | |

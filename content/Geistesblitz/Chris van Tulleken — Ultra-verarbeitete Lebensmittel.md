@@ -308,6 +308,10 @@ Das Coca-Cola-Netzwerk steht nicht allein: Scobel stellt es in eine Reihe mit Ke
 
 Wem der BlackRock-Analyst angehört, der van Tulleken sagte, Firmen kontrollierten ihr Geschäftsmodell nicht, beleuchtet ein Film von 2019: Fink schreibt Briefe für eine Wirtschaft, die der Gesellschaft dient, und stimmt zugleich auf rund 17.000 Hauptversammlungen im Jahr ab.
 
+### → [[Geistesblitz/ARTE — Die Bewegungskrise#Ausruhen ist alt|Die Bewegungskrise]]
+
+Auch dort kommen die Hadza vor. David Raichlen, Mitautor der Energiemessungen, hat untersucht, wie sie ruhen: fast zehn Stunden am Tag, oft in der Hocke. Van Tulleken zeigt, warum Bewegung beim Abnehmen wenig hilft; die Note fragt, warum wir uns trotzdem zu wenig bewegen und wer überhaupt die Wahl hat.
+
 ---
 
 ## Weiterdenken

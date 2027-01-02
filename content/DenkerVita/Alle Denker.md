@@ -726,6 +726,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 
 ## K
 
+**[[DenkerVita/Bente Klarlund Pedersen|Bente Klarlund Pedersen]]** — Ärztin (*1956, Rigshospitalet und Universität Kopenhagen), zeigte mit ihrer Gruppe, dass arbeitende Muskeln Botenstoffe abgeben (Myokine), und erprobt Training als Behandlung chronischer Krankheiten
+
 **[[DenkerVita/Daniel Kahneman|Daniel Kahneman]]** — Psychologe (1934–2024), Wirtschaftsnobelpreis 2002; zeigte mit Amos Tversky, wie wir uns beim Urteilen vorhersagbar irren, und nahm ein Kapitel seines Bestsellers selbst zurück
 
 **[[DenkerVita/John Maynard Keynes|John Maynard Keynes]]** — Ökonom (1883–1946, King's College, Cambridge); erklärte, warum eine Wirtschaft in Arbeitslosigkeit stecken bleibt, und wollte den Kapitalismus durch Steuerung retten; Liberaler, Versailles-Kritiker, Unterhändler in Bretton Woods; mit den Schatten Eugenik und antisemitische Sätze
@@ -1198,6 +1200,10 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 **[[DenkerVita/Volker Quaschning|Volker Quaschning]]** — Ingenieur und Professor für Regenerative Energiesysteme (HTW Berlin, seit 2004); Autor des Standardwerks *Regenerative Energiesysteme*, Mitinitiator von Scientists for Future, Podcast *Das ist eine gute Frage* — bewusst aktivistischer Wissenschaftskommunikator der Energiewende
 
 ## R
+
+**[[DenkerVita/Alfred Ruetten|Alfred Rütten]]** — Sportwissenschaftler (*1954, Universität Erlangen-Nürnberg), stieß das Projekt BIG an; lässt Frauen in schwierigen Lebenslagen ihre Bewegungsangebote selbst mitplanen
+
+**[[DenkerVita/David Raichlen|David Raichlen]]** — Biologischer Anthropologe (University of Southern California), erforscht bei den Hadza in Tansania, wie Menschen sich bewegen und ausruhen, und was langes Sitzen mit dem Gehirn zu tun hat
 
 **[[DenkerVita/Jose Rizal|José Rizal]]** — Schriftsteller und Augenarzt (1861–1896), philippinischer Kolonialismuskritiker, ließ seine Romane in Berlin und Gent drucken und wurde 1896 von der spanischen Kolonialmacht in Manila erschossen
 

@@ -5,8 +5,8 @@
  "pfade": [
   {
    "pfad": "/DenkerVita/Hans-Maggi",
-   "leser": 463,
-   "aufrufe": 522
+   "leser": 464,
+   "aufrufe": 523
   },
   {
    "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -70,8 +70,8 @@
   },
   {
    "pfad": "/DenkerVita/Jan-Keno-Janssen",
-   "leser": 22,
-   "aufrufe": 25
+   "leser": 23,
+   "aufrufe": 26
   },
   {
    "pfad": "/DenkerVita/Hans-Jessen",
@@ -315,8 +315,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 39,
-     "aufrufe": 41
+     "leser": 38,
+     "aufrufe": 40
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -359,17 +359,17 @@
      "aufrufe": 12
     },
     {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 10,
+     "aufrufe": 13
+    },
+    {
      "pfad": "/Denker/Dietrich-Bonhoeffer-Theorie-der-Dummheit",
      "leser": 10,
      "aufrufe": 12
     },
     {
      "pfad": "/DenkerVita/Der-Dara",
-     "leser": 9,
-     "aufrufe": 12
-    },
-    {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
      "leser": 9,
      "aufrufe": 12
     },
@@ -615,8 +615,8 @@
    "pfade": [
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 463,
-     "aufrufe": 522
+     "leser": 464,
+     "aufrufe": 523
     },
     {
      "pfad": "/Geistesblitz/Lucie-Kluge-Goebbels-Telefonistin-erinnert-sich",
@@ -680,8 +680,8 @@
     },
     {
      "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 22,
-     "aufrufe": 25
+     "leser": 23,
+     "aufrufe": 26
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",
@@ -925,8 +925,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 601,
-     "aufrufe": 672
+     "leser": 602,
+     "aufrufe": 673
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1009,14 +1009,14 @@
      "aufrufe": 39
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 33,
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 34,
      "aufrufe": 39
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 33,
-     "aufrufe": 38
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1230,8 +1230,8 @@
     },
     {
      "pfad": "/DenkerVita/Hans-Maggi",
-     "leser": 601,
-     "aufrufe": 672
+     "leser": 602,
+     "aufrufe": 673
     },
     {
      "pfad": "/Zeitgeist/Ruben-Mawick-Als-Sanitaeter-an-der-Ukraine-Front",
@@ -1314,14 +1314,14 @@
      "aufrufe": 39
     },
     {
-     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
-     "leser": 33,
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 34,
      "aufrufe": 39
     },
     {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "pfad": "/GoodNews/Good-News-Gute-Nachrichten-Juni-2026",
      "leser": 33,
-     "aufrufe": 38
+     "aufrufe": 39
     },
     {
      "pfad": "/DenkerVita/Hartmut-Rosa",
@@ -1579,6 +1579,11 @@
      "aufrufe": 21
     },
     {
+     "pfad": "/DenkerVita/Jan-Keno-Janssen",
+     "leser": 20,
+     "aufrufe": 20
+    },
+    {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
      "leser": 20,
      "aufrufe": 20
@@ -1587,11 +1592,6 @@
      "pfad": "/Denker/Hannah-Arendt-Die-Banalität-des-Bösen",
      "leser": 20,
      "aufrufe": 20
-    },
-    {
-     "pfad": "/DenkerVita/Jan-Keno-Janssen",
-     "leser": 19,
-     "aufrufe": 19
     },
     {
      "pfad": "/DenkerVita/Hans-Jessen",

@@ -2651,3 +2651,12 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Tobias Litterst
 **Status:** ✓ Vollanalyse → [[DenkerVita/Tobias Litterst]]
+
+## David Raichlen
+**Status:** ✓ Vollanalyse → [[DenkerVita/David Raichlen]]
+
+## Bente Klarlund Pedersen
+**Status:** ✓ Vollanalyse → [[DenkerVita/Bente Klarlund Pedersen]]
+
+## Alfred Rütten
+**Status:** ✓ Vollanalyse → [[DenkerVita/Alfred Ruetten]]

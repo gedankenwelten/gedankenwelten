@@ -361,3 +361,7 @@ Was private Güte vermag, zeigt Harrys Bude in Stuttgart, an der täglich Hunder
 ### → [[Zeitgeist/ARTE — Die Almosenfalle|ARTE — Die Almosenfalle]]
 
 Die Tafeln in Deutschland wuchsen laut der ARTE-Doku besonders nach den Hartz-Reformen ab 2005, der ersten Weichenstellung, die Butterwegge nennt. Die Doku fragt, ob die Lebensmittelhilfe den Rückzug des Sozialstaats beschleunigt, und lässt die Tafel-Verantwortlichen selbst sagen, dass die Versorgung Sache des Staates ist.
+
+### → [[Geistesblitz/ARTE — Die Bewegungskrise#Mit jeder Station ein Jahr|Die Bewegungskrise]]
+
+Wie Armut in den Körper kommt, am Beispiel der Bewegung: In der Freizeit bewegen sich Ärmere seltener, bei der Arbeit oft mehr, und ausgerechnet das schützt sie nicht.

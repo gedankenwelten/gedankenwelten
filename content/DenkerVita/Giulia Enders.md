@@ -96,6 +96,10 @@ Die Neurowissenschaftlerin Böhme erforscht Berührung und die leibliche Selbstw
 
 Suttorp erforscht, was die Abwehr in der Lunge anrichtet, wenn sie zu heftig antwortet. Enders erzählt vom selben Immunsystem als übervorsichtigem Beschützer. Beide Bilder braucht man, so lesen wir es: das eine auf der Intensivstation, das andere für die Jahre danach.
 
+### → [[DenkerVita/Bente Klarlund Pedersen|Bente Klarlund Pedersen]]
+
+Enders hat den Darm bekannt gemacht, Klarlund Pedersen in Dänemark den Muskel, der Botenstoffe verschickt. Beide wollen, dass man den eigenen Körper versteht.
+
 ---
 
 ## Gedankenwelten-Notes
