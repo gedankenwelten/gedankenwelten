@@ -952,73 +952,120 @@ Subkultur, die sich von klassischem New Age unterscheidet:
 
 Die Genealogie der Ideen reicht von **Robert Monroe** (*Far Journeys*, 1985, Ursprung des Loosh-Begriffs)
 über **David Icke** (Archonten als Energie-Ernter) und die Online-Systematisierer der 2000er — **Wes
-Penre**, **Tom Montalk**, **Lisa Renee** — bis zur Flat-Earth- und Tartaria-Community ab 2015 und von dort
+Penre**, **Tom Montalk**, **Lisa Renee** — bis zur Flat-Earth-Community und, seit etwa 2016, der Tartaria-Community, und von dort
 in die Trainingsdaten der Sprachmodelle. Der Ersteller hat Monroe mit hoher Wahrscheinlichkeit nie im
 Original gelesen; die Quelle ist das mehrfach destillierte Internet-Kondensat.
 
-**Psychologische Funktion:** Das Video schafft ein Exklusiv-Wissen-Gefühl bei einem isolierten
-Individuum, erklärt alle Lebensprobleme durch ein externes, omnipotentes System und bietet
+**Psychologische Funktion** (unsere Lesart, [[#Faktencheck|nicht eindeutig belegt]])**:** Das Video gibt jemandem, der sich allein fühlt, das Gefühl,
+exklusives Wissen zu besitzen, erklärt alle Lebensprobleme durch ein externes, omnipotentes System und bietet
 Handlungsanweisung ohne sozialen Kontakt (Frequenz kalibrieren, Gleichmut üben). Das Datum erzeugt
 dringende Relevanz. Adressiert werden echte Gefühle: Entfremdung, Kontrollverlust, Sinnsuche. Die
 Rhetorik des Einstiegs ist bemerkenswert — *„Du sitzt da mit zitternden Händen… Du bist nicht verrückt.
-Du bist nur endlich wach."* — ein Recruitment-Pattern, das Isolation bestätigt und gleichzeitig
+Du bist nur endlich wach."* — ein Muster, das Isolation bestätigt und gleichzeitig
 Zugehörigkeit anbietet.
 
 ---
 
 ## Faktencheck
 
+*Durchgesehen und mit Quellen versehen am 02.01.2027. Was wir dabei berichtigt haben, steht in der Notiz am Ende des Abschnitts.*
+
 > [!danger] Falsch — Erdscheibe / Firmament
-> Die Erde ist keine Scheibe unter einer kristallinen Kuppel. Sie ist eine oblate Sphäre mit einem Radius
-> von ca. 6.371 km — belegt durch satellitengestützte Geodäsie, GPS, Schiff- und Luftfahrt und direkte
-> Beobachtung. Das „Firmament" existiert nicht als physische Struktur; die Atmosphäre ist ein Gasgemisch
-> mit kontinuierlichem Übergang zum Weltraum.
+> Die Erde ist eine an den Polen leicht abgeplattete Kugel mit einem mittleren Radius von 6.371 km
+> ([NASA, Earth Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html)). Eine feste Kuppel gibt es nicht. Die
+> Atmosphäre ist ein Gasgemisch, und in ihrer äußersten Schicht werden die Gase so dünn, dass zwischen den Teilchen viel leerer Raum liegt
+> ([NASA Space Place](https://spaceplace.nasa.gov/exosphere/en/)).
 
 > [!danger] Falsch — Sonne und Mond als lokale Projektionsknoten
-> Die Sonne ist ca. 150 Millionen km entfernt (Durchmesser ca. 1,4 Millionen km), der Mond ca. 384.000 km.
-> Beide sind durch Parallaxenmessungen, Laser-Ranging (Mondreflektor seit Apollo 11), Radar und
-> Raumsonden vielfach vermessen.
+> Die Sonne ist rund 150 Millionen km entfernt und hat einen Durchmesser von etwa 1,4 Millionen km
+> ([NASA, Sun Facts](https://science.nasa.gov/sun/facts/)). Der Mond ist im Mittel 384.400 km entfernt
+> ([NASA, Moon Facts](https://science.nasa.gov/moon/facts/)). Seit den Apollo-Landungen stehen dort Spiegel. Aus der Laufzeit eines
+> Laserstrahls dorthin und zurück, etwa 2,5 Sekunden, lässt sich der Abstand auf wenige Millimeter genau bestimmen
+> ([NASA 2020](https://www.nasa.gov/missions/laser-beams-reflected-between-earth-and-moon-boost-science/)).
 
-> [!danger] Falsch — Schumann-Resonanz als künstlich manipuliert
-> Die Schumann-Resonanz ist eine elektromagnetische Eigenfrequenz des Hohlraumresonators zwischen
-> Erdoberfläche und Ionosphäre (~7,83 Hz). Sie schwankt natürlich durch weltweite Blitzaktivität. Eine
-> künstliche Manipulation ist nicht belegt.
+> [!danger] Ohne Beleg — Schumann-Resonanz als künstlich manipuliert
+> Blitze auf der ganzen Erde regen den Raum zwischen Erdoberfläche und Ionosphäre zum Schwingen an. Die Grundschwingung liegt bei etwa 7,8 Hertz
+> ([Pizzuti u. a. 2021](https://doi.org/10.3390/atmos13010038), Messreihe). Sie schwankt leicht, je nach Tages- und Jahreszeit, weil die Gewitter
+> wandern ([Sátori u. a. 2024](https://doi.org/10.1029/2024JD041455), Messreihe). Für eine künstliche Steuerung nennt das Video keinen Beleg, und
+> wir haben keinen gefunden.
 
 > [!danger] Falsch — Tartaria / Mudflood als historischer Reset
-> Die „Tartaria"-Theorie entstand ca. 2018 auf YouTube. Versunkene Untergeschosse historischer Gebäude
-> entstanden durch normale historische Schichtung: Straßenniveaus wurden über Jahrhunderte durch
-> Pflasterung, Umbau und Ablagerungen angehoben. Tartaria (Tataria) war eine reale, aber unspektakuläre
-> mittelalterliche Bezeichnung für weite Teile Zentralasiens.
+> Videos über eine „Schlammflut“ gibt es auf YouTube seit August 2016, bekannt wurden sie Ende 2018
+> ([Skeptoid 2021](https://skeptoid.com/episodes/4765)). Die Idee eines unterschlagenen Tartarien ist älter. In einer nationalistischen russischen
+> Pseudogeschichte ist es der „wahre“ Name Russlands, den der Westen vergessen machen wolle; ein Film dazu erschien schon 2011
+> ([Gorshenina 2019, S. 94](https://centralasiaprogram.org/wp-content/uploads/2019/02/svetlana-gorshenina.pdf), russisch).
+>
+> Den Namen gab es wirklich. Er stand bis ins späte 19. Jahrhundert auf europäischen und amerikanischen Karten, als Sammelname für weite Teile
+> Nord- und Zentralasiens und nicht für einen Staat
+> ([Library of Congress 2025](https://blogs.loc.gov/maps/2025/06/tracking-tartary-on-western-maps)). Halb versenkte Stockwerke brauchen keine
+> Flut. Die Berliner Wohnhäuser der Gründerzeit wurden mit Souterrain und Hochparterre gebaut
+> ([Bezirksamt Pankow 2014](https://www.denkmalrechtbayern.de/wp-content/uploads/2018/01/5-1-Berlin-Denkmalschutzbericht-Pankow-2014-30-S.pdf)).
+> Anderswo, etwa in Seattle, hat man Straßen nachträglich angehoben (Skeptoid).
 
-> [!danger] Falsch — Graphenoxid im Blut / Impfungen
-> Unabhängige Laboranalysen mehrerer Länder haben keinen Graphenoxidgehalt in COVID-19-Impfstoffen
-> nachgewiesen. Die Behauptung stammt aus einem zurückgezogenen Preprint von 2021 (Pablo Campra,
-> Universität Almería).
+> [!danger] Ohne Beleg — Graphenoxid in Impfstoffen
+> So ausdrücklich sagt es das Video nicht. Graphenoxid gehört dort zu einer „digitalen Kuppel“ ([▶ 11:32](https://www.youtube.com/watch?v=0skaq7E8jcE&t=692)), und an
+> anderer Stelle sind Körper mit Nanotechnik und Impfungen „gesättigt“ ([▶ 52:57](https://www.youtube.com/watch?v=0skaq7E8jcE&t=3177)). Dahinter steht
+> eine verbreitete Behauptung. Die Europäische Arzneimittel-Agentur hat die Berichte dazu ausgewertet: Die damals vorliegenden Daten zeigten
+> in den betroffenen COVID-19-Impfstoffen kein Graphen (Stand März 2022), und bei der Herstellung wird Graphenoxid nicht verwendet
+> ([EU-Kommission 2022](https://www.europarl.europa.eu/RegData/questions/reponses_qe/2022/000303/P9_RE%282022%29000303_EN.pdf)).
+>
+> Verbreitet wurde die Behauptung 2021 mit einem Bericht des Chemikers Pablo Campra. Er hatte eine einzige Probe unbekannter Herkunft untersucht und
+> sprach von starken Hinweisen auf wahrscheinliche Graphen-Abkömmlinge, räumte aber ein, die Mikroskopie liefere keinen schlüssigen Beweis. Begutachtet war der Text nicht, und seine Universität in Almería
+> distanzierte sich davon ([Maldita 2021](https://maldita.es/malditaciencia/20210702/informe-universidad-almeria-vacuna-covid-19-pfizer-grafeno-oxido/), spanisch).
 
-> [!warning] Vereinfacht — Loosh-Begriff (Robert Monroe)
-> Der Begriff stammt tatsächlich aus Monroes *Far Journeys* (1985). Monroe beschrieb ihn jedoch als
-> **neutralen, symbiotischen Energiekreislauf**, nicht als Ausbeutung. Das Video verdreht das Konzept ins
-> Paranoid-Dualistische.
+> [!warning] Vereinfacht — Loosh bei Robert Monroe
+> Das Bild von der Ernte hat das Video nicht erfunden. In Monroes *Far Journeys* (1985) legt ein „Someone“ einen Garten an, um Loosh zu
+> züchten. „Collectors“ ernten es, und zu ihren Werkzeugen zählen Liebe, Freundschaft und Familie, aber auch Schmerz, Schuld, Kriege und Hunger (S. 162–170).
+> Monroe ist danach wütend und fühlt sich hintergangen (S. 171).
+>
+> Bei Monroe stehen zwei Dinge, die im Video fehlen. Er gibt die Geschichte als Hörensagen wieder, das Kapitel heißt „Hearsay Evidence“. Und im nächsten Kapitel
+> rückt er Loosh in die Nähe der Liebe, das Leben wird zu einer Schule, in der man sie lernt (S. 174–176). Die Deutung als Gefängniswelt mit
+> Archonten, die sich von Angst ernähren, kam im Netz dazu ([Boeche 2026](https://rayboeche.substack.com/p/loosh), Aufsatz aus christlicher Sicht, mit
+> Seitenangaben zu Monroe).
 
-> [!warning] Vereinfacht — Anasazi und Maya
-> Das Verschwinden der Anasazi (ca. 1300 n. Chr.) ist archäologisch gut erforscht: Megadürre,
-> Ressourcenkonkurrenz, Migration. Die Maya sind nicht verschwunden — ca. 7 Millionen leben heute in
-> Mexiko und Guatemala.
+> [!danger] Falsch — das „spurlose Verschwinden“ von Anasazi und Maya
+> Das Video sagt, beide Völker seien nicht fortgezogen, sondern in eine andere Frequenz übergegangen
+> ([▶ 15:20](https://www.youtube.com/watch?v=0skaq7E8jcE&t=920)). Die Menschen von Mesa Verde zogen im späten 13. Jahrhundert nach Süden. Hopi, Zuni, Acoma und
+> weitere Pueblo-Völker sind ihre Nachfahren
+> ([National Park Service](https://www.nps.gov/meve/learn/education/upload/education_packet_v2.pdf)). Die Forschung nennt als Auslöser vor allem eine lange Dürre und
+> die Hungersnot danach ([Ortman 2026](https://doi.org/10.1016/j.isci.2026.118133), Überblick). In der Überlieferung der Nachfahren war es
+> einfach Zeit weiterzuziehen, so der Nationalpark. „Anasazi“ ist ein Navajo-Wort, das auch „feindliche Ahnen“ heißen kann; der Park spricht heute von
+> „Ancestral Pueblo“.
+>
+> Auch die Maya leben. In Guatemala zählten sich bei der Volkszählung 2018 41,7 % der Bevölkerung zu ihnen
+> ([INE Guatemala](https://censo2018.ine.gob.gt/archivos/Infografias.pdf)).
 
-> [!info] Was die „messbaren Beweise" wirklich sind
-> Die *„massiven weißen Ausschläge in der Schumann-Resonanz"*, auf die sich das Tag-danach-Video beruft,
-> sind ein gut dokumentierter Lesefehler. Die Tomsk-Sternwarte, deren Diagramme zirkulieren, erklärt es
-> selbst: Schwarze Balken bedeuten *fehlende Daten*, weiße Flächen sind *Display-Sättigung*, die hellen
-> Streifen sind *lokale Blitze über Tomsk*. Die Grundschwingung liegt stabil bei ~7,83 Hz (im Video „783
-> Hz" — ein Zahlendreher, der die heilige Zahl um zwei Größenordnungen verfehlt). Auch die „Micronova"
-> kann unsere Sonne physikalisch nicht erzeugen: Solche Ausbrüche entstehen auf Weißen Zwergen mit einem
-> Begleitstern.
+> [!info] Was hinter den „messbaren Beweisen“ stecken dürfte
+> Das Tag-danach-Video beruft sich auf *„massivste weiße Ausschläge“* und *„unerklärliche Blackouts“* in den Diagrammen der Schumann-Resonanz
+> ([▶ 3:50](https://www.youtube.com/watch?v=xc1CnMVD5o4&t=230)). Woher sie stammen, sagt es nicht. Solche Diagramme veröffentlicht zum Beispiel eine
+> Messstation in Tomsk, und sie erklärt auch, wie man sie liest: Schwarze senkrechte Streifen bedeuten fehlende Daten, weiße senkrechte Streifen ein Gewitter in der Nähe
+> ([Space Observing System, Tomsk](https://sos70.ru/?page_id=1331), russisch). Die Diagramme vom Juni 2026 haben wir nicht gesehen.
+>
+> Auf TikTok lief der Flash auch unter dem Namen „Micronova“. So heißen in der Astronomie Ausbrüche auf Weißen Zwergen, die einem
+> Begleitstern Material entziehen ([Scaringi u. a. 2022](https://doi.org/10.1038/s41586-022-04495-6), drei beobachtete Systeme). Die Sonne ist kein Weißer Zwerg und
+> hat keinen Begleitstern ([NASA, Sun Facts](https://science.nasa.gov/sun/facts/)). Wir schließen daraus, dass ein solcher Ausbruch bei ihr nicht zu erwarten ist.
 
-> [!success] Bestätigt — psychologische Wirkungsmechanismen
-> Die eingesetzten rhetorischen Strategien — Bestätigung von Isolation, Exklusivwissen, Dringlichkeit
-> durch Datum, Identitätsangebot — entsprechen gut belegten Recruitment-Mustern radikaler Weltbilder und
-> wurden in der Radikalisierungsforschung vielfach beschrieben (vgl. Arie Kruglanski: Significance Quest
-> Theory; Moonshot CVE).
+> [!warning] Nicht eindeutig belegt — wie solche Videos Menschen gewinnen
+> Das Video bestätigt Einsamkeit, verspricht geheimes Wissen, setzt ein Datum und bietet Zugehörigkeit an. Dass das Menschen anzieht, ist unsere Lesart.
+> Eine Untersuchung zu Endzeit-Videos dieser Art haben wir nicht gefunden.
+>
+> Gezeigt ist Verwandtes. Das Streben, jemand zu sein, der zählt, hängt deutlich mit gewalttätigem Extremismus zusammen, wie es die „Significance
+> Quest“-Theorie erwartet ([Da Silva u. a. 2023](https://doi.org/10.1177/15248380231176056), Meta-Analyse). Um Gewalt geht es hier aber nicht. Beim
+> Verschwörungsglauben sind die Zusammenhänge mit seelischen Bedürfnissen im Schnitt klein bis mittel. Beim Wunsch, einzigartig zu sein, könnte der
+> Zusammenhang ganz verschwinden, wenn man einrechnet, dass Studien ohne Ergebnis seltener erscheinen; die Autoren halten das selbst für unwahrscheinlich. Beim
+> Gefühl, ausgeschlossen zu sein, ist das Bild uneinheitlich
+> ([Biddlestone u. a. 2025](https://doi.org/10.1037/bul0000463), Meta-Analyse).
+
+> [!note] Korrekturnotiz, 02.01.2027
+> In diesem Faktencheck stand bis heute kein einziger Link, und beim Nachlesen hielten mehrere Sätze nicht:
+> - **Loosh:** Wir schrieben, Monroe beschreibe einen „neutralen, symbiotischen Energiekreislauf“ und das Video verdrehe das. In seinem Buch wird Loosh angebaut und geerntet.
+> - **7,83 Hertz:** Wir warfen dem Video einen Zahlendreher vor („783 Hz“). Der Sprecher sagt 7,83, der Fehler stand nur in den automatischen Untertiteln.
+> - **Tomsk:** Weiße Flächen nannten wir „Display-Sättigung“. Die Station erklärt weiße senkrechte Streifen mit Gewittern in der Nähe, von einer Sättigung der Anzeige steht dort nichts.
+> - **Graphenoxid:** „Unabhängige Laboranalysen mehrerer Länder“ konnten wir nicht finden, und ein „zurückgezogenes Preprint“ war Campras Text nach allem, was wir gelesen haben, nicht.
+> - **Tartaria:** Die Erzählung entstand nicht erst 2018, und der Name war nicht nur mittelalterlich. Halb versenkte Stockwerke erklärten wir mit langsam gewachsenen Straßen; belegt haben wir jetzt, dass viele so gebaut wurden.
+> - **Anasazi:** Wir schrieben selbst von ihrem „Verschwinden“. Die Zahl von 7 Millionen Maya haben wir durch das Ergebnis der Volkszählung in Guatemala ersetzt.
+> - **Anwerbung:** Die Wirkung solcher Videos nannten wir „gut belegt“. Das ist sie nicht.
+> - **Urteile:** Bei der Schumann-Resonanz und beim Graphenoxid steht statt „Falsch“ nun „Ohne Beleg“, beim Verschwinden der Völker statt „Vereinfacht“ nun „Falsch“.
 
 ---
 
