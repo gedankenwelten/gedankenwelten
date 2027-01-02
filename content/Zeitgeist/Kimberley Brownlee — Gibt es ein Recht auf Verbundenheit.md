@@ -317,6 +317,10 @@ Zum Existenzminimum gehört in Deutschland auch die Pflege zwischenmenschlicher 
 
 Allein und einsam sind zweierlei, auch auf einem Hof in der Sierra Maestra. Vier Schwestern haben dort ohne Männer gelebt. Eine klingt frei dabei, eine andere kennt Momente, in denen man an so vieles denkt.
 
+### → [[Geistesblitz/Brian Little — Gegen die eigene Art|Brian Little — Gegen die eigene Art]]
+
+Der Psychologe Brian Little fragt von der anderen Seite: Wohin geht jemand, der die Menschen mag und danach vor ihnen Ruhe braucht? Bei ihm ist es eine Toilettenkabine. Introvertiert sein und einsam sein sind auch dort zweierlei.
+
 ---
 
 ## Weiterdenken

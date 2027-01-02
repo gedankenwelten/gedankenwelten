@@ -837,6 +837,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## L
 
 
+**[[DenkerVita/Brian Little|Brian Little]]** — Persönlichkeitspsychologe aus Kanada, lehrte in Ottawa, Harvard und Cambridge; fragt Menschen nach ihren Vorhaben statt nach ihrem Typ und beschreibt, warum wir für etwas Wichtiges gegen die eigene Art handeln
+
 **[[DenkerVita/Leo XIV|Leo XIV.]]** — Papst seit 2025, Augustiner aus Chicago mit rund zwanzig Jahren Peru; fragt in seiner ersten Enzyklika, wer noch urteilt, wenn die Maschine entscheidet
 
 **[[DenkerVita/Leonardo da Vinci|Leonardo da Vinci]]** — Maler, Ingenieur und Naturforscher (1452–1519, Florenz, Mailand, Amboise); stellte die Erfahrung über das Zitat, malte, was in Menschen vorgeht, und wurde selten fertig; *Abendmahl*, *Mona Lisa*, über 4000 erhaltene Blätter

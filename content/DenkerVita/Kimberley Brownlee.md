@@ -136,6 +136,10 @@ Beide verteidigen den zivilen Ungehorsam, und beide bezweifeln, dass man dem Ges
 
 Er beschreibt eine Bewegung, die sich öffentlich zeigte und den Preis dafür trug, ohne das Gesetz brechen zu wollen. Seine Dissidenten beriefen sich auf die sowjetische Verfassung. Neben Brownlees Verteidigung des Ungehorsams stellen wir sie, weil auch bei ihnen das Sichtbarwerden zählt.
 
+### → [[DenkerVita/Brian Little|Brian Little]]
+
+Beide nennen sich introvertiert. Little fragt, wo man sich von den Menschen erholt, Brownlee, was ein Mensch verliert, wenn sie fehlen.
+
 ---
 
 ## Gedankenwelten-Notes

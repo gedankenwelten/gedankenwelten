@@ -37,6 +37,7 @@ hochgesetztes `aktualisiert:`.
 
 Im Herbst 2011 schlug die Psychologin Felicitas Heyne in ihrem Blog diesen Tag vor und suchte ihm den 2. Januar aus: Weihnachten und Neujahr sind überstanden, die Verwandten sind abgereist, und manche holen wohl zum ersten Mal wieder tief Luft. Amtlich ist er nicht. Wer gern für sich ist, ist darum noch nicht einsam, und wer unter Leuten sitzt, kann es trotzdem sein. Was tut dir gut, wenn alle gegangen sind?
 
+- [[Brian Little — Gegen die eigene Art]]
 - [[Kimberley Brownlee — Gibt es ein Recht auf Verbundenheit]] — sie nennt sich selbst introvertiert und sagt, auch wer das Alleinsein genießt, braucht die anderen, nur ein bisschen anders
 - [[Ruediger Safranski — Wie bleiben wir menschlich]] — den Mut, ein Einzelner zu sein, und wann Alleinsein guttut
 - [[ARTE 42 — Koennen wir uns aendern]] — was an unserer Art fest ist und was sich dehnen lässt

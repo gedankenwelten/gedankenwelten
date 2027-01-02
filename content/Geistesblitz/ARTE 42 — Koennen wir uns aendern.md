@@ -204,6 +204,9 @@ Das Reifungsprinzip als Straßenszene: Eine schwangere Freundin stellt einen jun
 ### → [[Zeitgeist/Philip Schlaffer — Kann man sich aendern]]
 Dieselbe Titelfrage als Täterbiografie: Deradikalisierung dauert so lange wie die Radikalisierung, und es tragen Beziehungen und ein Sportverein, kein Vorsatz.
 
+### → [[Geistesblitz/Brian Little — Gegen die eigene Art|Brian Little — Gegen die eigene Art]]
+Was geschieht, während das Gummiband gespannt ist? Little beschreibt Menschen, die jahrelang gegen ihre Art handeln, aus Liebe zu einer Sache oder zu jemandem, und fragt, was sie danach brauchen.
+
 ---
 
 ## Weiterdenken

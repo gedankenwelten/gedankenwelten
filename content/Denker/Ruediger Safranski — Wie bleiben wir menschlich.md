@@ -288,6 +288,10 @@ Arendts Satz über das Leben mit sich selbst hat eine politische Seite, die im G
 
 Safranski setzt auf das harte Wort *tot*, das uns erinnern soll. Žižek beschreibt, warum Erinnern womöglich nicht reicht: Wir wissen längst, dass da niemand sitzt, und reden trotzdem mit der Maschine, als wäre da einer.
 
+### → [[Geistesblitz/Brian Little — Gegen die eigene Art|Brian Little — Gegen die eigene Art]]
+
+Montaignes Hinterstübchen, in komisch: Ein gefeierter Redner zieht sich nach dem Vortrag in die letzte Toilettenkabine zurück und hebt die Füße, damit ihn keiner erkennt. Dort steht auch, warum Introvertierte das Alleinsein nicht unbedingt öfter suchen als andere.
+
 ---
 
 ## Weiterdenken

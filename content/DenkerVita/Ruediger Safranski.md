@@ -142,6 +142,10 @@ Im Oktober 2015 sprachen sie in der Sternstunde Philosophie über Zeit und „ra
 
 De Weck nennt ihn als Beispiel für Linke, die spät konservativ wurden und im Stamm der Konservativen nie richtig dazugehörten (→ [[Zeitgeist/Roger de Weck — Was ist konservativ#Burkes doppeltes Erbe|Was ist konservativ, was reaktionär?]]). Bei der Brandmauer stehen sie gegeneinander. Safranski nannte sie 2026 „absolut fatal“ und will die AfD einbinden und dadurch zivilisieren. De Weck hält dagegen, niemand habe ein Szenario vorgelegt, wie ihr Fall die AfD schwächen soll, und verweist auf die SVP, die seit Jahrzehnten mitregiere und sich weiter radikalisiere.
 
+### → [[DenkerVita/Brian Little|Brian Little]]
+
+Safranski versteht den Mut, ein Einzelner zu sein, als Aufgabe. Bei Little ist das Alleinsein bescheidener: ein Ort, an dem man sich nach den Menschen wieder sammelt. Die Nachbarschaft ist unsere Lesart.
+
 ---
 
 ## Gedankenwelten-Notes

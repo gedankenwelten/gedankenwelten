@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Geistesblitz
+
+> **02.01.** — [[Geistesblitz/Brian Little — Gegen die eigene Art|Brian Little — Gegen die eigene Art]]
+>
+> Ein Professor reißt den Saal mit und sitzt danach mit hochgezogenen Füßen in der Toilettenkabine. Brian Little erzählt, was Menschen dazu bringt, gegen ihre eigene Art zu handeln.
+
+> **31.12.2026** — [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund|Haile Selassie vor dem Völkerbund]]
+>
+> Trillerpfeifen gellen, der Kaiser wartet. 1936 fragt Haile Selassie 52 Staaten, was aus ihrem Versprechen geworden ist. Vier Tage später beschließen sie das Ende der Sanktionen.
+
+> **31.12.2026** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
+>
+> Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet.
+
+> **31.12.2026** — [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen|Martin Hartmann — Alle wollen Vertrauen, niemand will vertrauen]]
+>
+> Wir wollen, dass man uns vertraut, und bauen doch überall Kontrollen ein. Der Philosoph Martin Hartmann fragt, wohin das Vertrauen wandert, wenn es uns zu verletzlich macht.
+
+> **31.12.2026** — [[Geistesblitz/Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]
+>
+> Allmenden tragen sich nicht von selbst: Alle profitieren, wenige tragen die Infrastruktur. Warum das offene Netz keine bessere Technik braucht, sondern zivilgesellschaftliche Power — und Schönheit.
+
+> → *19 weitere in* [[Geistesblitz]]
+
 ### Spuren
 
 > **02.01.** — [[Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck|Zurück in die EU — und wer kehrt zurück: das Vereinigte Königreich oder seine Teile?]]
@@ -135,30 +159,6 @@ Die Gedankenwelten (luc)
 > Gedankenlos, überzeugt oder nur dabei: Fünf offene Fragen danach, wie Nachbarn, Beamte und Familienväter zu Mittätern werden, was manche davon abhielt und was die wussten, die nur dabei waren.
 
 > → *24 weitere in* [[Panorama]]
-
-### Geistesblitz
-
-> **31.12.2026** — [[Geistesblitz/ARTE — Haile Selassie vor dem Voelkerbund|Haile Selassie vor dem Völkerbund]]
->
-> Trillerpfeifen gellen, der Kaiser wartet. 1936 fragt Haile Selassie 52 Staaten, was aus ihrem Versprechen geworden ist. Vier Tage später beschließen sie das Ende der Sanktionen.
-
-> **31.12.2026** — [[Geistesblitz/Rebecca Boehme — So trickst du dein Gehirn aus|Rebecca Böhme — So trickst du dein Gehirn aus]]
->
-> Derselbe Milchshake macht unterschiedlich satt, je nachdem, was man über ihn glaubt. Rebecca Böhme erklärt das Gehirn als Vorhersagemaschine – und wo die Macht der Gedanken endet.
-
-> **31.12.2026** — [[Geistesblitz/Martin Hartmann — Alle wollen Vertrauen|Martin Hartmann — Alle wollen Vertrauen, niemand will vertrauen]]
->
-> Wir wollen, dass man uns vertraut, und bauen doch überall Kontrollen ein. Der Philosoph Martin Hartmann fragt, wohin das Vertrauen wandert, wenn es uns zu verletzlich macht.
-
-> **31.12.2026** — [[Geistesblitz/Fediverse - Die digitale Allmende|Fediverse — Die digitale Allmende]]
->
-> Allmenden tragen sich nicht von selbst: Alle profitieren, wenige tragen die Infrastruktur. Warum das offene Netz keine bessere Technik braucht, sondern zivilgesellschaftliche Power — und Schönheit.
-
-> **30.12.2026** — [[Geistesblitz/Gerd Gigerenzer — Bauchentscheidungen|Gerd Gigerenzer — Bauchentscheidungen]]
->
-> Manchmal weiß man etwas und weiß nicht, woher. Der Psychologe Gerd Gigerenzer nennt das Intelligenz. Sein Gegenspieler Daniel Kahneman fragt, woran man merkt, dass es stimmt.
-
-> → *18 weitere in* [[Geistesblitz]]
 
 ### GoodNews
 

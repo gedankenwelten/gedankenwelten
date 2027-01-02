@@ -89,6 +89,7 @@ Ihre Bücher zeigen, wie eine Politik Verlust und Scham in Wut auf Sündenböcke
 - [[DenkerVita/Steffen Mau|Steffen Mau]] — Maus empirischer Befund (die Arbeiterklasse legitimiert Meritokratie stärker als die Privilegierten) und Hochschilds Stolz-Paradox sind zwei Seiten derselben Struktur: Wer Stolz auf Individualismus gründet, tut sich schwer, Verluste als strukturell zu deuten, ohne den eigenen Stolzbegriff anzutasten. Hochschilds Befund aus Kentucky bietet eine mögliche emotionale Logik für Maus Paradox; sie selbst bezieht sich nicht auf ihn.
 - [[DenkerVita/Christine Braehler|Christine Brähler]] — Beide denken Scham als zentrales Thema: Brähler aus therapeutischer Sicht (Scham und Selbstmitgefühl als „Gegenspieler“), Hochschild aus soziologisch-politischer (Scham als Rohstoff, nach dem Politiker schürfen). Nebeneinander gelesen zeigen sie, so unsere Einordnung, eine Gabelung: Scham kann mit Selbstmitgefühl bearbeitet oder im Zurückbrüllen nach außen entladen werden.
 - [[DenkerVita/Ramona Wuttig|Ramona Wuttig]] — Die Soziologin aus Thüringen hielt sich lange für weniger klug als andere, bis das Studium ihr die Verhältnisse zeigte. Hochschilds Stolz-Paradox hat dafür den Begriff, so unsere Lesart.
+- [[DenkerVita/Brian Little|Brian Little]] — Der Psychologe beschreibt Menschen, die sich für eine eigene Sache anders geben, als sie sind, Hochschild solche, die es für einen Arbeitgeber tun. Ob der Grund den Preis ändert, ist die offene Frage zwischen beiden, so unsere Lesart.
 
 ## Gedankenwelten-Notes
 

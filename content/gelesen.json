@@ -15,8 +15,8 @@
   },
   {
    "pfad": "/DenkerVita/Lucie-Kluge",
-   "leser": 189,
-   "aufrufe": 203
+   "leser": 188,
+   "aufrufe": 202
   },
   {
    "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -625,8 +625,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 189,
-     "aufrufe": 203
+     "leser": 188,
+     "aufrufe": 202
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1540,8 +1540,8 @@
     },
     {
      "pfad": "/DenkerVita/Lucie-Kluge",
-     "leser": 156,
-     "aufrufe": 156
+     "leser": 155,
+     "aufrufe": 155
     },
     {
      "pfad": "/DenkerVita/Stephan-Bartunek",
@@ -1784,6 +1784,11 @@
      "aufrufe": 3
     },
     {
+     "pfad": "/DenkerVita/Martin-Buber",
+     "leser": 3,
+     "aufrufe": 3
+    },
+    {
      "pfad": "/DenkerVita/Torsten-Heinrich",
      "leser": 3,
      "aufrufe": 3
@@ -1820,11 +1825,6 @@
     },
     {
      "pfad": "/DenkerVita/Ralf-Stockmann",
-     "leser": 3,
-     "aufrufe": 3
-    },
-    {
-     "pfad": "/Zeitgeist/Jens-Christian-Wagner-Buchenwald-und-deutsche-Erinnerung",
      "leser": 3,
      "aufrufe": 3
     }

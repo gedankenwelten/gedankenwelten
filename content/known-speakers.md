@@ -15,6 +15,9 @@ tags: [meta]
 ## Hans-Jürgen Völz
 **Status:** ✓ Vollanalyse → [[DenkerVita/Hans-Jürgen Völz]]
 
+## Brian Little
+**Status:** ✓ Vollanalyse — [[DenkerVita/Brian Little]]
+
 ## Lia Becker
 **Status:** ✓ Vollanalyse → [[DenkerVita/Lia Becker]]
 

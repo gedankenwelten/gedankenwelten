@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Brian Little — Introvertiert am Rednerpult
+
+| | |
+|---|---|
+| **Vortrag** | [Confessions of a passionate introvert](https://www.youtube.com/watch?v=NZ5o9PcHeL0) (TEDxOxbridge, 17.05.2014, Cambridge Union, 18 Min.) |
+| **Dazu** | [Heyne: Warum es einen Welttag der Introvertierten braucht](https://www.ipersonic.com/blog_files/Why-we-need-a-World-Introvert-Day.html) · [Acting Out of Character (2010)](https://www.brianrlittle.com/articles/acting-out-of-character-in-the-immortal-profession-toward-a-free-trait-agreement/) · [From Well-Being to Well-Doing (2026)](https://eudaimonicbydesign.com/podcast/brian-little) |
+| **Forschung** | [Jacques-Hamilton u. a. 2019](https://doi.org/10.1037/xge0000516) · [Leikas & Ilmarinen 2017](https://doi.org/10.1111/jopy.12264) · [Kuijpers u. a. 2025](https://doi.org/10.1177/08902070241309491) · [Zelenski u. a. 2012](https://doi.org/10.1037/a0025169) |
+| **Notiz** | [[Geistesblitz/Brian Little — Gegen die eigene Art]] |
+| **Vita** | [[DenkerVita/Brian Little]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Little_Introvertiert_Transkript.txt` |
+
 ## SRF — Joes Klasse
 
 | | |

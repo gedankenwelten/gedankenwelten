@@ -315,6 +315,10 @@ Die Literaturwissenschaftlerin Mae Bengert spricht dort von einer Zeit des „ko
 
 Matthies fürchtet, dass schwer Betroffene „keine Hilfe mehr finden, weil alle Therapieplätze belegt sind“. Die Nachbesprechung der MDR-Note zeigt einen Teil des Hintergrunds: Die Zahl der Kassensitze für Psychotherapie wurde nie aus dem Bedarf errechnet, die Krankenkassen sehen „unzureichende Steuerung“ statt Mangel. Das gilt dort für Kinder und Jugendliche; was man über die ADHS-Diagnostik bei Erwachsenen weiß, steht in unserer [[#Zu oft oder zu selten erkannt?|Nachbesprechung]].
 
+### → [[Geistesblitz/Brian Little — Gegen die eigene Art|Brian Little — Gegen die eigene Art]]
+
+Auch Little erzählt von Menschen, denen man die Anstrengung nicht ansieht und die danach erschöpft sind. Bei ihm ist es eine gewählte Rolle für eine geliebte Sache. Marie verbirgt etwas, von dem sie lange nicht wusste, was es ist. Der Vergleich ist unserer.
+
 ---
 
 ## Weiterdenken
