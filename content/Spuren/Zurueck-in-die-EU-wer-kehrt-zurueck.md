@@ -14,8 +14,10 @@ status: offen
 konfidenz: 58%
 review-takt: 30-tage
 eroeffnet: 2026-09-20
-aktualisiert: 2026-12-01
-description: "Zehn Jahre nach dem Brexit zeigen alle Zahlen zurück nach Europa. Offen ist nur, wer ankommt — das Königreich als Ganzes oder seine Teile einzeln. Zwei Wege, die einander ausschließen."
+aktualisiert: 2027-01-02
+modernisiert: 2027-01-02
+description: "Eine Mehrheit der Briten hält den Brexit für falsch. Offen ist, wer zurückkehrt: das Königreich als Ganzes oder seine Teile einzeln. Zwei Wege, die einander ausschließen."
+raetsel: "Zwei Taue am selben Steg. Zieht man am einen, hängt das andere durch."
 ---
 
 # Zurück in die EU — und wer kehrt zurück: das Vereinigte Königreich oder seine Teile?
@@ -31,11 +33,11 @@ description: "Zehn Jahre nach dem Brexit zeigen alle Zahlen zurück nach Europa.
 </details>
 
 > [!abstract] Worum es geht
-> Zehn Jahre nach dem Brexit zeigen sämtliche Zahlen in dieselbe Richtung. 54 bis 57 Prozent der
-> Briten halten den Austritt inzwischen für falsch, rund die Hälfte würde für einen Wiedereintritt
-> stimmen. Am 14. September 2026 unterschrieben in Cardiff die Parteichefs von SNP, Plaid Cymru und
+> Zehn Jahre nach dem Brexit bereut ihn eine Mehrheit. 54 bis 58 Prozent der Briten halten den
+> Austritt für falsch, rund die Hälfte würde für einen Wiedereintritt stimmen, je nach Umfrage und
+> Bedingungen auch weniger. Am 14. September 2026 unterschrieben in Cardiff die Parteichefs von SNP, Plaid Cymru und
 > Sinn Féin erstmals ein gemeinsames Papier und schrieben hinein: *„the future of our nations belongs
-> in the European Union."* Nicht mehr offen ist also die Richtung. Offen ist, **wer ankommt**.
+> in the European Union."* Die Richtung zeichnet sich ab. Offen ist, **wer ankommt**.
 >
 > Denn dorthin führen zwei Wege, und sie schließen einander aus. Entweder **zerfällt das Königreich
 > und seine Teile kehren einzeln zurück** — Schottland und Wales als neue Mitgliedstaaten, Nordirland
@@ -45,133 +47,110 @@ description: "Zehn Jahre nach dem Brexit zeigen alle Zahlen zurück nach Europa.
 >
 > Beide Wege laufen durch denselben Mann und durch zwei Sätze, die er gesagt hat. Zum Referendum:
 > *„I am not aware that there is a majority of public support … and until that changes, there won't be
-> one."* Zu Europa: Er würde die Rückkehr gern noch erleben — und hält als Premier zugleich die roten
-> Linien seines Vorgängers, kein Binnenmarkt, keine Zollunion. Zweimal eine selbstgesetzte Grenze,
+> one."* Zu Europa: Er würde die Rückkehr gern noch erleben, sagte er vor seiner Amtszeit; im Dezember
+> 2026 war er sich nicht mehr sicher. Als Premier hält er die roten Linien seines Vorgängers, kein
+> Binnenmarkt, keine Zollunion. Zweimal eine selbstgesetzte Grenze,
 > zweimal an Zahlen gebunden, die ihm nicht gehören. Diese **Spur** verfolgt, welche der beiden
 > zuerst nachgibt — denn wer zuerst nachgibt, entscheidet, wer zurückkehrt.
+
+*Stand 02.01.2027 · unsere Einschätzung: 58 %, unverändert seit dem 01.12.2026 · Was wir vermuten und woran wir merken, ob wir
+falsch liegen, steht [[#Die These|unter dem Verlauf]].*
 
 **Quellen:** [Memorandum of Understanding im Volltext](https://sinnfein.ie/news/leaders-of-plaid-cymru-snp-and-sinn-fein-agree-memorandum-of-understanding-to-build-towards-constitutional-change/) · [Burnhams Antwort vom 09.09.2026 (RTÉ)](https://www.rte.ie/news/ulster/2026/0909/1590922-uk-politics-ni/) · [Pressekonferenz Cardiff, ungeschnitten (ITV News, 1:08:49)](https://www.youtube.com/watch?v=UYws9cgjj1A)
 
 ---
 
-## Die These
+## Was bisher geschah
 
-*Die Rückkehr nach Europa ist wahrscheinlicher als ihr Weg. Die beiden Wege dorthin kannibalisieren
-einander — je näher London an Brüssel rückt, desto schwächer der Grund, London zu verlassen; und je
-näher der Zerfall rückt, desto größer der Druck auf London, nach Brüssel zu rücken.*
+*Für alle, die neu hier sind. Die Daten in Klammern führen zu dem Eintrag, in dem die Quellen stehen.*
 
-Das ist der Kern, und er macht aus zwei Geschichten eine. Der stärkste Grund für die schottische
-Unabhängigkeit ist seit 2016 nicht die Nation, sondern Europa — 62 Prozent der Schotten stimmten
-damals für den Verbleib und wurden gegen ihren Willen herausgezogen. Nimmt man dieses Argument weg,
-indem man das ganze Land zurückführt, verliert die Sezession ihren Motor. Nimmt man es nicht weg,
-treibt sie weiter. **Der Zerfall und der Wiedereintritt sind keine zwei Themen. Sie sind zwei Enden
-desselben Seils.**
+Im September 2026 band Premier Andy Burnham ein schottisches Referendum an eine Mehrheit, die er nicht sehe
+([[#2026-09-09 — Der Satz (rekonstruiert bei Eröffnung)|09.09.]]). Am Tag darauf nannte er es „off limits“
+([[#2026-10-29 — Die rote Linie bekommt ein Ablaufdatum (Konfidenz 55 % → 57 %)|Nachtrag vom 29.10.]]). Fünf Tage nach dem Satz
+unterschrieben in Cardiff die Vorsitzenden von SNP, Plaid Cymru und Sinn Féin ein gemeinsames Papier, das die Zukunft ihrer Länder in
+der EU sieht, unverbindlich und ohne Frist ([[#2026-09-14 — Das Memorandum von Cardiff (rekonstruiert bei Eröffnung)|14.09.]]). Da begann diese Spur, mit
+55 Prozent ([[#2026-09-20 — Eröffnung (Konfidenz → 55 %)|20.09.]]).
 
-Beobachtet wird das an zwei roten Linien desselben Premiers. Beide sind prüfbar, beide haben einen
-Startwert, und beide stehen unter Druck von Zahlen, die er nicht kontrolliert.
+Im Herbst bewegte sich die Europa-Linie, aber nur über den Zeitplan: Die roten Linien gelten bis zur nächsten Wahl, danach soll
+das Volk entscheiden ([[#2026-10-29 — Die rote Linie bekommt ein Ablaufdatum (Konfidenz 55 % → 57 %)|29.10.]]). Im November
+schlossen London und Brüssel drei Abkommen, und Burnham nannte einen Wiedereintritt ohne Referendum „unthinkable“
+([[#2026-12-01 — Ein Kriterium auch für Europa, und Burnham ist in Schottland beliebter als Swinney (Konfidenz 57 % → 58 %)|01.12.]]).
+Im Dezember nannte die Regierung die Mitgliedschaft in ihrem Zehnjahresplan als eine Möglichkeit unter mehreren, während ihr
+Gesetzentwurf zu den Abkommen die roten Linien festschreibt ([[#2027-01-02 — Der Beitritt steht im Plan, die roten Linien im Gesetzentwurf (Konfidenz unverändert 58 %)|02.01.]]).
 
-### Linie 1 — das Referendum
-
-*Ein ausgesprochenes Kriterium dreht nur in eine Richtung.*
-
-Regierungen weichen Forderungen normalerweise damit aus, dass sie den Maßstab offenlassen. „Jetzt ist
-nicht der richtige Zeitpunkt" ist unangreifbar, weil es nichts benennt, woran man es messen könnte.
-Burnham hat das aufgegeben. Er hat gesagt, **woran** man erkennt, dass der Zeitpunkt da ist — an einer
-Mehrheit in der Bevölkerung — und damit seine Verweigerung an eine Zahl gebunden, die er nicht
-kontrolliert.
-
-Die These dieser Spur ist, dass er diesen Satz nicht mehr einfangen kann. Nicht, weil Politiker ihr
-Wort halten müssten, sondern weil die Struktur nur eine Richtung zulässt: Widerruft er den Maßstab,
-gibt er zu, dass er nie einer war. Behält er ihn, arbeitet jede Umfrage für die Gegenseite. Umdeuten
-kann er ihn — aber jede Umdeutung ist sichtbar und kostet.
-
-Aktuelle Konfidenz: **55 %**. Bewusst knapp über der Mitte, denn die stärkste Gegen-Lesart ist banal
-und stark: Regierungen nehmen ständig Sätze zurück, und meistens passiert nichts.
-
-### Linie 2 — Binnenmarkt und Zollunion
-
-Dieselbe Figur, anderer Gegenstand. Burnham hat vor seiner Amtszeit gesagt, er würde die Rückkehr des
-Vereinigten Königreichs in die EU gern noch erleben. Als Premier hat er Starmers rote Linien bestätigt:
-kein Binnenmarkt, keine Zollunion, keine Freizügigkeit. Sein eigener Wahlkreis Makerfield stimmte 2016
-zu 65 Prozent für den Austritt — er ist kein Europäer aus bequemer Herkunft, sondern einer gegen die
-eigene Gegend.
-
-Startwerte am 20.09.2026: 54 bis 57 Prozent halten den Brexit für falsch, rund die Hälfte würde für
-einen Wiedereintritt stimmen, **aber nur 38 Prozent wollen ein Referendum darüber, 52 Prozent nicht.**
-Genau diese Lücke ist die Pointe — die Briten bereuen, ohne umkehren zu wollen. Solange sie besteht,
-hält die Linie ohne Anstrengung.
-
-Wegmarken, die vor einem Beitritt liegen und sich prüfen lassen:
-
-- **Bewegt sich eine der drei roten Linien** — Zollunion, Binnenmarkt, Freizügigkeit? Teilabkommen
-  (Veterinär, Jugendmobilität, Energie) sind das Vorfeld, an dem man es zuerst sieht.
-- **Schließt sich die Lücke** zwischen „Brexit war falsch" und „ich will ein Referendum"? Das ist die
-  Zahl, an der Linie 2 hängt, so wie 47:43 an Linie 1 hängt.
-- **Was sagt Brüssel?** Die Kommission schweigt bislang zu beiden Wegen. Spanien ist wegen Kataloniens
-  der eingebaute Gegner des Zerfallswegs — ein Beitritt Schottlands bräuchte spanische Zustimmung.
-- **Geht Wales mit?** 2016 stimmte Wales mehrheitlich *für* den Austritt. Wenn ein Landesteil seine
-  eigene Brexit-Entscheidung öffentlich revidiert, wiegt das schwerer als jede Umfrage in Schottland,
-  das nie raus wollte.
-
-> [!question] Weitergedacht
-> Der Brexit galt als der Beweis, dass Integration umkehrbar ist. *Was wäre bewiesen, wenn die Teile
-> des Austrittslandes einzeln zurückkehren — dass sie doch nicht umkehrbar ist, oder nur, dass die
-> Einheit, die austrat, nie eine war?*
-
-> [!question] Weitergedacht
-> Wenn eine Regierung nur dadurch verwundbar wird, dass sie einen Maßstab *nennt* — belohnt unser
-> politisches System dann nicht systematisch das Vage? Und was heißt das für die Forderung nach
-> klaren Zusagen, die wir sonst so selbstverständlich erheben?
-
----
-
-## Falsifikation
-
-Vorab registriert am 20.09.2026. Diese Bedingungen werden später **nicht** aufgeweicht.
-
-Die Spur fragt nach dem Ergebnis, aber sie **entscheidet sich an den beiden Linien** — der Beitritt
-selbst liegt jenseits jeder ehrlichen Frist, das Nachgeben einer Linie nicht. Kippt eine, ist die Frage
-„wer kehrt zurück" beantwortet, lange bevor jemand einen Vertrag unterschreibt.
-
-**Bestätigt — Weg A (die Teile kehren zurück)**, wenn eines eintritt:
-
-- Eine **Section-30-Order** wird gewährt, ein **Datum für den nordirischen Grenzentscheid** gesetzt,
-  oder Westminster schafft einen Referendumsweg für Wales.
-- Das Referendumskriterium wird erreicht (belastbare Mehrheit über mehrere Institute und mehrere
-  Monate) und die Regierung muss es **öffentlich umdefinieren** — und zahlt dafür erkennbar, in
-  Rücktritten, Abweichlern oder Umfragewerten.
-
-**Bestätigt — Weg B (das Königreich kehrt zurück)**, wenn eines eintritt:
-
-- Eine der drei **roten Linien fällt offiziell**: Zollunion, Binnenmarkt oder Freizügigkeit. Nicht
-  gemeint sind Teilabkommen (Veterinär, Jugendmobilität, Energie) — die zählen als Vorfeld im Verlauf,
-  nicht als Bestätigung.
-- Die britische Regierung erklärt eine **Wiederannäherung an die Mitgliedschaft** zum erklärten Ziel,
-  oder ein Beitrittsprozess wird formell eröffnet.
-
-**Widerlegt**, wenn **beides** zutrifft:
-
-- Bis zum 31.12.2029 ist **keine** der beiden Linien nachgegeben worden — und
-- beide Antriebszahlen sind zurückgefallen: schottisches Ja über mindestens ein halbes Jahr durable
-  unter 45 % (Startwert 47:43), **und** die Zustimmung zum Wiedereintritt unter 45 % (Startwert rund
-  50 %). Dann war der Druck, von dem diese Spur ausgeht, nie da.
-
-**Teil-widerlegt — die Kannibalisierung**, wenn:
-
-- Eine rote Linie zu Europa fällt **und** die schottische Ja-Zahl innerhalb von zwölf Monaten danach
-  *nicht* nachgibt. Dann sind die beiden Wege keine Rivalen, und der Kern der These trägt nicht — auch
-  wenn die Rückkehr selbst weitergeht. Dieser Befund wird im Verlauf ausdrücklich als Irrtum notiert,
-  ohne den Status zu schließen.
-
-**Kalt**, wenn:
-
-- Burnham das Amt verlässt, ohne dass eines von alledem eingetreten ist, **und** sein Nachfolger keine
-  der beiden Linien in eigener Formulierung übernimmt. Dann waren es zwei Sätze und kein Mechanismus —
-  kein Irrtum, nur eine Sache, die sich nicht entschieden hat.
+Bei Schottland und Nordirland hält London seine Linie; erkennbare Kosten haben wir bisher nicht gefunden. Ob die Annäherung an Europa
+der Unabhängigkeit den Boden entzieht, wissen wir nicht. Unentschiedene in Schottland neigen in einer Umfrage dorthin, Befürworter der
+Unabhängigkeit eher nicht. Und die Zustimmung zum Wiedereintritt hängt an den Bedingungen; bei einem Institut sinkt sie seit Oktober.
 
 ---
 
 ## Verlauf
+
+### 2027-01-02 — Der Beitritt steht im Plan, die roten Linien im Gesetzentwurf (Konfidenz unverändert 58 %)
+
+**Befund:**
+- **Der Gesetzentwurf zu den EU-Abkommen** kam am 07.12. mit 397 zu 116 Stimmen durch die zweite Lesung. Aus der Labour-Fraktion stimmte
+  niemand dagegen; 315 stimmten dafür, von 86 ist keine Stimme verzeichnet, warum, sagt die Liste nicht. SNP und Plaid Cymru
+  stimmten mit Ja ([Abstimmung 157](https://votes.parliament.uk/votes/commons/division/2519)). Die Regierung hat die roten Linien
+  in den Entwurf geschrieben: Abkommen über Freizügigkeit, Binnenmarkt oder Zollunion lassen sich damit nicht umsetzen
+  ([GOV.UK](https://www.gov.uk/government/publications/european-partnership-bill/european-partnership-bill-explainer-html)). Am 11.
+  und 12. Januar berät das Unterhaus die Einzelheiten ([Parlament](https://bills.parliament.uk/bills/4337)).
+- **Der Zehnjahresplan** vom 17.12. zählt auf, was möglich ist: den jetzigen Kurs fortsetzen, in den Binnenmarkt oder die
+  Zollunion gehen, „or seeking membership of the European Union“. Die Richtung sei klar, „but we are open to the end destination“.
+  Messen will die Regierung die Wege an Wachstum und Preisen, an der Kontrolle der Grenzen und an der Sicherheit. Welchen Weg
+  sie vorzieht, will sie vor der nächsten Wahl sagen ([*Hope for Britain*](https://assets.publishing.service.gov.uk/media/6b23ea91151adcdc01d0ca17/Hope_for_Britain.pdf), S. 182).
+  Zwei Tage vorher hatte der Sender GB News Burnham gefragt, ob er die Rückkehr noch erleben wolle. „I can’t really say for certain,
+  actually“, sagte er und verwies auf die Wahl in Frankreich. Downing Street sieht darin keinen neuen Kurs
+  ([Guardian, 16.12.](https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit)).
+- **Brüssel.** Drei Diplomaten aus Mitgliedstaaten zweifeln daran, dass es neben Beitritt und heutigem Stand noch etwas Neues gibt.
+  Einer meint, Burnham kaufe vor allem Zeit, ein anderer lobt, dass er zuerst fragt
+  ([Politico](https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/)).
+- **Die Zustimmung zum Wiedereintritt sinkt** bei einem Institut, das dreimal dasselbe gefragt hat. Bei More in Common wollten im
+  Oktober 47 Prozent beitreten und 29 draußen bleiben, im November 46 zu 32, im Dezember 44 zu 34
+  ([Oktober](https://www.moreincommon.org.uk/wp-content/uploads/2026/10/Second-EU-referendum-polling-.xlsx),
+  [November](https://www.moreincommon.org.uk/wp-content/uploads/2026/11/November-EU-polling_1.xlsx),
+  [Dezember](https://www.moreincommon.org.uk/wp-content/uploads/2026/12/26-12-EU-referendum-1.xlsx), je gut 2.000 Befragte; der Rest
+  ist unentschieden oder ginge nicht hin). Zählt man nur, wer sich festlegt, waren es 62, 59 und 57 Prozent für den Beitritt. Ein Referendum in den nächsten
+  fünf Jahren wollten im Oktober 52 Prozent, im November 47.
+- **Schottland.** Ipsos hat nach dem gefragt, was wir hier vermuten: Würde ein Wiedereintritt des Königreichs die Stimme über die
+  Unabhängigkeit ändern? Von den Unentschiedenen sagten 43 Prozent, sie neigten dann eher zum Nein, 13 Prozent eher zum Ja. Von den
+  Befürwortern der Unabhängigkeit sagte die Hälfte, es ändere nichts; 32 Prozent würden dann eher mit Ja stimmen, 14 Prozent eher
+  mit Nein ([Ipsos](https://www.ipsos.com/en-uk/undecided-scots-could-be-more-likely-back-union-if-uk-rejoins-eu), 1.083 Befragte, darunter
+  143 Unentschiedene, 12.–18.11.). Bei der Unabhängigkeit selbst steht es weiter fast gleich, zuletzt 50,5 zu 49,5 für das Ja
+  (Find Out Now, 11.–17.12., [nach Europe Elects](https://x.com/EuropeElects/status/2137975186695524698)); das Portal Ballot Box
+  Scotland hält dieses Institut für [unzuverlässig](https://ballotbox.scot/independence/). Eine Section-30-Order gibt es nicht.
+- **Nordirland.** Am 08.12. wollte die SDLP-Chefin Claire Hanna die Regierung verpflichten, ihre Kriterien für einen Grenzentscheid
+  offenzulegen. Das Unterhaus lehnte mit 162 zu 38 ab; die meisten Labour-Abgeordneten stimmten nicht mit
+  ([Debatte](https://hansard.parliament.uk/commons/2026-12-08/debates/BBAAD8D3-04E8-4749-B998-90D25B52DC48/NorthernIreland%28CriteriaAndEvidence%29),
+  [Abstimmung 158](https://votes.parliament.uk/votes/commons/division/2520)). Am 27.12. sagte das Nordirland-Ministerium, es gebe „no
+  basis“ für die Annahme, eine Mehrheit wolle das Königreich verlassen. Anlass war Irlands künftiger Regierungschef Simon Harris, der
+  mehr Vorbereitung verlangt ([Guardian](https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification)).
+  Die Universität Liverpool stellte denselben 1.506 Menschen zwei Fragen. Für ein vereintes Irland würden morgen 40 Prozent stimmen,
+  48 nicht (im Mai 36 zu 50). Ob Nordirland im Königreich bleiben soll, bejahen 61,5 Prozent
+  ([Liverpool](https://www.liverpool.ac.uk/media/livacuk/irish-studies/research/surveys/IIS,Sunday,Times,-,NI,Survey,December,2026.pdf), 16.11.–12.12.).
+- **Spaniens** Parlament soll am 12. und 13. Januar über den Konservativen Alberto Núñez Feijóo als Regierungschef abstimmen
+  ([France 24](https://www.france24.com/es/europa/20261229-el-rey-de-espa%C3%B1a-encarga-al-conservador-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o-la-formaci%C3%B3n-de-un-nuevo-gobierno)).
+  Ein Wort von PP oder Vox zu Schottland haben wir nicht gefunden. Bei Gibraltar hat die PP dagegen schon gehandelt: Das Europaparlament verschob auf Drängen der PP die Abstimmung über
+  den Vertrag zu Gibraltar, dem alle 27 Staaten zustimmen müssen
+  ([Cadena SER](https://cadenaser.com/nacional/2026/12/22/burnham-pide-a-feijoo-que-se-respete-el-acuerdo-de-gibraltar-frenado-en-la-eurocamara-a-instancias-del-pp-cadena-ser/)).
+
+**Deutung:** Keine Bedingung ist eingetreten. Der Plan nennt die Mitgliedschaft als eine von mehreren Möglichkeiten und erklärt sie
+nicht zum Ziel, und die roten Linien stehen jetzt sogar im Entwurf eines Gesetzes. Das Ipsos-Ergebnis ist der erste direkte Hinweis
+auf den Kern der These: Wo Stimmen noch zu holen sind, bei den Unentschiedenen, deuten die Antworten darauf, dass ein Wiedereintritt eher der Union
+hülfe. Zugleich lässt, jedenfalls bei More in Common, der Druck auf London etwas nach. Seit Burnham sich Europa nähert, wollen dort
+etwas weniger Menschen ganz zurück. Ob das am Abkommen liegt, das manchen genügt, oder an der Nähe der Frage, sagen die Tabellen nicht. Die beiden Befunde
+ziehen in verschiedene Richtungen, darum bleibt die Einschätzung bei 58 %.
+
+Auffällig ist der Umgang mit Maßstäben. Für Europa schreibt London auf, woran es die Wege messen will. Für Nordirland verweist es auf
+das Karfreitagsabkommen und legt nicht offen, woran es eine Mehrheit erkennen würde.
+
+**Gegenbeobachtung (Pflicht):** **(a)** Gerade unter den Befürwortern der Unabhängigkeit sagen mehr Menschen, ein Wiedereintritt mache
+ihr Ja wahrscheinlicher (32 Prozent), als dass er es schwäche (14). Bei ihnen überwiegt die Rivalität der beiden Wege also nicht. Die Frage ist außerdem
+hypothetisch, und was Menschen über ihr künftiges Verhalten sagen, muss nicht eintreffen. **(b)** Rechnet man die Unentschiedenen mit, liegt
+die Zustimmung bei More in Common mit 44 Prozent schon unter den 45, die wir als Schwelle festgelegt haben. Ausgelöst ist damit
+nichts, denn die Bedingung verlangt mehr und läuft bis Ende 2029. Aber wir haben beim Start nicht dazugeschrieben, ob mit oder ohne
+Unentschiedene gezählt wird. Das holen wir unten nach, im strengeren Sinn: Sie zählen mit, wie bei den Startwerten. **(c)** Dass Nordirland je nach Frage mit 40 Prozent für die Einheit oder mit 61,5 Prozent für das Königreich antwortet, zeigt,
+wie viel an der Formulierung hängt. Das gilt für alle Zahlen in dieser Spur.
 
 ### 2026-12-01 — Ein Kriterium auch für Europa, und Burnham ist in Schottland beliebter als Swinney (Konfidenz 57 % → 58 %)
 
@@ -237,6 +216,8 @@ nächste Wahl hinaus, und dann ist offen, wer regiert.
 
 ### 2026-10-29 — Die rote Linie bekommt ein Ablaufdatum (Konfidenz 55 % → 57 %)
 
+<details><summary>Den Eintrag vom 29.10.2026 lesen</summary>
+
 **Befund:**
 - **Weg B, die Europa-Linie.** Am 30.09. zählt Burnham die Möglichkeiten auf: bleiben, wie es ist, eine Zollunion,
   zurück in den Binnenmarkt, „or we could go all the way“ ([Guardian, 30.09.](https://www.theguardian.com/politics/2026/sep/30/andy-burnham-uk-could-go-all-the-way-rejoining-eu)).
@@ -285,7 +266,11 @@ Und die Lücke vom 20.09. ist nicht geschlossen, sie hat die Form gewechselt: Da
 verlangen 64 % eines als Bedingung. Wer die Rückkehr will, muss also erst eine Abstimmung gewinnen, die das Land seit zehn
 Jahren fürchtet.
 
+</details>
+
 ### 2026-09-20 — Eröffnung (Konfidenz → 55 %)
+
+<details><summary>Den Eintrag vom 20.09.2026 lesen</summary>
 
 **Befund:** Die Spur wird eröffnet. Rechtsstand aller drei Verfahren: Für Schottland verlangt Holyrood
 seit dem 26.05.2026 (Beschluss 72:55) eine Section-30-Order nach dem Scotland Act 1998; ein fertiger
@@ -313,7 +298,11 @@ Bewegung des Abends lief in die andere Richtung. Für Weg B gilt dasselbe in and
 zwischen Bereuen (57 %) und Umkehren-Wollen (38 %) ist fast zwanzig Punkte breit. Ein Land kann eine
 Entscheidung bedauern und trotzdem keine Kraft haben, sie noch einmal anzufassen.
 
+</details>
+
 ### 2026-09-14 — Das Memorandum von Cardiff (rekonstruiert bei Eröffnung)
+
+<details><summary>Den Eintrag vom 14.09.2026 lesen</summary>
 
 **Befund:** Rhun ap Iorwerth, John Swinney, Michelle O'Neill und Mary Lou McDonald unterzeichnen in
 Cardiff ein Memorandum of Understanding. Kernsätze im Volltext: *„Each of our nations has the right to
@@ -333,7 +322,11 @@ different constitutional positions and that each nation will determine its own f
 and in its own time."* Die Unterzeichner wissen, dass sie nicht dasselbe wollen, und haben es
 hineingeschrieben. Ein Bündnis, das seine eigene Ungleichzeitigkeit protokolliert, ist kein Block.
 
+</details>
+
 ### 2026-09-09 — Der Satz (rekonstruiert bei Eröffnung)
+
+<details><summary>Den Eintrag vom 09.09.2026 lesen</summary>
 
 **Befund:** In der Fragestunde fragt Chris Law (SNP), warum Nordirland einen gesetzlichen Weg zu einem
 Referendum habe und Schottland nicht. Burnham antwortet, er stehe *„100 %"* zum Karfreitagsabkommen
@@ -358,9 +351,144 @@ und ob eine solche trägt, ist genau die offene Frage dieser Spur.
 > ändern. *Wo verläuft die Grenze zwischen einer Nuance und einem Zugeständnis — und wer entscheidet
 > darüber: der, der es sagt, oder der, der es hört?*
 
+</details>
+
+---
+
+## Die These
+
+**Was wir vermuten** (unsere Einschätzung: 58 %, zuletzt geprüft am 02.01.2027):
+
+*Die Rückkehr nach Europa ist wahrscheinlicher als ihr Weg. Die beiden Wege dorthin kannibalisieren
+einander — je näher London an Brüssel rückt, desto schwächer der Grund, London zu verlassen; und je
+näher der Zerfall rückt, desto größer der Druck auf London, nach Brüssel zu rücken.*
+
+Das ist der Kern, und er macht aus zwei Geschichten eine. Eines der stärksten Argumente für die schottische
+Unabhängigkeit ist seit 2016 Europa: 62 Prozent der Schotten stimmten
+damals für den Verbleib und wurden gegen ihren Willen herausgezogen. Nimmt man dieses Argument weg,
+indem man das ganze Land zurückführt, verliert die Sezession, so unsere Vermutung, ihren Motor. Nimmt man es nicht weg,
+treibt sie weiter. **Der Zerfall und der Wiedereintritt sind keine zwei Themen. Sie sind zwei Enden
+desselben Seils.**
+
+**Was wir daraus erwarten:** Eine der beiden Linien, an denen Burnham festhält, gibt nach. Fällt die Linie zu Europa, verliert das
+schottische Ja an Boden.
+
+Beobachtet wird das an zwei roten Linien desselben Premiers. Beide sind prüfbar, beide haben einen
+Startwert, und beide stehen unter Druck von Zahlen, die er nicht kontrolliert.
+
+### Linie 1 — das Referendum
+
+*Ein ausgesprochenes Kriterium dreht nur in eine Richtung.*
+
+Regierungen weichen Forderungen normalerweise damit aus, dass sie den Maßstab offenlassen. „Jetzt ist
+nicht der richtige Zeitpunkt" ist unangreifbar, weil es nichts benennt, woran man es messen könnte.
+Burnham hat das aufgegeben. Er hat gesagt, **woran** man erkennt, dass der Zeitpunkt da ist — an einer
+Mehrheit in der Bevölkerung — und damit seine Verweigerung an eine Zahl gebunden, die er nicht
+kontrolliert.
+
+Die These dieser Spur ist, dass er diesen Satz nicht mehr einfangen kann. Nicht, weil Politiker ihr
+Wort halten müssten, sondern weil die Struktur nur eine Richtung zulässt: Widerruft er den Maßstab,
+gibt er zu, dass er nie einer war. Behält er ihn, arbeitet jede Umfrage für die Gegenseite. Umdeuten
+kann er ihn — aber jede Umdeutung ist sichtbar und kostet.
+
+Darum begann die Spur am 20.09.2026 mit **55 %**, bewusst knapp über der Mitte, denn die stärkste Gegen-Lesart ist banal
+und stark: Regierungen nehmen ständig Sätze zurück, und meistens passiert nichts. *(Berichtigt am 02.01.2027: Hier stand
+„Aktuelle Konfidenz: 55 %“. Das war der Startwert, heute sind es 58 %; woher der Anstieg kommt, steht im Verlauf.)*
+
+### Linie 2 — Binnenmarkt und Zollunion
+
+Dieselbe Figur, anderer Gegenstand. Burnham hat vor seiner Amtszeit gesagt, er würde die Rückkehr des
+Vereinigten Königreichs in die EU gern noch erleben. Als Premier hat er Starmers rote Linien bestätigt:
+kein Binnenmarkt, keine Zollunion, keine Freizügigkeit. Im Dezember 2026 danach gefragt, sagte er: „I can’t really say for certain“. Sein eigener Wahlkreis Makerfield stimmte 2016
+zu 65 Prozent für den Austritt — er ist kein Europäer aus bequemer Herkunft, sondern einer gegen die
+eigene Gegend.
+
+Startwerte am 20.09.2026: 54 bis 57 Prozent halten den Brexit für falsch, rund die Hälfte würde für
+einen Wiedereintritt stimmen, **aber nur 38 Prozent wollen ein Referendum darüber, 52 Prozent nicht.**
+Genau diese Lücke ist die Pointe — die Briten bereuen, ohne umkehren zu wollen. Solange sie besteht,
+hält die Linie ohne Anstrengung.
+
+Wegmarken, die vor einem Beitritt liegen und sich prüfen lassen:
+
+- **Bewegt sich eine der drei roten Linien** — Zollunion, Binnenmarkt, Freizügigkeit? Teilabkommen
+  (Veterinär, Jugendmobilität, Energie) sind das Vorfeld, an dem man es zuerst sieht.
+- **Schließt sich die Lücke** zwischen „Brexit war falsch" und „ich will ein Referendum"? Das ist die
+  Zahl, an der Linie 2 hängt, so wie 47:43 an Linie 1 hängt.
+- **Was sagt Brüssel?** Beim Start schwieg die Kommission zu beiden Wegen; seither werben einzelne Stimmen wie die
+  Außenbeauftragte Kallas für kleine Schritte und warnen zugleich vor alten Wunden, zum Zerfallsweg haben wir aus Brüssel nichts gefunden. Spanien ist wegen Kataloniens
+  der eingebaute Gegner des Zerfallswegs — ein Beitritt Schottlands bräuchte spanische Zustimmung.
+- **Geht Wales mit?** 2016 stimmte Wales mehrheitlich *für* den Austritt. Wenn ein Landesteil seine
+  eigene Brexit-Entscheidung öffentlich revidiert, wiegt das schwerer als jede Umfrage in Schottland,
+  das nie raus wollte.
+
+> [!question] Weitergedacht
+> Der Brexit galt als der Beweis, dass Integration umkehrbar ist. *Was wäre bewiesen, wenn die Teile
+> des Austrittslandes einzeln zurückkehren — dass sie doch nicht umkehrbar ist, oder nur, dass die
+> Einheit, die austrat, nie eine war?*
+
+> [!question] Weitergedacht
+> Wenn eine Regierung nur dadurch verwundbar wird, dass sie einen Maßstab *nennt* — belohnt unser
+> politisches System dann nicht systematisch das Vage? Und was heißt das für die Forderung nach
+> klaren Zusagen, die wir sonst so selbstverständlich erheben?
+
+---
+
+## Woran wir merken, ob wir falsch liegen
+
+*Am 20.09.2026 festgelegt, bevor wir wussten, wie es ausgeht. Wir weichen diese Maßstäbe **nicht** auf. Am 02.01.2027 haben wir sie
+sprachlich neu gefasst; Schwellen und Fristen sind dieselben.*
+
+Die Spur fragt nach dem Ergebnis, aber sie **entscheidet sich an den beiden Linien**. Der Beitritt selbst liegt jenseits jeder
+ehrlichen Frist, das Nachgeben einer Linie nicht. Kippt eine, ist die Frage „wer kehrt zurück“ beantwortet, lange bevor jemand
+einen Vertrag unterschreibt.
+
+**Wir lägen richtig, und zwar mit Weg A (die Teile kehren zurück)**, wenn eines davon eintritt:
+
+- London gibt Schottland mit einer **Section-30-Order** die Befugnis zu einem Referendum, setzt ein **Datum für den nordirischen
+  Grenzentscheid**, oder Westminster schafft einen Referendumsweg für Wales.
+- Das Referendumskriterium wird erreicht (eine belastbare Mehrheit über mehrere Institute und mehrere Monate), und die Regierung muss es
+  **öffentlich umdefinieren** und zahlt dafür erkennbar, in Rücktritten, Abweichlern oder Umfragewerten.
+
+**Wir lägen richtig, und zwar mit Weg B (das Königreich kehrt zurück)**, wenn eines davon eintritt:
+
+- Eine der drei **roten Linien fällt offiziell**: Zollunion, Binnenmarkt oder Freizügigkeit. Teilabkommen (Veterinär,
+  Jugendmobilität, Energie) sind nicht gemeint; sie zählen als Vorfeld im Verlauf, nicht als Bestätigung.
+- Die britische Regierung macht eine **Wiederannäherung an die Mitgliedschaft** zum erklärten Ziel, oder ein Beitrittsprozess
+  wird formell eröffnet.
+
+**Wir lägen falsch**, wenn **beides** zutrifft:
+
+- Bis zum 31.12.2029 ist **keine** der beiden Linien nachgegeben worden, und
+- beide Zahlen, die den Druck erzeugen, sind zurückgefallen: das schottische Ja mindestens ein halbes Jahr lang dauerhaft unter
+  45 % (Startwert 47:43) **und** die Zustimmung zum Wiedereintritt unter 45 % (Startwert rund 50 %). Dann war der Druck, von dem
+  diese Spur ausgeht, nie da.
+
+*(Hinweis vom 02.01.2027: Beide Startwerte zählen die Unentschiedenen mit. So zählen wir weiter und vergleichen innerhalb desselben
+Instituts; die Werte ohne Unentschiedene stehen daneben. Die Schwelle bleibt bei 45 %.)*
+
+**Zum Teil falsch lägen wir**, wenn eine rote Linie zu Europa fällt **und** die schottische Ja-Zahl innerhalb von zwölf Monaten
+danach *nicht* nachgibt. Dann sind die beiden Wege keine Rivalen, und der Kern der These trägt nicht, auch wenn die Rückkehr
+selbst weitergeht. Das wird im Verlauf ausdrücklich als Irrtum notiert, ohne die Spur zu schließen.
+
+**Die Frage erledigt sich**, wenn Burnham das Amt verlässt, ohne dass eines von alledem eingetreten ist, **und** sein Nachfolger
+keine der beiden Linien in eigener Formulierung übernimmt. Dann setzen wir die Spur auf „kalt“. Es waren dann zwei Sätze und kein
+Mechanismus: kein Irrtum, nur eine Sache, die sich nicht entschieden hat.
+
+**Worauf wir bis dahin schauen:** auf die Beratung des EU-Gesetzes am 11. und 12. Januar; auf die Gespräche über die Möglichkeiten, die laut
+[Politico](https://www.politico.com/news/2026/12/23/uk-appoints-diplomat-to-lead-brexit-reset-talks) Anfang 2027 beginnen sollen; auf Spaniens neue Regierung, deren Wahl im Parlament für den 12. und 13. Januar angesetzt ist, und den
+Vertrag über Gibraltar; auf die Vorlage zur irischen Einheit, die Taoiseach Martin seinem Kabinett
+in den nächsten Wochen vorlegen will ([Guardian](https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification)); und auf Umfragen, die in Schottland noch
+einmal nach der EU fragen.
+
 ---
 
 ## Gleichmut-Spiegel
+
+> [!question] Review 02.01.2027
+> Die Ipsos-Zahl zu den Unentschiedenen ist genau der Beleg, den ich mir für diese These gewünscht habe, und darum misstraue ich ihr
+> zuerst. Sie fragt nach einem Fall, den es nicht gibt, und 143 Menschen sind wenige. Abgewehrt hätte ich gern die drei Wellen von
+> More in Common: Dass der Druck am Preis hängt, stand hier schon im Dezember. Dass er auch ohne die Preisfrage sinken kann, hatte ich nicht erwartet. Beides zusammen hebt sich
+> nicht sauber auf, aber keines davon wiegt schwer genug, um die Zahl zu bewegen.
 
 > [!question] Sweep 01.12.2026 — Entwurf, von dir zu prüfen
 > Die Ipsos-Zahl passt so gut zur Kannibalisierung, dass ich sie zuerst als Beleg las. Sie ist ein Datenpunkt eines
@@ -404,6 +532,17 @@ elegant wird, prüfen, ob sie nicht eigentlich nur die halbe Frage ist.**
 ---
 
 ## Stimmenspektrum
+
+> [!info] Nachtrag 02.01.2027 — Stimmen von außen
+> | Ring | Stimme | Winkel |
+> |---|---|---|
+> | **Dublin** | Simon Harris, ab Herbst 2027 Regierungschef: „it would be irresponsible not to plan“ ([Guardian, 27.12.](https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification)) | drängt stärker als Taoiseach Martin, mit dem er regiert |
+> | **Washington** | Mehr als zwanzig Mitglieder des Kongresses schreiben an London, es sei Zeit, einen Grenzentscheid vorzubereiten (ebenda) | Die irische Diaspora in den USA hat Trumps Satz vom September wohlwollend vermerkt, schreibt die [FAZ](https://www.faz.net/aktuell/politik/ausland/donald-trump-und-die-irische-einheit-rueckt-das-referendum-naeher-201809563.html) |
+> | **Madrid** | Auf Drängen der PP verschob das Europaparlament die Abstimmung über den Gibraltar-Vertrag ([Cadena SER](https://cadenaser.com/nacional/2026/12/22/burnham-pide-a-feijoo-que-se-respete-el-acuerdo-de-gibraltar-frenado-en-la-eurocamara-a-instancias-del-pp-cadena-ser/)) | künftige Regierungspartei; PP und Vox wollen, dass erst die neue Regierung Stellung nimmt |
+> | **Brüssel** | Ein Diplomat: nur „stay where you are, or rejoin“ ([Politico](https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/)) | anonym, aus einem Mitgliedstaat |
+>
+> Im September fragten wir, ab wann die Sache hier zur Nachricht wird. Am 28.12. erschien in der FAZ ein eigener Artikel zur irischen
+> Einheit. Den Anlass gaben Trump und Harris, also Stimmen von außen.
 
 > [!info] Nachtrag 29.10.2026 — zur Öffnung der Europa-Linie
 > | Ring | Stimme | Winkel |
@@ -457,14 +596,18 @@ hätte.
 
 ## Verbindungen
 
-- [[Annette Dittert — Dear Britain]] — die direkte Nachbarnote. Dittert sagt, die Briten seien
-  mit dem Rechtspopulismus „nur ein bisschen weiter vorne“ gewesen, und glaubt nicht an eine rasche Rückkehr.
-  Diese Spur ist die Fortschreibung genau dieses Gedankens in die Verfassungsfrage hinein.
-- [[Angela Merkel — Trotz allem Hoffnung Europa]] — der Vergleichsfall für das Muster: ein Satz, der
-  eine Kanzlerschaft länger gebunden hat als jedes Programm.
-- [[Gesine Schwan — Macht NEU DENKEN]] — was Macht bindet, wenn kein Gesetz sie bindet.
-- [[Joerg Baberowski — Putin Herrschaft und liberale Demokratie]] — die Gegenprobe: Herrschaft,
-  die sich gerade dadurch auszeichnet, dass ausgesprochene Maßstäbe folgenlos bleiben.
+- [[DenkerVita/Andy Burnham|Andy Burnham]] und [[DenkerVita/Micheal Martin|Micheál Martin]]: die beiden
+  Regierungschefs, zwischen denen die irische Frage liegt. Der eine sieht keine Mehrheit, der andere lässt die Wege zur Einheit
+  untersuchen und warnt davor, sie für unausweichlich zu halten.
+- [[Annette Dittert — Dear Britain]]: die direkte Nachbarnote. Dittert sagt, die Briten seien mit dem Rechtspopulismus „nur ein
+  bisschen weiter vorne“ gewesen, und glaubt nicht an eine rasche Rückkehr. Brüssel, so ihr Einwand, müsste einem Land
+  trauen, in dem die nächste Regierung alles umkehren kann. Diese Spur verfolgt den Gedanken in die Verfassungsfrage hinein.
+- [[Angela Merkel — Trotz allem Hoffnung Europa]]: Was die Union zusammenhält, ist für Merkel der Vorrang des europäischen Rechts;
+  ohne ihn stünde jede Vereinbarung bei einem Regierungswechsel wieder zur Disposition. Das ist, so unsere Lesart, Ditterts Einwand
+  von der anderen Seite des Kanals. Über Großbritannien spricht sie an dieser Stelle nicht.
+- [[Gesine Schwan — Macht NEU DENKEN]]: Schwan unterscheidet Macht, die sich durchsetzt, von Macht, die mit anderen etwas zustande
+  bringt. Ein Premier, der seine Weigerung an die Zustimmung der Bevölkerung bindet, steht zwischen beiden. Die Anwendung auf
+  Burnham ist unsere.
 
 ---
 

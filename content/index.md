@@ -24,6 +24,10 @@ Die Gedankenwelten (luc)
 
 ### Spuren
 
+> **02.01.** — [[Spuren/Zurueck-in-die-EU-wer-kehrt-zurueck|Zurück in die EU — und wer kehrt zurück: das Vereinigte Königreich oder seine Teile?]]
+>
+> Eine Mehrheit der Briten hält den Brexit für falsch. Offen ist, wer zurückkehrt: das Königreich als Ganzes oder seine Teile einzeln. Zwei Wege, die einander ausschließen.
+
 > **02.01.** — [[Spuren/Halbzeit-Amerika-zwischen-den-Midterms-und-2028|Halbzeit — Amerika zwischen den Midterms und 2028]]
 >
 > Am 3. November hat Amerika seinen Kongress neu gewählt, und die Regierung hat verloren. Diese Spur stellt keine These auf. Sie schaut zu, ob die Wahl bis zur Übergabe hält und was ein Parlament tut, das wieder hinsehen darf.
