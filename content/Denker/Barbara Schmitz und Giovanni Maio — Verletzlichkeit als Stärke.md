@@ -212,6 +212,10 @@ Die japanische Soziologin Chizuko Ueno teilt den Ausgangspunkt, jeder Starke wer
 
 Für den Philosophen Martin Hartmann ist Vertrauen „akzeptierte Verletzlichkeit“. Mit Maios Unterscheidung wird klarer, was da akzeptiert werden soll: die Offenheit, nicht die Wunde.
 
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Wer hilft, hat Macht. Wer Hilfe bekommt, auch|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Hilfe annehmen heiße eine Demütigung aushalten, schreibt der blind geborene Philosoph. Er zeigt die Angewiesenheit, die Maio im Menschenbild vermisst, von beiden Seiten: Auch wer Hilfe empfängt, hat Macht.
+
 ---
 
 ## Weiterführende Quellen

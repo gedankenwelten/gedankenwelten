@@ -390,6 +390,10 @@ Misselhorns erster Grundsatz liest sich wie das Programm dieses Videos: KI soll 
 
 AlphaFold gab zurück, was es aus einer offenen Datenbank gelernt hatte. Gimpel beschreibt den anderen Fall, in dem nichts zurückkommt, und fragt, welche Schwelle offene Bestände schützt.
 
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Zu weit weg oder zu nah|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Was VisiNav als Ton hörbar machen will, beschreibt Litterst als Lücke: den Abstand, aus dem man die Dinge kommen sieht. Er erzählt auch, wie Lärm den Raum verschluckt.
+
 ---
 
 ## Weiterdenken

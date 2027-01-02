@@ -2648,3 +2648,6 @@ Journalistin (WDR/ARD: Washington, Paris, Studioleiterin Bonn, Duisburg, Essen),
 
 ## Joe Hediger
 **Status:** ✓ Kurzvita → [[DenkerVita/Joe Hediger]]
+
+## Tobias Litterst
+**Status:** ✓ Vollanalyse → [[DenkerVita/Tobias Litterst]]

@@ -87,6 +87,7 @@ Auf Instagram: [bossart_yves](https://www.instagram.com/bossart_yves/) (verlinkt
 - [[DenkerVita/Udo Marquardt|Udo Marquardt]] — sein Gast in der *Sternstunde* vom 17.05.2026; Bossart bringt das Ferien-Paradox und die Melodie als Bild für das ausgedehnte Jetzt ein, Marquardt bestätigt es aus eigener Erfahrung.
 - [[DenkerVita/Felwine Sarr|Felwine Sarr]] und [[DenkerVita/Tsitsi Dangarembga|Tsitsi Dangarembga]] — zwei afrikanische Stimmen, mit denen er im Abstand von viereinhalb Jahren sprach. In seiner letzten Sendung spielte er Dangarembga einen Ausschnitt aus dem Gespräch mit Sarr ein und ließ sie auf dessen Utopie antworten.
 - [[DenkerVita/Axel Hacke|Axel Hacke]] — schrieb ein Jahr nach *Trotzdem lachen* über die Heiterkeit und sprach darüber mit Barbara Bleisch in der *Sternstunde*. Wo Bossart das Lachen vom Spiel her versteht, erinnert Hacke daran, dass es auch ausgrenzt, und zieht das Lächeln vor.
+- [[DenkerVita/Tobias Litterst|Tobias Litterst]] — Gast in der *Sternstunde* vom 28.12.2025: Bossart fragt ihn nach dem Adler am Himmel und schenkt ihm am Ende ein kleines Gespenst.
 
 ---
 
@@ -96,3 +97,4 @@ Auf Instagram: [bossart_yves](https://www.instagram.com/bossart_yves/) (verlinkt
 - [[Tsitsi Dangarembga - Feministische Stimme Afrikas|Tsitsi Dangarembga — Feministische Stimme Afrikas]] — als Moderator in seiner letzten Sendung (2026); spricht vom „armen Land“ und lässt sich die Prämisse von ihr nehmen, testet das Wohlsein mit der Ferrari-Frage, spielt Sarr ein
 - [[Marquardt - Zeit als Schluessel zum guten Leben|Udo Marquardt — Zeit als Schlüssel zum guten Leben]] — als Moderator (17.05.2026), der selbst Stoff einbringt: Ferien-Paradox, Melodie und erlebtes Jetzt, die Schweizer Teilzeit-Zahl, Rosas Weltverlust
 - [[Sternstunde Philosophie — Der Iran-Krieg und die Geopolitik der Gegenwart]] — als Moderator des Gesprächs mit [[DenkerVita/Cyrus Schayegh|Cyrus Schayegh]] und [[DenkerVita/Kamran Safiarian|Kamran Safiarian]] (März 2026)
+- [[Tobias Litterst — Ein Adler aus Huehnerfedern|Tobias Litterst — Ein Adler aus Hühnerfedern]] — als Moderator der *Sternstunde Philosophie* vom 28.12.2025

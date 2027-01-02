@@ -6,6 +6,17 @@ tags:
   - links
 ---
 
+## Tobias Litterst — Blind sein (Welttag der Brailleschrift)
+
+| | |
+|---|---|
+| **Gespräch** | [Leben ohne Augenlicht – Die Welt der Blindheit](https://www.youtube.com/watch?v=lyJydtoKilE) (*Sternstunde Philosophie*, SRF Kultur, 28.12.2025, 60 Min., Moderation Yves Bossart) |
+| **Dazu** | [Frantzen fragt … Tobias Litterst](https://www.youtube.com/watch?v=PWUO4cZPmtc) (Juli 2025) · [John Hull, Blindness and memory](https://www.youtube.com/watch?v=2Ik4GDLnO_E) · [Sile O'Modhrain, TEDxLondonBusinessSchool 2017](https://www.youtube.com/watch?v=ZrjHURQiffA) · [Leseprobe *Blind sein*](https://xs-verlag.de/wp-content/uploads/2025/06/Litterst_Blindsein_Leseprobel.pdf) · [Philippa Campsie über Barbier](https://www.perkins.org/braille-barbier/) |
+| **Forschung** | [Bértolo u. a. 2003](https://doi.org/10.1016/s0926-6410(02)00199-4) · [Ilić u. a. 2023](https://doi.org/10.3389/fnint.2023.1204129) · [Clinton-Lisell 2022](https://doi.org/10.3102/00346543211060871) · [Sheffield u. a. 2022](https://doi.org/10.1177/0145482x211071125) · [ZuBra 2019](https://blindenwerk.de/dkbw16/wp-content/uploads/2019/03/2019-01-25_Abschlussbericht_ZuBra_2019.pdf) |
+| **Notiz** | [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern]] |
+| **Vita** | [[DenkerVita/Tobias Litterst]] |
+| **Transkript** | `Gedankenwelten/Transkripte/Litterst_Blind_sein_Sternstunde_lyJydtoKilE_Transkript.txt` · `Litterst_Frantzen_fragt_PWUO4cZPmtc_Transkript.txt` · `Hull_Blindness_and_memory_2Ik4GDLnO_E_Transkript.txt` · `OModhrain_Holy_Braille_ZrjHURQiffA_Transkript.txt` |
+
 ## Brian Little — Introvertiert am Rednerpult
 
 | | |

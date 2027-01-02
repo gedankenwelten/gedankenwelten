@@ -272,6 +272,10 @@ Tversky beschreibt den Körper als Anker des Bewusstseins — im Deprivationsexp
 
 Gillian Forrester vermutet, dass der Satz aus der Handlung kommt: Nesseln abstreifen, Feuerstein schlagen, immer das eine vor dem anderen. Tverskys Beobachtung, dass die Geste vor dem Wort kommt, stünde dann am Ende einer sehr langen Geschichte. Ob es so war, ist offen.
 
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Ein Vogel aus dem, was die Hände kennen|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Ein von Geburt an blinder Philosoph erzählt, wie aus Tasteindrücken eine Vorstellung wird, die sich von der Hand löst und fliegt. Dazu passt, was hier der Faktencheck über das Sehzentrum blinder Menschen sagt.
+
 ---
 
 ## Weiterdenken

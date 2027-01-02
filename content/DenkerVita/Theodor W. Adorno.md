@@ -90,6 +90,7 @@ Adorno war Marxist in dem Sinne, dass er den Kapitalismus als strukturelles Grun
 - [[DenkerVita/Elias Wald-Fuhrmann|Elias Wald-Fuhrmann]] — 1965 sprach Adorno im Radio über „Schöne Stellen“ und warnte davor, nur auf sie zu lauern. Wald-Fuhrmann ließ Menschen ihre schönen Stellen ins Labor mitbringen und maß, was dabei geschieht.
 - [[DenkerVita/Martin Saar|Martin Saar]] — Gegen Hartmut Rosa verteidigt er Adornos und Benjamins Sinn des Wortes Konstellation: das Sternbild als ganze Gestalt.
 - [[DenkerVita/Thomas Bauer|Thomas Bauer]] — Der Arabist hat den Begriff von Adornos Kollegin Else Frenkel-Brunswik auf ganze Kulturen übertragen.
+- [[DenkerVita/Tobias Litterst|Tobias Litterst]] — Promovierte über Subjekt und Objekt bei Adorno; eine Bemerkung aus den Ästhetik-Vorlesungen über das Auge wurde zum Schlüssel seines Buches *Blind sein*.
 
 ## Gedankenwelten-Notes
 

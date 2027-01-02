@@ -33,6 +33,15 @@ Ein Absatz, der ganz fett steht (`**Frohe Weihnachten**`), erscheint als Gruß u
 Die erste Note ist die große. Die Bestands-Notes werden über die Karte nach vorn geholt, nicht über ein
 hochgesetztes `aktualisiert:`.
 
+## 2027-01-04 · Welttag der Brailleschrift
+
+Am 4. Januar 1809 wurde im Dorf Coupvray östlich von Paris Louis Braille geboren. Als kleiner Junge verletzte er sich in der Werkstatt seines Vaters und erblindete. Mit fünfzehn begann er an der Schrift zu arbeiten, die seinen Namen trägt: sechs Punkte, die unter eine Fingerkuppe passen. Seit 2019 begehen die Vereinten Nationen seinen Geburtstag als Welttag. Heute liest das Telefon fast alles vor. Was kann eine Seite, die stillhält, was eine Stimme nicht kann?
+
+- [[Tobias Litterst — Ein Adler aus Huehnerfedern]]
+- [[Barbara Tversky — Denken beginnt nicht im Kopf]] — was im Sehzentrum geschieht, wenn blinde Menschen mit den Fingern lesen
+- [[Raul Krauthausen — Teilgabe statt Teilhabe]] — warum Platz machen nicht reicht, wenn man ihn jederzeit zurücknehmen kann
+- [[Jacob Beautemps — Made in Germany Awards 2026 KI]] — ein Student baut eine App, die den freien Weg hörbar macht
+
 ## 2027-01-02 · Welttag der Introvertierten
 
 Im Herbst 2011 schlug die Psychologin Felicitas Heyne in ihrem Blog diesen Tag vor und suchte ihm den 2. Januar aus: Weihnachten und Neujahr sind überstanden, die Verwandten sind abgereist, und manche holen wohl zum ersten Mal wieder tief Luft. Amtlich ist er nicht. Wer gern für sich ist, ist darum noch nicht einsam, und wer unter Leuten sitzt, kann es trotzdem sein. Was tut dir gut, wenn alle gegangen sind?

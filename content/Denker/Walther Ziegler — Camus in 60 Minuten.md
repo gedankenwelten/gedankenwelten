@@ -247,3 +247,8 @@ Barbara Bleisch fragt den Schriftsteller Axel Hacke, ob der Blick von oben nicht
 ### → [[Denker/Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich#Überwinden oder versöhnen?|Yasuo Deguchi — Die Kyoto-Schule und das wahre Ich]]
 
 Bei Zieglers Camus besiegt Sisyphos sein Schicksal durch Verachtung. Der japanische Philosoph Deguchi schlägt vor, sich mit der Sinnlosigkeit zu versöhnen, über das Gefühl und am besten mit anderen. Die Gegenüberstellung ist unsere.
+
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Ein Wort für Festreden|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Litterst erkennt das Schweigen der Welt in einem Stuhl, der auf seinem gelernten Weg steht. Gegen Sisyphos hat er einen Einwand: Ob jemand so heroisch sein kann, hänge davon ab, wen er im Rücken hat.
+

@@ -295,6 +295,10 @@ Die Gegenseite zu Pieper. Epiktet zählt zum Eigenen nur, was ihm niemand nehmen
 
 Pieper fragt sich selbst, was es heißt zu schauen, wenn die Welt schrecklich ist. Bei Sontag ist das der Anfang: Was schuldet, wer hinsieht, denen, die er sieht?
 
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Der andere Weg jemand verlernt das Sehen|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Der erblindete John Hull ließ das innere Bild seiner Frau los, um mit der Frau zu leben, die neben ihm älter wurde. Eine Probe auf Piepers Satz, glücklich sei, wer sieht, was er liebt.
+
 ---
 
 ## Weiterdenken

@@ -114,6 +114,7 @@ Philosophisch steht er zwischen den Stühlen: antihegelianisch (gegen Fortschrit
 - [[DenkerVita/Michel Foucault]] — Beide Denker teilen eine tiefe Skepsis gegenüber der Idee, dass die Vernunft den Menschen befreit — Foucault analysiert die Machtstrukturen, Schopenhauer den blinden Willen dahinter
 - [[DenkerVita/Niklas Luhmann]] — Luhmanns systemtheoretische Abkühlung des Aufklärungspathos hat Berührungspunkte mit Schopenhauers Pessimismus: Beide lehnen Heilsversprechen ab, beide sehen die Welt als selbstreferenzielles System ohne externen Sinn
 - [[DenkerVita/Friedrich Nietzsche|Friedrich Nietzsche]] — Er las Schopenhauer als Student in Leipzig und wurde vom Leser zum Kritiker: Wo Schopenhauer den Willen durch Askese überwinden will, setzt Nietzsche auf die Bejahung, bis zur ewigen Wiederkunft.
+- [[DenkerVita/Tobias Litterst|Tobias Litterst]] — Blind geboren, lernte er bei Schopenhauer, was Sehen ist: das Auge als Sinn, der Gestalt und Ferne gibt.
 
 ---
 

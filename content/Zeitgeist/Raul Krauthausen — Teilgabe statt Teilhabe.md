@@ -391,6 +391,10 @@ Evelyn Fay erzählt, wie viele Menschen nötig waren, damit ihr Sohn als schwerb
 
 Was Krauthausen die Freiheit gab, bekam Mila nicht. Ihre Familie fragte bei einem Pflegedienst, und die Mitarbeiterinnen lehnten ab, so junge Schwerkranke seien zu belastend. Also pflegen die Eltern.
 
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Ein Wort für Festreden|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Der blinde Philosoph Litterst reibt sich an dem Wort, für das Krauthausen streitet: Inklusion schwebe zwischen völliger Gleichheit und betontem Unterschied und eigne sich darum für Festreden. Am Ende landen beide bei Strukturen, die jemand bauen und bezahlen muss. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Weiterdenken

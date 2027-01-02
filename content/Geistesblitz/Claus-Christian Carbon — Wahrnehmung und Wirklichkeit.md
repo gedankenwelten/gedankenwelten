@@ -292,6 +292,10 @@ Tversky und Carbon teilen den Befund, dass das Gehirn Wirklichkeit mitkonstruier
 
 Carbon zeigt, dass Worte verändern, was wir sehen. Susan Sontag hat dasselbe Misstrauen für das Kriegsfoto: Es warte darauf, durch seine Bildunterschrift erklärt oder verfälscht zu werden. Die Brücke ist unsere.
 
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Ein Vogel aus dem, was die Hände kennen|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Wenn jede Wahrnehmung ein Modell ist, dann ist Littersts Adler aus Spielzeug, Hühnerfedern und einem einmal berührten Falken ein besonders ehrliches: Er kann von jedem Teil sagen, woher es stammt.
+
 ---
 
 ## Weiterdenken

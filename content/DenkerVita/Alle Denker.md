@@ -837,6 +837,8 @@ Ausführlich analysierte Personen aus Gedankenwelten — mit vollständigem Prof
 ## L
 
 
+**[[DenkerVita/Tobias Litterst|Tobias Litterst]]** — Philosoph und Musiker in Hamburg (*1987), von Geburt an blind; untersucht in *Blind sein* (2025) mit Schopenhauer, Camus und Adorno eine Welt, die entzogen bleibt und doch zu nahe rückt
+
 **[[DenkerVita/Brian Little|Brian Little]]** — Persönlichkeitspsychologe aus Kanada, lehrte in Ottawa, Harvard und Cambridge; fragt Menschen nach ihren Vorhaben statt nach ihrem Typ und beschreibt, warum wir für etwas Wichtiges gegen die eigene Art handeln
 
 **[[DenkerVita/Leo XIV|Leo XIV.]]** — Papst seit 2025, Augustiner aus Chicago mit rund zwanzig Jahren Peru; fragt in seiner ersten Enzyklika, wer noch urteilt, wenn die Maschine entscheidet

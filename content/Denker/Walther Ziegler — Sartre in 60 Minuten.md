@@ -228,3 +228,7 @@ Der Diktator löst das Problem des Seinszuspruches durch Zwang: Alle müssen ihn
 
 - [[Gedanken/Diese 6 Gedanken koennten dein Leben neu ordnen — Folge 2|Diese 6 Gedanken könnten dein Leben neu ordnen — Folge 2]] — Zwei von Scobels sechs Sätzen sind Sartre: die Verurteilung zur Freiheit und „die Hölle, das sind die anderen". Die Note zieht *mauvaise foi* und das Für-andere-Sein auseinander und stellt dem Freiheitsbegriff einen Einwand entgegen — Sartres Freiheit ist eine Zumutung an den, der sie denkt, und wird schäbig, sobald man sie einem anderen vorhält
 
+### → [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern#Ehrlichkeit ist eine Form von Achtung|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+
+Wie trifft der Blick des anderen jemanden, der nie selbst geschaut hat? Der blind geborene Litterst weiß, dass er angesehen wird, und erfährt nur von anderen, wie.
+

@@ -110,6 +110,10 @@ Der Lyoner Psychiater behandelt ADHS als Störung und fordert im ARTE-Film *ADHS
 ### → [[DenkerVita/Janos Orsos|János Orsós]]
 Der Roma-Pädagoge wartet auf die Mathelehrerin, die nebenbei Romni ist, wie Krauthausen auf die einarmige Busfahrerin. Die Nähe ist unsere Beobachtung.
 
+### → [[DenkerVita/Tobias Litterst|Tobias Litterst]]
+
+Der blind geborene Philosoph misstraut dem Wort Inklusion, für das Krauthausen streitet, und will doch Ähnliches: weniger Festreden, mehr Infrastruktur. Die Gegenüberstellung ist unsere.
+
 ---
 
 ## Gedankenwelten-Notes

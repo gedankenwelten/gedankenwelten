@@ -22,6 +22,30 @@ Die Gedankenwelten (luc)
 
 *Alles fließt — auch eine Gedankenwelt. Hier sammelt sich, was zuletzt entstanden ist.*
 
+### Denker
+
+> **02.01.** — [[Denker/Tobias Litterst — Ein Adler aus Huehnerfedern|Tobias Litterst — Ein Adler aus Hühnerfedern]]
+>
+> Ein blind geborener Philosoph baut sich einen Adler aus Spielzeug und Hühnerfedern und lässt ihn fliegen. Und dann verteidigt ausgerechnet er das Auge.
+
+> **01.01.** — [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]]
+>
+> Velázquez malt den König, und der König ist nicht im Bild. Philipp Felsch erklärt an diesem leeren Platz, warum Foucault über den Menschen lachte und trotzdem die Freiheit suchte.
+
+> **01.01.** — [[Denker/Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
+>
+> Afrika soll aufhören, den Westen nachzuahmen. Felwine Sarr sucht die Zukunft in eigenen Quellen und nennt das Ziel Tawfekh, einen Frieden, den kein BIP misst.
+
+> **31.12.2026** — [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
+>
+> Ein Vater berechnet, wie schnell ein Elefant den Hügel hinunterrutscht, und er behält recht. Joseph Weizenbaum fragt, was in der Rechnung fehlt.
+
+> **30.12.2026** — [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
+>
+> Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass.
+
+> → *24 weitere in* [[Denker]]
+
 ### Geistesblitz
 
 > **02.01.** — [[Geistesblitz/Brian Little — Gegen die eigene Art|Brian Little — Gegen die eigene Art]]
@@ -93,30 +117,6 @@ Die Gedankenwelten (luc)
 > Im Frühjahr 2026 sollte ein KI-Tribunal über Journalisten richten, mitfinanziert von Peter Thiel. Nach sechs Wochen war es offline. Klarsprech ahnte schon, dass es nicht der letzte Versuch sein würde.
 
 > → *30 weitere in* [[Zeitgeist]]
-
-### Denker
-
-> **01.01.** — [[Denker/Philipp Felsch — Hundert Jahre Foucault|Philipp Felsch — Hundert Jahre Foucault]]
->
-> Velázquez malt den König, und der König ist nicht im Bild. Philipp Felsch erklärt an diesem leeren Platz, warum Foucault über den Menschen lachte und trotzdem die Freiheit suchte.
-
-> **01.01.** — [[Denker/Felwine Sarr - Gehoert Afrika die Zukunft|Felwine Sarr — Gehört Afrika die Zukunft?]]
->
-> Afrika soll aufhören, den Westen nachzuahmen. Felwine Sarr sucht die Zukunft in eigenen Quellen und nennt das Ziel Tawfekh, einen Frieden, den kein BIP misst.
-
-> **31.12.2026** — [[Denker/Joseph Weizenbaum — Der Elefant auf dem Huegel|Joseph Weizenbaum — Der Elefant auf dem Hügel]]
->
-> Ein Vater berechnet, wie schnell ein Elefant den Hügel hinunterrutscht, und er behält recht. Joseph Weizenbaum fragt, was in der Rechnung fehlt.
-
-> **30.12.2026** — [[Denker/Lukas Baerfuss — Die Fesseln der eigenen Herkunft|Lukas Bärfuss — Die Fesseln der eigenen Herkunft]]
->
-> Mit 16 lebte Lukas Bärfuss auf der Straße, 2019 bekam er den Büchner-Preis. Ein Beweis will er nicht sein: Er habe viel Glück gehabt, und einen Schweizer Pass.
-
-> **30.12.2026** — [[Denker/Kojin Karatani — Tauschformen und die Ueberwindung der Triade|Kojin Karatani — Tauschformen und die Überwindung der Triade]]
->
-> Kapital, Nation und Staat halten einander wie drei Ringe. 2007 suchte Kojin Karatani einen Ausweg, auf den man zugehen kann. Heute sagt er: Herbeiführen lässt er sich nicht.
-
-> → *23 weitere in* [[Denker]]
 
 ### Kultur
 

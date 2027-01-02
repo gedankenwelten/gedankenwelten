@@ -529,11 +529,6 @@
      "aufrufe": 2
     },
     {
-     "pfad": "/DenkerVita/Giulia-Enders",
-     "leser": 2,
-     "aufrufe": 2
-    },
-    {
      "pfad": "/DenkerVita/Henry-Shukman",
      "leser": 2,
      "aufrufe": 2
@@ -605,6 +600,11 @@
     },
     {
      "pfad": "/Denker/Platon-Das-Höhlengleichnis",
+     "leser": 1,
+     "aufrufe": 2
+    },
+    {
+     "pfad": "/Denker/Shida-Bazyar-Die-Luecken",
      "leser": 1,
      "aufrufe": 2
     }
